@@ -63,7 +63,7 @@ fun SettingsScreen(repository: OrihonRepository, reminders: ReminderScheduler, r
             SettingSection(uiResources.getString(R.string.ui_about_4efca0)) {
                 TextButton(onClick = { about = true }) { Text(uiResources.getString(R.string.ui_about_orihon_and_artwork_credits_6816d1)) }
                 TextButton(onClick = { privacy = true }) { Text(uiResources.getString(R.string.ui_privacy_and_local_data_492ba6)) }
-                TextButton(onClick = { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/DecoyINDIA/orihon/issues"))) }) { Text(uiResources.getString(R.string.ui_help_and_support_3e3825)) }
+                TextButton(onClick = { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/DecoyINDIA/orihon-dark/issues"))) }) { Text(uiResources.getString(R.string.ui_help_and_support_3e3825)) }
                 Text(uiResources.getString(R.string.ui_app_version, BuildConfig.VERSION_NAME), style = MaterialTheme.typography.bodySmall)
                 TextButton(onClick = { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/DecoyINDIA"))) }) { Text("powered by solver", style = MaterialTheme.typography.bodySmall) }
             }

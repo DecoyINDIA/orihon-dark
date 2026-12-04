@@ -6,7 +6,7 @@
     "app/src/main/java/com/orihon/app/ui/Components.kt": "4afd55a29d2c94bf097317def56a0b30ff035bc8445e113e2a200fa35f51a92c",
     "app/src/main/java/com/orihon/app/ui/Onboarding.kt": "0ebcc79ff403b39e7352c7467deec49da5e8b09cb91031b3007cb904ede20bd0",
     "app/src/main/java/com/orihon/app/ui/OrihonApp.kt": "1cf780c8b638042bd01547f0f4ed915594e0ccc246bc0a072bfb31b94f34975e",
-    "app/src/main/java/com/orihon/app/ui/SettingsScreen.kt": "52cfaea5cf43fc8a83bc0040fb11d6aa0fd44a4a5663cfe4a2e9fb88ca7a47ae",
+    "app/src/main/java/com/orihon/app/ui/SettingsScreen.kt": "6d22978d17cf6fa632efa5327a0a88fb8b27c06d8441ceebde3a25df3c50cd60",
     "app/src/main/java/com/orihon/app/ui/Theme.kt": "63b3f424cdc4b60de1c274b65e4e2b7226539cb6101ea7ea8c8be0534207ec4e",
     "app/src/main/java/com/orihon/app/ui/TodayScreen.kt": "642b0a0fcb75e904755a9aadc3143d9bfe4428f8a691c4691d2ac0ea55e13c1f",
     "app/src/main/java/com/orihon/app/ui/Welcome.kt": "1ca28f7c4864c6c303d367350613b714bfedcef9a1be436b88ec66574b2f6369",
@@ -1100,7 +1100,7 @@
       "type": "string",
       "name": "app_name",
       "translatable": false,
-      "text": "Orihon"
+      "text": "Orihon Yoru"
     },
     {
       "type": "string",
@@ -1130,7 +1130,7 @@
       "type": "string",
       "name": "notification_body",
       "translatable": true,
-      "text": "Open Orihon to see it."
+      "text": "Open Orihon Yoru to see it."
     },
     {
       "type": "string",

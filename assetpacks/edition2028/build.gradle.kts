@@ -11,9 +11,9 @@ assetPack {
 }
 
 val encryptArt = providers.gradleProperty("orihon.encryptArt").map { it.toBooleanStrict() }.orElse(false)
-val artKey = if (encryptArt.get()) providers.environmentVariable("ORIHON_ART_KEY").orNull else null
+val artKey = if (encryptArt.get()) providers.environmentVariable("ORIHON_DARK_ART_KEY").orNull else null
 require(!encryptArt.get() || (artKey != null && artKey.matches(Regex("[0-9a-fA-F]{64}")))) {
-    "ORIHON_ART_KEY must contain exactly 64 hexadecimal characters when art encryption is enabled."
+    "ORIHON_DARK_ART_KEY must contain exactly 64 hexadecimal characters when art encryption is enabled."
 }
 
 // AssetPack 9.4 exposes its conventional src/main/assets directory. Generate it from

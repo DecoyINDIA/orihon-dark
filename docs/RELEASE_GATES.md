@@ -110,7 +110,7 @@ estimate or Play Console measurement exists.
 ## Optional art encryption
 
 `-Porihon.encryptArt=true` enables AES-256-GCM for each staged subject file;
-the default is plain WebP. Set `ORIHON_ART_KEY` outside Git to exactly 64 hex
+the default is plain WebP. Set `ORIHON_DARK_ART_KEY` outside Git to exactly 64 hex
 characters representing a randomly generated 32-byte key before the build.
 A missing or invalid key fails the build. Keep it out of shell history, logs,
 Git and shared build artifacts. The key is embedded in the application when

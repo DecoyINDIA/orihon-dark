@@ -1,4 +1,4 @@
-# orihon
+# Orihon Yoru
 
 **A year, folded.**
 
@@ -44,7 +44,7 @@ python -m unittest discover -s tools/i18n -p 'test_*.py'
 ```
 
 Install `app/build/outputs/apk/debug/app-debug.apk`. Its application ID is
-`com.orihon.app.debug`. Successful GitHub Actions verification runs upload the
+`com.orihon.dark.debug`. Successful GitHub Actions verification runs upload the
 preview APK and reports as workflow artifacts.
 
 The preview starts with Crane. Under **Settings → Composition studies**, choose
@@ -67,7 +67,7 @@ support vary by phone; real OEM acceptance remains open.
 
 Edition 2028 has 366 canonical identities, with separate hemisphere calendars.
 Crane stays on 1 January and Arctic Tern on 31 December; Leap Fold is reserved for
-29 February. Buy Orihon once through Google Play and use automatic rotation,
+29 February. Buy Orihon Yoru once through Google Play and use automatic rotation,
 clock customization, the available past-date archive and Shuffle after install.
 The first run offers optional setup. Installed wallpaper features work offline.
 

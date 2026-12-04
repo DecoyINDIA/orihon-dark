@@ -1,6 +1,6 @@
 # Orihon split plan
 
-Next subtask: D3. The initial D0–D2 checkpoint imports only dark artwork and locks the app and tooling to dark.
+Next subtask: D4. The initial D0–D2 checkpoint imports only dark artwork and locks the app and tooling to dark.
 
 Baseline: `pre-split` at `7a0b62ee29c8a02d18aeab9317eb5aa13440d3bf`.
 

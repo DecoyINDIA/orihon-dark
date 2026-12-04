@@ -32,9 +32,9 @@ powered by solver
 
 ## Publisher-owned upload signing
 
-The release build accepts `ORIHON_KEYSTORE` (absolute or repository-relative
-path), `ORIHON_KEYSTORE_PASSWORD`, `ORIHON_KEY_ALIAS`, and
-`ORIHON_KEY_PASSWORD` from the build environment. Set all four together; a
+The release build accepts `ORIHON_DARK_KEYSTORE` (absolute or repository-relative
+path), `ORIHON_DARK_KEYSTORE_PASSWORD`, `ORIHON_DARK_KEY_ALIAS`, and
+`ORIHON_DARK_KEY_PASSWORD` from the build environment. Set all four together; a
 partial configuration fails. When unset, Gradle does not configure a release
 signing key. Keep the publisher's keystore and credentials outside Git, logs,
 and CI artifacts. The content, clock and locale gates still apply. Configure

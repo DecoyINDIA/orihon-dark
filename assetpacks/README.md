@@ -77,7 +77,7 @@ the validators and production clock sweep before staging.
 
 ## Optional encryption
 
-Supply `ORIHON_ART_KEY` through a protected environment as 64 hex characters
+Supply `ORIHON_DARK_ART_KEY` through a protected environment as 64 hex characters
 for a random 256-bit key, then run `./gradlew :app:bundleRelease
 -Porihon.encryptArt=true`. PowerShell users should quote the `-P` argument.
 Without the property, files remain plain. Encryption is casual-extraction

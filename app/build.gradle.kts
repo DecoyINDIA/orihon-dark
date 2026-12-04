@@ -12,16 +12,16 @@ require(!validateProductionArt.get() || !candidateArtDir.isPresent) {
 }
 
 val encryptArt = providers.gradleProperty("orihon.encryptArt").map { it.toBooleanStrict() }.orElse(false)
-val artKey = if (encryptArt.get()) providers.environmentVariable("ORIHON_ART_KEY").orNull else null
+val artKey = if (encryptArt.get()) providers.environmentVariable("ORIHON_DARK_ART_KEY").orNull else null
 require(!encryptArt.get() || (artKey != null && artKey.matches(Regex("[0-9a-fA-F]{64}")))) {
-    "ORIHON_ART_KEY must contain exactly 64 hexadecimal characters when art encryption is enabled."
+    "ORIHON_DARK_ART_KEY must contain exactly 64 hexadecimal characters when art encryption is enabled."
 }
 
 // Publisher-owned upload key; credentials are supplied only through the environment.
-val signingNames = listOf("ORIHON_KEYSTORE", "ORIHON_KEYSTORE_PASSWORD", "ORIHON_KEY_ALIAS", "ORIHON_KEY_PASSWORD")
+val signingNames = listOf("ORIHON_DARK_KEYSTORE", "ORIHON_DARK_KEYSTORE_PASSWORD", "ORIHON_DARK_KEY_ALIAS", "ORIHON_DARK_KEY_PASSWORD")
 val signingValues = signingNames.map { providers.environmentVariable(it).orNull }
 require(signingValues.all { it.isNullOrBlank() } || signingValues.all { !it.isNullOrBlank() }) {
-    "Set all four ORIHON signing environment variables or leave all unset."
+    "Set all four ORIHON_DARK signing environment variables or leave all unset."
 }
 
 android {
@@ -30,7 +30,7 @@ android {
     buildToolsVersion = "36.0.0"
     assetPacks += listOf(":assetpacks:edition2028")
     defaultConfig {
-        applicationId = "com.orihon.app"
+        applicationId = "com.orihon.dark"
         minSdk = 26
         targetSdk = 36
         versionCode = 1
