@@ -1,0 +1,805 @@
+{
+  "status": "complete_with_flags",
+  "model": {
+    "name": "onnx-community/BiRefNet-ONNX",
+    "revision": "534d3c82d3bb8b2f0867db6dfbc3a525b8e42f67",
+    "weights_sha256": "58f621f00f5d756097615970a88a791584600dcf7c45b18a0a6267535a1ebd3c",
+    "licence_text": "license: mit",
+    "licence_source": "https://huggingface.co/onnx-community/BiRefNet-ONNX/blob/534d3c82d3bb8b2f0867db6dfbc3a525b8e42f67/README.md"
+  },
+  "stack": {
+    "pipeline_sha256": "5cbef196a32d7608af0d47791a01e21916bb51517ab6811e1e688eba593a440f",
+    "inference": {
+      "onnxruntime": "1.32.0",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "threads": 3,
+      "numpy": "2.5.5",
+      "pillow": "12.3.0"
+    }
+  },
+  "validator_sha256": "d96c7dbb73dec30ae109d576fdebc6feccbfc2dd769d87a9ac07c1f91b968ce6",
+  "source_manifest_sha256": "71a0b639265f2ed23324267aaf51e96dd8ff73bcf9d0bc474656fb79c8ef374d",
+  "catalogue_sha256": "80a68a2f33f3c6b19b17ea403453f578591495ed8e6655a090331f071252ea86",
+  "requested": [
+    1,
+    3,
+    4,
+    5,
+    16,
+    19,
+    29,
+    61,
+    76,
+    90
+  ],
+  "missing_studies": [
+    60
+  ],
+  "folds": {
+    "001": {
+      "status": "generated",
+      "flags": [],
+      "metadata_sha256": "f38396d392f56800db9ad5d84d0f502498bae36f0c01aabe307ad45f51cb97b3",
+      "variants": {
+        "light": {
+          "sha256": "82f6144298a0891d09a9743778dd2a4fd166a9643fb8f2a1192f5107044f5bf3",
+          "bytes": 737580,
+          "size": [
+            1440,
+            1440
+          ]
+        },
+        "dark": {
+          "sha256": "97e40434eb6c74a73e1b48424b2e6cb7ccde2baf70dd38692cff59aee42f223f",
+          "bytes": 706664,
+          "size": [
+            1440,
+            1440
+          ]
+        }
+      },
+      "backdrop": {
+        "light": {
+          "sha256": "a32ec1768f8fb46f038c7b4f30279b11b7911f78c475f5e52dcda7babc5c0fff",
+          "bytes": 9210,
+          "size": [
+            270,
+            600
+          ],
+          "fit_method": "quadratic_rgb",
+          "mean_rgb": [
+            237,
+            201,
+            162
+          ],
+          "edge_rgb": [
+            236,
+            201,
+            163
+          ],
+          "clock_rgb": [
+            42,
+            38,
+            34
+          ],
+          "clock_contrast_ratio": 7.863572
+        },
+        "dark": {
+          "sha256": "f4b4d31e7dd2094eaac0a453a5484ea6452a21cba93304592e6d6ae396cebd97",
+          "bytes": 7676,
+          "size": [
+            270,
+            600
+          ],
+          "fit_method": "quadratic_rgb",
+          "mean_rgb": [
+            49,
+            48,
+            48
+          ],
+          "edge_rgb": [
+            47,
+            45,
+            45
+          ],
+          "clock_rgb": [
+            232,
+            225,
+            212
+          ],
+          "clock_contrast_ratio": 8.927623
+        }
+      },
+      "seconds": 4.505
+    },
+    "003": {
+      "status": "generated",
+      "flags": [],
+      "metadata_sha256": "8cafe85f0b43fbb8ef81eebf4d64db4ae882ce6bbed0efab97ee8250dd8f12f2",
+      "variants": {
+        "light": {
+          "sha256": "0340d68ed4e64bc973d2e2a2e4aecaa0b7139e4b90dd568dfb9e61c554a1b735",
+          "bytes": 1022596,
+          "size": [
+            1440,
+            1440
+          ]
+        },
+        "dark": {
+          "sha256": "3757dc332154784ba2d94ec8e8c4173d806fb5092870a175080d8b37d7221dd9",
+          "bytes": 1107206,
+          "size": [
+            1440,
+            1440
+          ]
+        }
+      },
+      "backdrop": {
+        "light": {
+          "sha256": "e56d45ed932416388faba5b156c7aefed5d3b10b43bf92b21de6b88fef34649c",
+          "bytes": 6338,
+          "size": [
+            270,
+            600
+          ],
+          "fit_method": "quadratic_rgb",
+          "mean_rgb": [
+            240,
+            218,
+            193
+          ],
+          "edge_rgb": [
+            239,
+            217,
+            192
+          ],
+          "clock_rgb": [
+            42,
+            38,
+            34
+          ],
+          "clock_contrast_ratio": 9.926683
+        },
+        "dark": {
+          "sha256": "c3d712c249608d82ce8a0e797701b30c36a5195d54ae4cf15d9342f7305157e0",
+          "bytes": 9416,
+          "size": [
+            270,
+            600
+          ],
+          "fit_method": "quadratic_rgb",
+          "mean_rgb": [
+            47,
+            42,
+            40
+          ],
+          "edge_rgb": [
+            45,
+            41,
+            39
+          ],
+          "clock_rgb": [
+            232,
+            225,
+            212
+          ],
+          "clock_contrast_ratio": 7.527089
+        }
+      },
+      "seconds": 4.102
+    },
+    "004": {
+      "status": "generated",
+      "flags": [],
+      "metadata_sha256": "4c1c8f6b67ddc931072dcfaca2cf602eaa68165c8535fc78bebc8d4d49434087",
+      "variants": {
+        "light": {
+          "sha256": "7122fef49a2ee7f2e12c1d9d409277ceb6b0a43eeee125400a6721147da50cbb",
+          "bytes": 929248,
+          "size": [
+            1440,
+            1440
+          ]
+        },
+        "dark": {
+          "sha256": "b0091c04331a4ada0ae4154d93419b307971e292dfa7e9a67bb899cb7ca03482",
+          "bytes": 1182296,
+          "size": [
+            1440,
+            1440
+          ]
+        }
+      },
+      "backdrop": {
+        "light": {
+          "sha256": "0b0a63468285f7aab334eecff63105ff0a087c6199a89ecb7bf81cab32c2a07d",
+          "bytes": 9298,
+          "size": [
+            270,
+            600
+          ],
+          "fit_method": "quadratic_rgb",
+          "mean_rgb": [
+            239,
+            215,
+            190
+          ],
+          "edge_rgb": [
+            237,
+            214,
+            189
+          ],
+          "clock_rgb": [
+            42,
+            38,
+            34
+          ],
+          "clock_contrast_ratio": 9.224156
+        },
+        "dark": {
+          "sha256": "d97546d21b87d7a1b0d4397df26ae6cbbff9c1e80d6531662dab610a890fbf8f",
+          "bytes": 10494,
+          "size": [
+            270,
+            600
+          ],
+          "fit_method": "quadratic_rgb",
+          "mean_rgb": [
+            50,
+            45,
+            44
+          ],
+          "edge_rgb": [
+            48,
+            43,
+            42
+          ],
+          "clock_rgb": [
+            232,
+            225,
+            212
+          ],
+          "clock_contrast_ratio": 7.126768
+        }
+      },
+      "seconds": 4.243
+    },
+    "005": {
+      "status": "generated",
+      "flags": [
+        "No. 005 light: fill width 44.0% outside 55–90%"
+      ],
+      "metadata_sha256": "a76c54703112d6a64c1e20b1797fdae2ee577afa65f9f7cb4222154a8ea6bf6b",
+      "variants": {
+        "light": {
+          "sha256": "11560181d584efdc963ec0572ab6818eed81bf740eacd6c34e352f55da49fd7b",
+          "bytes": 473308,
+          "size": [
+            1440,
+            1440
+          ]
+        },
+        "dark": {
+          "sha256": "53bd56cccd265cddb10e1a8445a3c3ec72b60b5ba24df3fcd0fec70791126231",
+          "bytes": 873738,
+          "size": [
+            1440,
+            1440
+          ]
+        }
+      },
+      "backdrop": {
+        "light": {
+          "sha256": "3a15d3b665e2dbce0c9c43a64f84521d57b5d649de7fdf90abf93e90cd4b83d6",
+          "bytes": 2554,
+          "size": [
+            270,
+            600
+          ],
+          "fit_method": "quadratic_rgb",
+          "mean_rgb": [
+            240,
+            223,
+            205
+          ],
+          "edge_rgb": [
+            240,
+            223,
+            205
+          ],
+          "clock_rgb": [
+            42,
+            38,
+            34
+          ],
+          "clock_contrast_ratio": 11.104729
+        },
+        "dark": {
+          "sha256": "1f1a9a3701807a3eeabab3028ca5b69224dd58499da7003b2c946db9cf1b2d2b",
+          "bytes": 8348,
+          "size": [
+            270,
+            600
+          ],
+          "fit_method": "quadratic_rgb",
+          "mean_rgb": [
+            47,
+            44,
+            45
+          ],
+          "edge_rgb": [
+            47,
+            45,
+            45
+          ],
+          "clock_rgb": [
+            232,
+            225,
+            212
+          ],
+          "clock_contrast_ratio": 7.514452
+        }
+      },
+      "seconds": 4.017
+    },
+    "016": {
+      "status": "generated",
+      "flags": [],
+      "metadata_sha256": "409c9ed41800102a81d6e7767062239e4ba6cf71bfd4f6b3005991b2390835de",
+      "variants": {
+        "light": {
+          "sha256": "0e19dbb0ff30f123aa58dab429a6f2f212383c8e4cdc12590fafc59c44326f1f",
+          "bytes": 974250,
+          "size": [
+            1440,
+            1440
+          ]
+        },
+        "dark": {
+          "sha256": "0e822fd6546fc17511e6f36e3ebd398e544be142a0d10cf8a2aad62d28cbed40",
+          "bytes": 1006302,
+          "size": [
+            1440,
+            1440
+          ]
+        }
+      },
+      "backdrop": {
+        "light": {
+          "sha256": "125f7c9231092e0faaf4c134b1f1a8ceb278e1e6a510966f99df0a4a4cea5062",
+          "bytes": 9260,
+          "size": [
+            270,
+            600
+          ],
+          "fit_method": "quadratic_rgb",
+          "mean_rgb": [
+            179,
+            184,
+            147
+          ],
+          "edge_rgb": [
+            178,
+            184,
+            147
+          ],
+          "clock_rgb": [
+            42,
+            38,
+            34
+          ],
+          "clock_contrast_ratio": 6.378032
+        },
+        "dark": {
+          "sha256": "ceafe741d725d38c70766cd115029ce55a7525a64f676cd13ad07c8b570476a5",
+          "bytes": 10074,
+          "size": [
+            270,
+            600
+          ],
+          "fit_method": "quadratic_rgb",
+          "mean_rgb": [
+            32,
+            59,
+            30
+          ],
+          "edge_rgb": [
+            32,
+            58,
+            30
+          ],
+          "clock_rgb": [
+            232,
+            225,
+            212
+          ],
+          "clock_contrast_ratio": 6.530642
+        }
+      },
+      "seconds": 4.182
+    },
+    "019": {
+      "status": "generated",
+      "flags": [],
+      "metadata_sha256": "3376db49f00acfc40633803c4306d37f302dd61cda23fcc37d44995ef7cd8775",
+      "variants": {
+        "light": {
+          "sha256": "60b7c946b0a232c8649111c2a4a539684473b94143af23c22137290e234d6271",
+          "bytes": 673568,
+          "size": [
+            1440,
+            1440
+          ]
+        },
+        "dark": {
+          "sha256": "6cb6b3271f56e602c6d3c38bb1ef53261af6fce24d8c1db4696ca0e7c49a07a0",
+          "bytes": 619424,
+          "size": [
+            1440,
+            1440
+          ]
+        }
+      },
+      "backdrop": {
+        "light": {
+          "sha256": "5ef8cdddea6054a6f3dfacde680e6ea0ff2819d7b1f23f3ceacee8dac8240c02",
+          "bytes": 9830,
+          "size": [
+            270,
+            600
+          ],
+          "fit_method": "quadratic_rgb",
+          "mean_rgb": [
+            173,
+            191,
+            202
+          ],
+          "edge_rgb": [
+            172,
+            190,
+            200
+          ],
+          "clock_rgb": [
+            42,
+            38,
+            34
+          ],
+          "clock_contrast_ratio": 6.849085
+        },
+        "dark": {
+          "sha256": "70073fb3b39f33cae87e04f0809ac45d08300670783af25ce6ac2fe0c36afd24",
+          "bytes": 11380,
+          "size": [
+            270,
+            600
+          ],
+          "fit_method": "quadratic_rgb",
+          "mean_rgb": [
+            13,
+            55,
+            91
+          ],
+          "edge_rgb": [
+            12,
+            52,
+            88
+          ],
+          "clock_rgb": [
+            232,
+            225,
+            212
+          ],
+          "clock_contrast_ratio": 7.045117
+        }
+      },
+      "seconds": 4.223
+    },
+    "029": {
+      "status": "generated",
+      "flags": [],
+      "metadata_sha256": "29d5e194d91e9d9e82b608058b8c014770c9a4348f0e5c2047a5c2b881036ba0",
+      "variants": {
+        "light": {
+          "sha256": "e221b5e4a46e17043305ff706d0a627064cec5fb4c04b32d8ccbc2218d3ca0b0",
+          "bytes": 914070,
+          "size": [
+            1440,
+            1440
+          ]
+        },
+        "dark": {
+          "sha256": "0113c507398ca3c5f34887768a033673cd366bc27199a40242c8096aa6fb8f35",
+          "bytes": 935282,
+          "size": [
+            1440,
+            1440
+          ]
+        }
+      },
+      "backdrop": {
+        "light": {
+          "sha256": "d9f9789acdf4a84112c0a1491a84898b00bbe62263154a99786484166c56c66e",
+          "bytes": 7166,
+          "size": [
+            270,
+            600
+          ],
+          "fit_method": "quadratic_rgb",
+          "mean_rgb": [
+            164,
+            193,
+            215
+          ],
+          "edge_rgb": [
+            164,
+            193,
+            215
+          ],
+          "clock_rgb": [
+            42,
+            38,
+            34
+          ],
+          "clock_contrast_ratio": 7.076311
+        },
+        "dark": {
+          "sha256": "106a939af4f839ac62011478745c17573480a3632b05a0cc1f014fe0b65e396f",
+          "bytes": 2728,
+          "size": [
+            270,
+            600
+          ],
+          "fit_method": "quadratic_rgb",
+          "mean_rgb": [
+            18,
+            36,
+            62
+          ],
+          "edge_rgb": [
+            18,
+            36,
+            63
+          ],
+          "clock_rgb": [
+            232,
+            225,
+            212
+          ],
+          "clock_contrast_ratio": 11.201476
+        }
+      },
+      "seconds": 4.624
+    },
+    "061": {
+      "status": "generated",
+      "flags": [],
+      "metadata_sha256": "cdd8caa08ef9a26ad10d5cbe5b2f65fdce4bb9ad91e4e14243bb2ccf447508d1",
+      "variants": {
+        "light": {
+          "sha256": "2264dea2916c0bb782d70cefaa9630595901dcb1165017d60919bcd22f298a35",
+          "bytes": 745526,
+          "size": [
+            1440,
+            1440
+          ]
+        },
+        "dark": {
+          "sha256": "a49c5e300200a2e05117e743079994aa89369d04d826a7b4a0fc3454e21d9d10",
+          "bytes": 747458,
+          "size": [
+            1440,
+            1440
+          ]
+        }
+      },
+      "backdrop": {
+        "light": {
+          "sha256": "397da27bc27ae28485c89030ac51f6c3f59fe7e965b31bd5462edfa2ae6d7406",
+          "bytes": 10992,
+          "size": [
+            270,
+            600
+          ],
+          "fit_method": "quadratic_rgb",
+          "mean_rgb": [
+            153,
+            199,
+            212
+          ],
+          "edge_rgb": [
+            154,
+            201,
+            213
+          ],
+          "clock_rgb": [
+            42,
+            38,
+            34
+          ],
+          "clock_contrast_ratio": 7.325593
+        },
+        "dark": {
+          "sha256": "1ec176b714e801a65ec5d16172f52a6759f79ac8253b1a1a393ef2fd3d30e982",
+          "bytes": 10764,
+          "size": [
+            270,
+            600
+          ],
+          "fit_method": "quadratic_rgb",
+          "mean_rgb": [
+            7,
+            52,
+            90
+          ],
+          "edge_rgb": [
+            9,
+            52,
+            89
+          ],
+          "clock_rgb": [
+            232,
+            225,
+            212
+          ],
+          "clock_contrast_ratio": 6.693132
+        }
+      },
+      "seconds": 4.327
+    },
+    "076": {
+      "status": "generated",
+      "flags": [],
+      "metadata_sha256": "80881808e003b41ebf88963ab848a6dfec85b28eddf7918471d38fb7bfd5ba80",
+      "variants": {
+        "light": {
+          "sha256": "59e9a78343364919e1633ea0f324ae91e473182a8bab607081b605c660c1f859",
+          "bytes": 756242,
+          "size": [
+            1440,
+            1440
+          ]
+        },
+        "dark": {
+          "sha256": "c10c204c4900bc01ecb33e0c62b3c6389a2adc1f60f1dbdd064f82451b8643e3",
+          "bytes": 913144,
+          "size": [
+            1440,
+            1440
+          ]
+        }
+      },
+      "backdrop": {
+        "light": {
+          "sha256": "c58e65072cbf3e1820a932f51bf0b36199917a9e32d127b5e87416553e9c4e03",
+          "bytes": 8554,
+          "size": [
+            270,
+            600
+          ],
+          "fit_method": "quadratic_rgb",
+          "mean_rgb": [
+            195,
+            197,
+            203
+          ],
+          "edge_rgb": [
+            194,
+            196,
+            203
+          ],
+          "clock_rgb": [
+            42,
+            38,
+            34
+          ],
+          "clock_contrast_ratio": 7.913353
+        },
+        "dark": {
+          "sha256": "d300dfbd9aba5eca6395b033a0b23a1be67f66aed703057a792d81b46ca2c0ba",
+          "bytes": 7356,
+          "size": [
+            270,
+            600
+          ],
+          "fit_method": "quadratic_rgb",
+          "mean_rgb": [
+            141,
+            42,
+            24
+          ],
+          "edge_rgb": [
+            139,
+            42,
+            24
+          ],
+          "clock_rgb": [
+            232,
+            225,
+            212
+          ],
+          "clock_contrast_ratio": 5.26973
+        }
+      },
+      "seconds": 4.398
+    },
+    "090": {
+      "status": "generated",
+      "flags": [],
+      "metadata_sha256": "f61a5d002fb0d187abaa9f2a8beeb2aef1ee111bbfef02ae83269cff0f5ae668",
+      "variants": {
+        "light": {
+          "sha256": "89d27763af95b77d27cfa33decb2c5528e94bfe55711e10dad983911a5381956",
+          "bytes": 1032676,
+          "size": [
+            1440,
+            1440
+          ]
+        },
+        "dark": {
+          "sha256": "60031d87cb33af4dcf3151248348818b891732e1c61ffe182e926da78d71579f",
+          "bytes": 985002,
+          "size": [
+            1440,
+            1440
+          ]
+        }
+      },
+      "backdrop": {
+        "light": {
+          "sha256": "eb24b0a8bad855d5aee4d0314496273e292f719ea5d2231892cb9d3aafc8ad67",
+          "bytes": 9482,
+          "size": [
+            270,
+            600
+          ],
+          "fit_method": "quadratic_rgb",
+          "mean_rgb": [
+            162,
+            183,
+            196
+          ],
+          "edge_rgb": [
+            160,
+            182,
+            195
+          ],
+          "clock_rgb": [
+            42,
+            38,
+            34
+          ],
+          "clock_contrast_ratio": 6.340631
+        },
+        "dark": {
+          "sha256": "b3789e91cb26ca1ba014bc8f874705920d44ef7496c2b8a4a554d1edf400bec1",
+          "bytes": 6426,
+          "size": [
+            270,
+            600
+          ],
+          "fit_method": "quadratic_rgb",
+          "mean_rgb": [
+            15,
+            29,
+            55
+          ],
+          "edge_rgb": [
+            15,
+            29,
+            56
+          ],
+          "clock_rgb": [
+            232,
+            225,
+            212
+          ],
+          "clock_contrast_ratio": 10.976159
+        }
+      },
+      "seconds": 4.783
+    }
+  },
+  "clock_anchor_overrides_sha256": "1a97594bd918ce82f5f48611f59fd495c3c916ee2fb12d63afa5eb28e63f7b50"
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": 3,
+  "fold_id": "No. 003",
+  "edition": 2028,
+  "name": "Jaguar",
+  "family": "Animal",
+  "pose": "seated",
+  "paper": [
+    "gold"
+  ],
+  "field_note": "",
+  "field_note_source": "",
+  "editorial_status": "missing",
+  "anchor": {
+    "clock": {
+      "x": 0.5,
+      "y": 0.36,
+      "scale": 0.88
+    },
+    "quiet": {
+      "x": 0.5,
+      "y": 0.42,
+      "scale": 0.88
+    }
+  },
+  "occlusion_mask_bbox": [
+    0.165278,
+    0.029861,
+    0.834722,
+    0.970139
+  ],
+  "canvas_normalization": {
+    "scale": 1.4895489548954894,
+    "fit": "94% square, Lanczos"
+  },
+  "provenance": {
+    "kind": "ai_study_cutout",
+    "source": "assets/wallpapers/originals/light/003-jaguar.png",
+    "source_sha256": "0b31699844a5ad93a75a7e7b8390389ed06a06506b55b6f4141a3293ce888d61",
+    "cutout_model": {
+      "name": "onnx-community/BiRefNet-ONNX",
+      "revision": "534d3c82d3bb8b2f0867db6dfbc3a525b8e42f67",
+      "weights_sha256": "58f621f00f5d756097615970a88a791584600dcf7c45b18a0a6267535a1ebd3c",
+      "licence_text": "license: mit",
+      "licence_source": "https://huggingface.co/onnx-community/BiRefNet-ONNX/blob/534d3c82d3bb8b2f0867db6dfbc3a525b8e42f67/README.md"
+    },
+    "description": "AI-generated paper-sculpture image, cut out; not a verified foldable model."
+  },
+  "art_status": "candidate",
+  "release_approved": false,
+  "variants": {
+    "dark": {
+      "sha256": "d984b7957f6a347f29f6197aec3fb4f3edbf6db1de6614ce00cad2228bfaa966",
+      "bytes": 984984,
+      "size": [
+        1440,
+        1440
+      ]
+    }
+  }
+}

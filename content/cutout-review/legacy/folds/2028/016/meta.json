@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": 16,
+  "fold_id": "No. 016",
+  "edition": 2028,
+  "name": "Common Swallowtail",
+  "family": "Insect",
+  "pose": "at rest",
+  "paper": [
+    "gold"
+  ],
+  "field_note": "",
+  "field_note_source": "",
+  "editorial_status": "missing",
+  "anchor": {
+    "clock": {
+      "x": 0.5,
+      "y": 0.36,
+      "scale": 0.88
+    },
+    "quiet": {
+      "x": 0.5,
+      "y": 0.42,
+      "scale": 0.88
+    }
+  },
+  "occlusion_mask_bbox": [
+    0.029861,
+    0.136806,
+    0.970139,
+    0.863194
+  ],
+  "canvas_normalization": {
+    "scale": 1.7010050251256281,
+    "fit": "94% square, Lanczos"
+  },
+  "provenance": {
+    "kind": "ai_study_cutout",
+    "source": "assets/wallpapers/originals/light/016-common-swallowtail.png",
+    "source_sha256": "6739fe6ae3134748276fa11befde5e36a6b28b45cf7d979df474f43a7df5be4f",
+    "cutout_model": {
+      "name": "onnx-community/BiRefNet-ONNX",
+      "revision": "534d3c82d3bb8b2f0867db6dfbc3a525b8e42f67",
+      "weights_sha256": "58f621f00f5d756097615970a88a791584600dcf7c45b18a0a6267535a1ebd3c",
+      "licence_text": "license: mit",
+      "licence_source": "https://huggingface.co/onnx-community/BiRefNet-ONNX/blob/534d3c82d3bb8b2f0867db6dfbc3a525b8e42f67/README.md"
+    },
+    "description": "AI-generated paper-sculpture image, cut out; not a verified foldable model."
+  },
+  "art_status": "candidate",
+  "release_approved": false,
+  "variants": {
+    "dark": {
+      "sha256": "0927e72ebba3e694c5c633c4387a776e2fab71d390e74fe28ff42941842b4b89",
+      "bytes": 1029870,
+      "size": [
+        1440,
+        1440
+      ]
+    }
+  }
+}

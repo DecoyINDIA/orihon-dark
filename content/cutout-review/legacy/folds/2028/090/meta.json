@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": 90,
+  "fold_id": "No. 090",
+  "edition": 2028,
+  "name": "Waratah",
+  "family": "Flower",
+  "pose": "single bloom",
+  "paper": [
+    "beni"
+  ],
+  "field_note": "",
+  "field_note_source": "",
+  "editorial_status": "missing",
+  "anchor": {
+    "clock": {
+      "x": 0.5,
+      "y": 0.36,
+      "scale": 0.88
+    },
+    "quiet": {
+      "x": 0.5,
+      "y": 0.42,
+      "scale": 0.88
+    }
+  },
+  "occlusion_mask_bbox": [
+    0.15625,
+    0.029861,
+    0.843056,
+    0.970139
+  ],
+  "canvas_normalization": {
+    "scale": 1.2320291173794358,
+    "fit": "94% square, Lanczos"
+  },
+  "provenance": {
+    "kind": "ai_study_cutout",
+    "source": "assets/wallpapers/originals/light/090-waratah.png",
+    "source_sha256": "875606b510fba550e3f5e4a052d07433beb0b8b0dc0af7b844c9c378e07af902",
+    "cutout_model": {
+      "name": "onnx-community/BiRefNet-ONNX",
+      "revision": "534d3c82d3bb8b2f0867db6dfbc3a525b8e42f67",
+      "weights_sha256": "58f621f00f5d756097615970a88a791584600dcf7c45b18a0a6267535a1ebd3c",
+      "licence_text": "license: mit",
+      "licence_source": "https://huggingface.co/onnx-community/BiRefNet-ONNX/blob/534d3c82d3bb8b2f0867db6dfbc3a525b8e42f67/README.md"
+    },
+    "description": "AI-generated paper-sculpture image, cut out; not a verified foldable model."
+  },
+  "art_status": "candidate",
+  "release_approved": false,
+  "variants": {
+    "dark": {
+      "sha256": "f4fd81f520406747016f55732414abb3623e76e06ceefa3cd20cab8b80a941ff",
+      "bytes": 1014104,
+      "size": [
+        1440,
+        1440
+      ]
+    }
+  }
+}

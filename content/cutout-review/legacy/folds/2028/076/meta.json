@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": 76,
+  "fold_id": "No. 076",
+  "edition": 2028,
+  "name": "Common Raven",
+  "family": "Bird",
+  "pose": "preening",
+  "paper": [
+    "kuro"
+  ],
+  "field_note": "",
+  "field_note_source": "",
+  "editorial_status": "missing",
+  "anchor": {
+    "clock": {
+      "x": 0.5,
+      "y": 0.36,
+      "scale": 0.88
+    },
+    "quiet": {
+      "x": 0.5,
+      "y": 0.42,
+      "scale": 0.88
+    }
+  },
+  "occlusion_mask_bbox": [
+    0.13125,
+    0.029861,
+    0.868056,
+    0.970139
+  ],
+  "canvas_normalization": {
+    "scale": 1.4814004376367615,
+    "fit": "94% square, Lanczos"
+  },
+  "provenance": {
+    "kind": "ai_study_cutout",
+    "source": "assets/wallpapers/originals/light/076-common-raven.png",
+    "source_sha256": "9ccdbc739aef4246889c74d187b5551055aeeb8d4ed2c4c71edfee4c1fe06128",
+    "cutout_model": {
+      "name": "onnx-community/BiRefNet-ONNX",
+      "revision": "534d3c82d3bb8b2f0867db6dfbc3a525b8e42f67",
+      "weights_sha256": "58f621f00f5d756097615970a88a791584600dcf7c45b18a0a6267535a1ebd3c",
+      "licence_text": "license: mit",
+      "licence_source": "https://huggingface.co/onnx-community/BiRefNet-ONNX/blob/534d3c82d3bb8b2f0867db6dfbc3a525b8e42f67/README.md"
+    },
+    "description": "AI-generated paper-sculpture image, cut out; not a verified foldable model."
+  },
+  "art_status": "candidate",
+  "release_approved": false,
+  "variants": {
+    "dark": {
+      "sha256": "925b60c86c6194ad559799d29006f447369c74addcee334fdf3eb8386cdfc56e",
+      "bytes": 718610,
+      "size": [
+        1440,
+        1440
+      ]
+    }
+  }
+}

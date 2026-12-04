@@ -1,0 +1,495 @@
+{
+  "generated_utc": "2026-12-02T10:25:31.225829+00:00",
+  "build": {
+    "result": "passed",
+    "command": ":core:test :app:testDebugUnitTest :app:lintDebug :app:assembleDebug :app:assembleDebugAndroidTest --continue --console=plain --no-daemon",
+    "log": "build/reports/verification/android-delivery.log",
+    "retained_log": "docs/evidence/android-build.txt"
+  },
+  "unit_tests": {
+    "core": {
+      "total": {
+        "tests": 63,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "suites": [
+        {
+          "name": "com.orihon.core.CalendarTest",
+          "tests": 12,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "name": "com.orihon.core.ClockTest",
+          "tests": 10,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "name": "com.orihon.core.OwnershipTest",
+          "tests": 5,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "name": "com.orihon.core.PageTurnTest",
+          "tests": 7,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "name": "com.orihon.core.PreludeTest",
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "name": "com.orihon.core.ScheduleTest",
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "name": "com.orihon.core.ShuffleHistoryTest",
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "name": "com.orihon.core.ShuffleTest",
+          "tests": 11,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      ]
+    },
+    "app": {
+      "total": {
+        "tests": 21,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "suites": [
+        {
+          "name": "com.orihon.app.billing.PurchaseSignatureVerifierTest",
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "name": "com.orihon.app.data.CatalogueLocalizationTest",
+          "tests": 6,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "name": "com.orihon.app.data.CatalogueTranslationAssetsTest",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "name": "com.orihon.app.data.PaywallPromptsTest",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        },
+        {
+          "name": "com.orihon.app.platform.WallpaperRendererTest",
+          "tests": 3,
+          "failures": 0,
+          "errors": 0,
+          "skipped": 0
+        }
+      ]
+    }
+  },
+  "lint": {
+    "errors": 0,
+    "warnings": 51,
+    "warning_ids": {
+      "ApplySharedPref": 5,
+      "InlinedApi": 1,
+      "OldTargetApi": 1,
+      "UnusedAttribute": 1,
+      "ConfigurationScreenWidthHeight": 1,
+      "LocalContextResourcesRead": 7,
+      "PluralsCandidate": 6,
+      "ObsoleteSdkInt": 1,
+      "UnusedResources": 8,
+      "MonochromeLauncherIcon": 1,
+      "UseKtx": 19
+    }
+  },
+  "artifacts": [
+    {
+      "path": "app/build/outputs/apk/debug/app-debug.apk",
+      "bytes": 16175413,
+      "sha256": "52686a760329507fc1ebaa3d79a153796f1ee10e4ed687340f5ea23c24ee57fd"
+    },
+    {
+      "path": "app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk",
+      "bytes": 1146238,
+      "sha256": "21530efec1ef2fa93f070f712990fbf905a9a985e7ff00405f8299a2dcfb7a92"
+    },
+    {
+      "path": "build/reports/clock/reference-clock.json",
+      "bytes": 2796,
+      "sha256": "8b9f15a55c308b7a43ae09ab59fdb266c05c63f1e261774e8c73331c1de0ef61"
+    }
+  ],
+  "clock_proof": {
+    "scope": "reference",
+    "passed": true,
+    "fold_paths": [
+      "folds/2028/001",
+      "folds/2028/035",
+      "folds/2028/189"
+    ],
+    "frames": 8640,
+    "minutes_per_fold": 1440,
+    "variants": [
+      "light",
+      "dark"
+    ],
+    "width": 1080,
+    "height": 2400,
+    "sdk": 35,
+    "hour_format": "24",
+    "graphics": "Robolectric native Android/Skia",
+    "asset_sha256": {
+      "folds/2028/001/meta.json": "c76f105aceadcdfb62ed2664beb1a898abe22d230634db850e608c6dfbc917ef",
+      "folds/2028/001/subject_light.webp": "aaf1f390c0fbd81d7c3b3c2a4ba86932dffc5a3a11c73c6acf64eaca5481155e",
+      "folds/2028/001/subject_dark.webp": "57bb70836e3d5c6976faa382141eee14816fd6cc4920fbf6a6926aef91eb8b37",
+      "folds/2028/035/meta.json": "9f201b926017503b23932b4e247b04cc66591151029130efbf5c61056f752986",
+      "folds/2028/035/subject_light.webp": "2debaf3ab1b076ce5c69969e2129481b12aacfd283cc52b83cc6cbfad6357193",
+      "folds/2028/035/subject_dark.webp": "12fd4611d9d4a97d5352b1949745c4e26c484cd2781ff706efa6d3057a234f81",
+      "folds/2028/189/meta.json": "d3cc27f28f2aae3edf43841be99cb810874f3b19f6081cc4a50e1bc90fa6310b",
+      "folds/2028/189/subject_light.webp": "968adccb2f598403ebad9f5de88b582c87ca5e2ebd6169421d6656ce41840564",
+      "folds/2028/189/subject_dark.webp": "303bfc0cdba6ee3dcd8b639865224737acc431c8eebd5a03967e408a40126e6a"
+    },
+    "source_sha256": {
+      "app/src/main/java/com/orihon/app/platform/WallpaperRenderer.kt": "8e769610d26963d4d9364998876bab50cfb4851cc99d1d2fb5af7d88efdef64f",
+      "app/src/main/java/com/orihon/app/platform/WallpaperScene.kt": "ad45d20359b39b69d4a8a98680e85ed657c1f5b8231f4644bab2f2911e50e3f9",
+      "app/src/main/res/font/fraunces.ttf": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb",
+      "app/src/main/res/font/fraunces_italic.ttf": "b24448c43702fac4ee856781d461a0dfba8d8e594b6e8e190234b75fed2c0e01",
+      "app/src/main/res/font/fraunces_light.ttf": "2b72d0fb713f6f6a2fe3864c0d0cf4ad21e0a5f084f62c570b9b6ad31a76c82a",
+      "app/src/main/res/font/fraunces_light_italic.ttf": "367c78ba89cb25a9f447a36a9f106115e28fd8e96daf55b50a15fb0143990f65",
+      "app/src/main/res/font/fraunces_soft.ttf": "9609dc76092271da6c649dc8e6c4b593389d42f929e0e148ecc5de08ce25ee96",
+      "app/src/main/res/font/instrument_medium.ttf": "aff6ebdd95ce7bf949b4306b7e851d5629dd377703ba6973ea0f3cc7f8c9d1b7",
+      "app/src/main/res/font/instrument_sans.ttf": "b24f1812584816958afcf22e22d08e44318c5e51651e25d2438efdde389b33b1",
+      "app/src/test/java/com/orihon/app/platform/WallpaperRendererTest.kt": "552102da72a2eecc7981f7f4ea2c31d33170aba530cb21ff6026424c26fb55da",
+      "core/src/main/kotlin/com/orihon/core/Clock.kt": "4ac96da791f3aa93d3e37dcb143353be60b6f3f0fa79bc13e7f2f81c387ee26f"
+    }
+  },
+  "layoutlib_previews": [
+    "build/reports/compose-previews/com/orihon/app/ui/ScreenPreviewsKt/ClockPreview_0.png",
+    "build/reports/compose-previews/com/orihon/app/ui/ScreenPreviewsKt/SettingsPreview_0.png",
+    "build/reports/compose-previews/com/orihon/app/ui/ScreenPreviewsKt/TodayPreview_0.png",
+    "build/reports/compose-previews/com/orihon/app/ui/ScreenPreviewsKt/YearBookPreview_0.png"
+  ],
+  "instrumentation": {
+    "status": "passed",
+    "tests": 15,
+    "failures": 0,
+    "elapsed_seconds": 182.885,
+    "runner_summary": "OK (15 tests)",
+    "instrumentation_code": -1,
+    "device_api": 36,
+    "environment": "API 36 AOSP automated test device, software TCG CPU emulation, 2 CPU cores, 2560 MB guest RAM",
+    "log": "build/reports/emulator-api36/instrumentation-final.txt",
+    "log_sha256": "714bf4bcf434b76ea7a0136f582fb783eec42120ec646ca8f2c69b809675c368",
+    "suite_counts": {
+      "com.orihon.app.data.RepositoryTransactionTest": 8,
+      "com.orihon.app.sharing.ShareCardsTest": 5,
+      "com.orihon.app.ui.OrihonSmokeTest": 1,
+      "com.orihon.app.ui.PaywallAccessibilityTest": 1
+    },
+    "passed_cases": [
+      {
+        "class": "com.orihon.app.data.RepositoryTransactionTest",
+        "test": "onlyMatchingPresentationTokenCommits",
+        "current": "1"
+      },
+      {
+        "class": "com.orihon.app.data.RepositoryTransactionTest",
+        "test": "failedWriteReportsFailureAndRestoresPreviousMemory",
+        "current": "2"
+      },
+      {
+        "class": "com.orihon.app.data.RepositoryTransactionTest",
+        "test": "openingTodayAndRenderingPreviewDoesNotApplyOrConsume",
+        "current": "3"
+      },
+      {
+        "class": "com.orihon.app.data.RepositoryTransactionTest",
+        "test": "lockOnlyStaticSelectionDoesNotChangeExistingLivePage",
+        "current": "4"
+      },
+      {
+        "class": "com.orihon.app.data.RepositoryTransactionTest",
+        "test": "stagedPageSurvivesRecreationWithoutBeingApplied",
+        "current": "5"
+      },
+      {
+        "class": "com.orihon.app.data.RepositoryTransactionTest",
+        "test": "canceledPickerKeepsPreviouslyAppliedPage",
+        "current": "6"
+      },
+      {
+        "class": "com.orihon.app.data.RepositoryTransactionTest",
+        "test": "freeUserCannotStageAnArchiveByCallingTheRepository",
+        "current": "7"
+      },
+      {
+        "class": "com.orihon.app.data.RepositoryTransactionTest",
+        "test": "missingArtworkFrameCannotConfirmAnApply",
+        "current": "8"
+      },
+      {
+        "class": "com.orihon.app.sharing.ShareCardsTest",
+        "test": "weeklyAndYearCardsUseRealHistoryAndProduceReadableImages",
+        "current": "9"
+      },
+      {
+        "class": "com.orihon.app.sharing.ShareCardsTest",
+        "test": "compositionDateAndIdentityCannotBeMislabelled",
+        "current": "10"
+      },
+      {
+        "class": "com.orihon.app.sharing.ShareCardsTest",
+        "test": "unavailableArtAndFutureDatesCannotBeExportedAsRealDailyPages",
+        "current": "11"
+      },
+      {
+        "class": "com.orihon.app.sharing.ShareCardsTest",
+        "test": "shareIsReadablePngWithNarrowReadGrantAndNoPreviewStoreLink",
+        "current": "12"
+      },
+      {
+        "class": "com.orihon.app.sharing.ShareCardsTest",
+        "test": "anotherShareNeverOverwritesAnExistingUri",
+        "current": "13"
+      },
+      {
+        "class": "com.orihon.app.ui.OrihonSmokeTest",
+        "test": "navigationAndAppearanceSurviveActivityRecreation",
+        "current": "14"
+      },
+      {
+        "class": "com.orihon.app.ui.PaywallAccessibilityTest",
+        "test": "dismissalStaysVisibleOnSmallScreenWithLargeText",
+        "current": "15"
+      }
+    ],
+    "art_precompilation": {
+      "mode": "speed",
+      "force": true,
+      "packages": {
+        "com.orihon.app.debug": "Success",
+        "com.orihon.app.debug.test": "Success"
+      },
+      "apks_unchanged": true
+    },
+    "initial_attempt": {
+      "status": "startup_timeout_before_tests",
+      "counted_as_passed": false,
+      "cause_observed": "ActivityManager startup timeout; captured main stack was Android libz/ART DEX extraction and class loading. Stock Phone startup ANRs occurred concurrently under high guest CPU pressure.",
+      "logs": [
+        "build/reports/emulator-api36/instrumentation-final-startup-failure.txt",
+        "build/reports/emulator-api36/startup-anr-logcat.txt",
+        "build/reports/emulator-api36/startup-anr-stack.txt"
+      ],
+      "retained_anr_stack": "docs/evidence/runtime-startup-anr.txt",
+      "retained_runner_log": "docs/evidence/android-startup-failure.txt"
+    },
+    "limitations": [
+      "ATD disables normal screen rendering and omits wallpaper picker and Play Store.",
+      "The final functional test pass required standard ART precompilation after a software-emulator startup timeout; it is not cold-start performance evidence.",
+      "This run does not establish physical-device OEM, midnight, battery, motion, display or Play purchase acceptance."
+    ],
+    "emulator_stopped": true,
+    "retained_log": "docs/evidence/android-instrumentation.txt"
+  },
+  "source_commit": "02e43384d6ff7c6f08489e4f97bdd9b8e451f4ad",
+  "final_runtime_share_cards": {
+    "files": [
+      {
+        "path": "build/reports/emulator-api36/shares-final/orihon-fold-1-992c8f16-f686-4bcb-bb6e-b3b640141d1f.png",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 221918,
+        "sha256": "2e2883c7fd438d866c2a5372161efee08b404cc458b4042205b1a2901b550500"
+      },
+      {
+        "path": "build/reports/emulator-api36/shares-final/orihon-fold-35-512507fa-5584-42fa-8f06-e50bf9366f88.png",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 235435,
+        "sha256": "5e6dd70eb545f0c280b58a3266cc47881acaf419efd340c77fb0326cc1582115"
+      },
+      {
+        "path": "build/reports/emulator-api36/shares-final/orihon-fold-35-f1242c39-9fb2-46bf-a31a-734d1e3e4ab6.png",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 235435,
+        "sha256": "5e6dd70eb545f0c280b58a3266cc47881acaf419efd340c77fb0326cc1582115"
+      },
+      {
+        "path": "build/reports/emulator-api36/shares-final/orihon-week-2028-01-01-21d63432-54af-4ca6-91af-85130ffd05d6.png",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 86041,
+        "sha256": "5ea06e442eab5282d66444667e79acdbecc4aa4d14325b84ad791aa0fa69cc38"
+      },
+      {
+        "path": "build/reports/emulator-api36/shares-final/orihon-year-2028-4d80d9e7-6dd6-42eb-b45d-ea951e74f39b.png",
+        "width": 1080,
+        "height": 1350,
+        "bytes": 53953,
+        "sha256": "352e9abb808c16f7c715dd2e40f2c7be60b1ff8365f39ea7e8dd2d11f0298888"
+      }
+    ],
+    "fixture": "Reference Crane 001 for 1 January 2028, empty opened-history ledger; weekly export covers 26 December 2027–1 January 2028, six December placeholders labelled Another Edition and the actual Crane on 1 January; annual export has 366 pages, 0 opened, an unfilled Jan 1 marker and future dates blank.",
+    "visually_inspected": [
+      "fold-1",
+      "week-2028-01-01",
+      "year-2028"
+    ]
+  },
+  "python": {
+    "checked_utc": "2026-12-02T10:04:34.433466+00:00",
+    "checks": [
+      {
+        "name": "content-validation",
+        "command": [
+          "tools/content/validate_content.py"
+        ],
+        "exit_code": 0,
+        "log": "build/reports/verification/content-validation.txt",
+        "retained_log": "docs/evidence/content-validation.txt"
+      },
+      {
+        "name": "content-tests",
+        "command": [
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tools/content",
+          "-p",
+          "test_*.py"
+        ],
+        "exit_code": 0,
+        "log": "build/reports/verification/content-tests.txt",
+        "tests": 21,
+        "retained_log": "docs/evidence/content-tests.txt"
+      },
+      {
+        "name": "localization-validation",
+        "command": [
+          "tools/i18n/validate.py"
+        ],
+        "exit_code": 0,
+        "log": "build/reports/verification/localization-validation.txt",
+        "retained_log": "docs/evidence/localization-validation.txt"
+      },
+      {
+        "name": "localization-tests",
+        "command": [
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tools/i18n",
+          "-p",
+          "test_*.py"
+        ],
+        "exit_code": 0,
+        "log": "build/reports/verification/localization-tests.txt",
+        "tests": 8,
+        "retained_log": "docs/evidence/localization-tests.txt"
+      }
+    ]
+  },
+  "production_preflight": {
+    "production_release_approved": false,
+    "gates": {
+      "content": {
+        "exit_code": 1,
+        "blocked": true,
+        "reported_errors": 211
+      },
+      "localization": {
+        "exit_code": 1,
+        "blocked": true
+      },
+      "clock": {
+        "exit_code": 1,
+        "blocked": true
+      }
+    }
+  },
+  "hosted_ci": {
+    "commit": "7dd355d2206f03e28579aa9577505ae13372724e",
+    "run_id": 46857274224,
+    "url": "https://github.com/DecoyINDIA/orihon/actions/runs/46857274224",
+    "conclusion": "success",
+    "scope": "Python validation/tests, JVM suites, lint and debug assembly; instrumentation was run separately on the locally delivered APK."
+  },
+  "passing_test_total": 128,
+  "retained_visuals": [
+    "docs/screenshots/today.png",
+    "docs/screenshots/year-book.png",
+    "docs/screenshots/clock.png",
+    "docs/screenshots/settings.png",
+    "docs/screenshots/share-fold.png",
+    "docs/screenshots/share-week.png",
+    "docs/screenshots/share-year.png"
+  ],
+  "delivery": {
+    "filename": "orihon-preview.apk",
+    "bytes": 16175413,
+    "sha256": "52686a760329507fc1ebaa3d79a153796f1ee10e4ed687340f5ea23c24ee57fd",
+    "variant": "debug reference preview",
+    "production_release_approved": false
+  },
+  "retained_evidence_sha256": {
+    "docs/evidence/android-build.txt": "bd5e280bb3af88c1d23a41b352806c39b293e23d655e347d6a63de53fdc65354",
+    "docs/evidence/android-instrumentation.txt": "714bf4bcf434b76ea7a0136f582fb783eec42120ec646ca8f2c69b809675c368",
+    "docs/evidence/android-startup-failure.txt": "cc376fcd260b55a01f82c04af5e0a9ead88516f600131a38bdea1a3e05b10a8d",
+    "docs/evidence/content-tests.txt": "36c07c046ff69074ccf1225e2700f321bef7fded56da06e8b53dca088dcdbecf",
+    "docs/evidence/content-validation.txt": "53ee43820fcaa1a6c83f834514d13e924d1152a326efda3119c62e97bcc69290",
+    "docs/evidence/localization-tests.txt": "489d8fec4214192d21ef621f802a943fb57007a29204410d590ff3ceb58c5003",
+    "docs/evidence/localization-validation.txt": "8074c6f45b9aba581664338ab9aab6019d213d2f1f96af4b6126fb7ad6981b81",
+    "docs/evidence/reference-clock.json": "8b9f15a55c308b7a43ae09ab59fdb266c05c63f1e261774e8c73331c1de0ef61",
+    "docs/evidence/release-clock.txt": "80efa442e8dce43f5d7ba4ebe8f7ce201995b6755f9c3095845270c7d0ae2252",
+    "docs/evidence/release-content.json": "d7557461196955effb1c695743643a8dd60a7f31a3b9a5fc6a0c1904e83791fe",
+    "docs/evidence/release-content.txt": "bf25a8013cd3a39737814d01e7c011807643b7e4251e07707dc7c9598c8df211",
+    "docs/evidence/release-localization.txt": "505eabd3333f9e740e408a3a8e3768a0e0c2f8d7c768f7bd58f8f7be9e4fdcb1",
+    "docs/evidence/release-preflight.json": "586d58206f3860f18cd08249479dbc878e70e16be4fbdc6a3bfc656ebe2b6fd6",
+    "docs/evidence/runtime-startup-anr.txt": "4761a2b19cfba5b2b66a528f379e21ebb1a37e4d8209238f6181ea3d2a92be7b",
+    "docs/screenshots/today.png": "8a63f4467dfcd809ce44e8b32f988115e62ebe6b50ea155fc55637d96b1c9c79",
+    "docs/screenshots/year-book.png": "2c648ab6127a9834551b2a8584aa669c29f61b8615166bab97fa425a5cfd95bc",
+    "docs/screenshots/clock.png": "4b3ada1da07f2a3188580cbefcd533c439f655132966a405912b8a59528742de",
+    "docs/screenshots/settings.png": "eb78d63cfdc8111007d8ad3049ca1d2b8e60820cfdef2881a0bfd5f503a91add",
+    "docs/screenshots/share-fold.png": "2e2883c7fd438d866c2a5372161efee08b404cc458b4042205b1a2901b550500",
+    "docs/screenshots/share-week.png": "5ea06e442eab5282d66444667e79acdbecc4aa4d14325b84ad791aa0fa69cc38",
+    "docs/screenshots/share-year.png": "352e9abb808c16f7c715dd2e40f2c7be60b1ff8365f39ea7e8dd2d11f0298888"
+  }
+}

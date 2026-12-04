@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Generated proposal. Source migration is reviewed separately; do not edit keys casually. -->
+    <string name="ui_12_hour_9ce198" formatted="false">12 hour</string>
+    <string name="ui_24_hour_84f069" formatted="false">24 hour</string>
+    <string name="ui_a_daily_reminder_4e96e9" formatted="false">A daily reminder</string>
+    <string name="ui_a_missed_page_c6bb6c" formatted="false">A missed page</string>
+    <string name="ui_a_new_page_is_waiting_in_an_d2e714" formatted="false">A new page is waiting in an update.</string>
+    <string name="ui_a_page_for_your_phone_aafef6" formatted="false">A page for your phone.</string>
+    <string name="ui_a_page_to_come_984dad" formatted="false">A page to come</string>
+    <string name="ui_a_year_folded_686d24" formatted="false">A year, folded.</string>
+    <string name="ui_a_year_is_taking_shape_82a2b8" formatted="false">A year is taking shape.</string>
+    <string name="ui_about_4efca0" formatted="false">About</string>
+    <string name="ui_about_orihon_and_artwork_credits_6816d1" formatted="false">About Orihon and artwork credits</string>
+    <string name="ui_allow_orihon_notifications_in_your_phone_s_535881" formatted="false">Allow Orihon notifications in your phone’s settings to receive a reminder.</string>
+    <string name="ui_almanac_63556c" formatted="false">Almanac</string>
+    <string name="ui_auto_028624" formatted="false">Auto</string>
+    <string name="ui_auto_moves_the_clock_up_reduces_its_b49b12" formatted="false">Auto moves the clock up, reduces its size, then brings it forward if any numeral is too hidden.</string>
+    <string name="ui_automatic_d461a4" formatted="false">Automatic</string>
+    <string name="ui_awaiting_29_february_c6ac33" formatted="false">Awaiting 29 February</string>
+    <string name="ui_battery_saving_may_delay_reminders_turning_notification_d8e16f" formatted="false">Battery saving may delay reminders. Turning notifications off keeps the wallpaper working.</string>
+    <string name="ui_behind_the_paper_aa02a5" formatted="false">Behind the paper</string>
+    <string name="ui_centre_45c193" formatted="false">Centre</string>
+    <string name="ui_clock_93ff92" formatted="false">Clock</string>
+    <string name="ui_close_7d9eb7" formatted="false">Close</string>
+    <string name="ui_compact_994526" formatted="false">Compact</string>
+    <string name="ui_composition_studies_0dea44" formatted="false">Composition studies</string>
+    <string name="ui_composition_study_not_final_artwork_c9a42a" formatted="false">COMPOSITION STUDY · NOT FINAL ARTWORK</string>
+    <string name="ui_continue_31fbef" formatted="false">Continue</string>
+    <string name="ui_couldn_t_open_wallpaper_settings_on_this_173df4" formatted="false">Couldn\'t open wallpaper settings on this phone.</string>
+    <string name="ui_couldn_t_prepare_this_page_to_share_36093d" formatted="false">Couldn\'t prepare this page to share. Please try again.</string>
+    <string name="ui_couldn_t_save_this_page_cd6e6d" formatted="false">Couldn\'t save this page</string>
+    <string name="ui_couldn_t_set_the_wallpaper_your_phone_f84fc9" formatted="false">Couldn\'t set the wallpaper. Your phone may need permission in Settings → Wallpaper.</string>
+    <string name="ui_crane_cf5445" formatted="false">Crane</string>
+    <string name="ui_date_and_numerals_03a350" formatted="false">Date and numerals</string>
+    <string name="ui_date_only_3280b0" formatted="false">Date only</string>
+    <string name="ui_depth_f1dbc3" formatted="false">Depth</string>
+    <string name="ui_edition_dates_follow_your_phone_s_timezone_240b2c" formatted="false">Edition dates follow your phone’s timezone.</string>
+    <string name="ui_every_downloaded_fold_has_had_its_turn_b1107a" formatted="false">Every downloaded fold has had its turn. Your last fold stays.</string>
+    <string name="ui_explore_orihon_first_cd4daf" formatted="false">Explore Orihon first</string>
+    <string name="ui_face_304afc" formatted="false">Face</string>
+    <string name="ui_finishing_touches_93a32b" formatted="false">Finishing touches</string>
+    <string name="ui_fold_label_d3e3e2" formatted="false">Fold label</string>
+    <string name="ui_fraunces_italic_36c6ae" formatted="false" translatable="false">Fraunces Italic</string>
+    <string name="ui_fraunces_light_84556b" formatted="false" translatable="false">Fraunces Light</string>
+    <string name="ui_fraunces_soft_a79613" formatted="false" translatable="false">Fraunces Soft</string>
+    <string name="ui_help_and_support_3e3825" formatted="false">Help and support</string>
+    <string name="ui_hemisphere_b787dd" formatted="false">Hemisphere</string>
+    <string name="ui_hide_ac20a5" formatted="false">Hide</string>
+    <string name="ui_home_screen_labels_stay_clear_of_your_1ee05a" formatted="false">Home-screen labels stay clear of your dock. Lock-screen paper leaves the system clock room to breathe.</string>
+    <string name="ui_home_screen_live_depth_clock_e460a9" formatted="false">Home screen · live depth clock</string>
+    <string name="ui_in_front_8a5b9b" formatted="false">In front</string>
+    <string name="ui_ink_bone_7d17e6" formatted="false">Ink / bone</string>
+    <string name="ui_inline_99ed40" formatted="false">Inline</string>
+    <string name="ui_instrument_sans_52e1d3" formatted="false" translatable="false">Instrument Sans</string>
+    <string name="ui_iso_6dc87b" formatted="false" translatable="false">ISO</string>
+    <string name="ui_layout_a51190" formatted="false">Layout</string>
+    <string name="ui_left_58eb90" formatted="false">Left</string>
+    <string name="ui_lock_screen_paper_only_66b56c" formatted="false">Lock screen · paper only</string>
+    <string name="ui_long_d1d87c" formatted="false">Long</string>
+    <string name="ui_lotus_a1fa80" formatted="false">Lotus</string>
+    <string name="ui_make_room_for_paper_56123f" formatted="false">Make room for paper.</string>
+    <string name="ui_morpho_18d4f4" formatted="false">Morpho</string>
+    <string name="ui_new_pages_are_needed_your_last_downloaded_9f541a" formatted="false">New pages are needed. Your last downloaded fold stays on your wallpaper.</string>
+    <string name="ui_none_dc937b" formatted="false">None</string>
+    <string name="ui_north_43f853" formatted="false">North</string>
+    <string name="ui_northern_hemisphere_f42f97" formatted="false">Northern hemisphere</string>
+    <string name="ui_numeral_colour_0b4120" formatted="false">Numeral colour</string>
+    <string name="ui_one_fold_one_day_685bae" formatted="false">One fold, one day.</string>
+    <string name="ui_one_reminder_a_day_at_the_time_04c364" formatted="false">One reminder a day, at the time you choose.</string>
+    <string name="ui_open_your_year_book_029e25" formatted="false">Open your Year Book</string>
+    <string name="ui_orihon_2bfb11" formatted="false" translatable="false">orihon</string>
+    <string name="ui_orihon_has_no_account_advertising_sdk_analytics_0ff6d4" formatted="false">Orihon works offline and has no app account. Your settings, opened pages and Shuffle history stay on this phone. Sharing sends the card and text you choose to the app you select. Android app backup is disabled. Uninstalling removes Orihon’s local data.</string>
+    <string name="ui_orihon_is_a_page_a_day_almanac_5f9fa9" formatted="false">Orihon is a page-a-day almanac of folded paper. 366 creatures and flowers, one for each date. Made to be lived with, not scrolled.</string>
+    <string name="ui_orihon_is_your_live_wallpaper_5ed06f" formatted="false">Orihon is your live wallpaper.</string>
+    <string name="ui_otherwise_numerals_follow_your_language_037e02" formatted="false">Otherwise numerals follow your language.</string>
+    <string name="ui_page_order_9a3fae" formatted="false">Page order</string>
+    <string name="ui_paper_only_on_both_screens_0fcc4d" formatted="false">Paper only on both screens</string>
+    <string name="ui_powered_by_solver_c1685e" formatted="false" translatable="false">powered by solver</string>
+    <string name="ui_preparing_your_page_4339de" formatted="false">Preparing your page…</string>
+    <string name="ui_privacy_and_local_data_492ba6" formatted="false">Privacy and local data</string>
+    <string name="ui_read_the_field_note_source_44ab4f" formatted="false">Read the field-note source</string>
+    <string name="ui_reminders_are_off_you_can_enable_them_b9cdc9" formatted="false">Reminders are off. You can enable them in your phone’s notification settings.</string>
+    <string name="ui_reset_clock_settings_0aff11" formatted="false">Reset clock settings</string>
+    <string name="ui_right_883361" formatted="false">Right</string>
+    <string name="ui_set_as_wallpaper_299fde" formatted="false">Set as wallpaper</string>
+    <string name="ui_set_this_fold_as_wallpaper_0023b1" formatted="false">Set this fold as wallpaper</string>
+    <string name="ui_set_today_s_fold_1490be" formatted="false">Set today\'s fold</string>
+    <string name="ui_settings_74a883" formatted="false">Settings</string>
+    <string name="ui_share_a_page_5a5319" formatted="false">Share a page</string>
+    <string name="ui_share_the_year_d3ff77" formatted="false">Share the year</string>
+    <string name="ui_share_this_fold_cbce7c" formatted="false">Share this fold</string>
+    <string name="ui_share_this_week_035dd6" formatted="false">Share this week</string>
+    <string name="ui_short_f5d61e" formatted="false">Short</string>
+    <string name="ui_show_0df6f1" formatted="false">Show</string>
+    <string name="ui_show_the_date_92b307" formatted="false">Show the date</string>
+    <string name="ui_shuffle_317cb3" formatted="false">Shuffle</string>
+    <string name="ui_shuffle_keeps_a_record_on_this_phone_a93a20" formatted="false">Shuffle keeps a record on this phone so a fold won\'t repeat in the same year. A new year begins a fresh order.</string>
+    <string name="ui_size_and_position_69abeb" formatted="false">Size and position</string>
+    <string name="ui_so_the_flowers_bloom_in_your_season_b6d9f0" formatted="false">So the flowers bloom in your season.</string>
+    <string name="ui_south_0dd2da" formatted="false">South</string>
+    <string name="ui_southern_hemisphere_123ced" formatted="false">Southern hemisphere</string>
+    <string name="ui_stacked_c2fed7" formatted="false">Stacked</string>
+    <string name="ui_suggested_from_your_timezone_orihon_never_requests_2cca95" formatted="false">Suggested from your timezone. Orihon never requests your location.</string>
+    <string name="ui_system_time_d34649" formatted="false">System time</string>
+    <string name="ui_the_artwork_credit_is_being_prepared_d8fc6b" formatted="false">The artwork credit is being prepared.</string>
+    <string name="ui_the_date_changed_your_last_fold_stays_a14619" formatted="false">The date changed. Your last fold stays until the calendar catches up.</string>
+    <string name="ui_the_field_note_for_this_page_is_0a4987" formatted="false">The field note for this page is being prepared.</string>
+    <string name="ui_the_first_pages_b74d1b" formatted="false">The first pages.</string>
+    <string name="ui_the_pages_you_lived_with_tomorrow_stays_a0aa63" formatted="false">The pages you lived with. Tomorrow stays folded.</string>
+    <string name="ui_the_same_fold_on_the_same_day_8091d4" formatted="false">The same fold, on the same day, for your half of the world.</string>
+    <string name="ui_the_time_behind_paper_582ada" formatted="false">The time, behind paper.</string>
+    <string name="ui_this_edition_has_ended_your_last_fold_93a63d" formatted="false">This Edition has ended. Your last fold stays.</string>
+    <string name="ui_this_page_is_waiting_for_its_field_16a7eb" formatted="false">This page is waiting for its field note.</string>
+    <string name="ui_this_preview_contains_three_composition_studies_final_d51202" formatted="false">This preview contains three composition studies. Final artwork is still in preparation.</string>
+    <string name="ui_three_supplied_layout_studies_art_approval_and_4f1ab1" formatted="false">Three supplied layout studies. Art approval and the full daily collection are still in progress.</string>
+    <string name="ui_today_2b065c" formatted="false">Today</string>
+    <string name="ui_today_s_page_2d41c9" formatted="false">Today\'s page</string>
+    <string name="ui_today_s_paper_is_set_ca463b" formatted="false">Today\'s paper is set.</string>
+    <string name="ui_typography_fraunces_by_undercase_type_instrument_sans_8f12fc" formatted="false">Typography: Fraunces by Undercase Type; Instrument Sans by Instrument. Both bundled under the SIL Open Font License.</string>
+    <string name="ui_unopened_971826" formatted="false">Unopened</string>
+    <string name="ui_use_latin_numerals_480ab3" formatted="false">Use Latin numerals</string>
+    <string name="ui_use_today_s_real_date_312223" formatted="false">Use today\'s real date</string>
+    <string name="ui_vermilion_88f4d8" formatted="false">Vermilion</string>
+    <string name="ui_wallpaper_settings_closed_you_can_set_the_48783e" formatted="false">Wallpaper settings closed. You can set the page again anytime.</string>
+    <string name="ui_where_the_clock_lives_8723bf" formatted="false">Where the clock lives.</string>
+    <string name="ui_which_half_of_the_world_are_you_4b7bb6" formatted="false">Which half of the world are you in?</string>
+    <string name="ui_year_book_806c08" formatted="false">Year Book</string>
+    <string name="ui_your_almanac_fcd8c3" formatted="false">Your almanac</string>
+    <string name="ui_your_last_downloaded_fold_stays_on_your_4ce968" formatted="false">Your last downloaded fold stays on your phone until the next pages arrive.</string>
+    <string name="ui_your_new_page_is_ready_on_the_d56246" formatted="false">Your new page is ready on the home screen.</string>
+    <string name="ui_your_pages_stay_here_9a53dd" formatted="false">Your pages stay here.</string>
+    <string name="ui_your_phone_s_wallpaper_picker_controls_where_41669d" formatted="false">Your phone’s wallpaper picker controls where a live wallpaper is applied. Orihon hides its clock while your phone is locked.</string>
+    <string name="ui_your_year_book_f3f4c6" formatted="false">Your Year Book.</string>
+    <string name="ui_size_percent">Size · %1$d%%</string>
+    <string name="ui_vertical_percent">Vertical position · %1$d%%</string>
+    <string name="ui_occlusion_percent">Maximum covered per numeral · %1$d%%</string>
+    <string name="ui_onboarding_progress">%1$d of %2$d</string>
+    <string name="ui_reminder_time">Reminder time · %1$s</string>
+    <string name="ui_fold_identity">%1$s · %2$s</string>
+    <string name="ui_edition">Edition %1$d</string>
+    <string name="ui_edition_begins">Edition %1$d begins on 1 January.</string>
+    <string name="ui_family_bird">Bird</string>
+    <string name="ui_family_animal">Animal</string>
+    <string name="ui_family_insect">Insect</string>
+    <string name="ui_family_flower">Flower</string>
+    <string name="ui_app_version" translatable="false">Orihon %1$s</string>
+    <plurals name="ui_edition_book_opened">
+        <item quantity="one">Edition %1$d · %2$d page opened</item>
+        <item quantity="other">Edition %1$d · %2$d pages opened</item>
+    </plurals>
+    <string name="ui_prelude_title">December Prelude 2027</string>
+    <plurals name="ui_period_book_opened">
+        <item quantity="one">%1$s · %2$d page opened</item>
+        <item quantity="other">%1$s · %2$d pages opened</item>
+    </plurals>
+    <string name="ui_welcome_intro">Set folded paper as your wallpaper, with a live clock behind it on your home screen. Your wallpaper works offline.</string>
+    <string name="ui_get_started">Get started</string>
+    <string name="ui_skip_setup">Skip setup</string>
+</resources>

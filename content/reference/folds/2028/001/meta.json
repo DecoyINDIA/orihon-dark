@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": 1,
+  "fold_id": "No. 001",
+  "edition": 2028,
+  "name": "Red-crowned Crane",
+  "family": "Bird",
+  "field_note": "In Hiroshima, folded paper cranes carry wishes for peace from around the world.",
+  "field_note_source": "https://www.city.hiroshima.lg.jp/english/peace/1033408/1009685.html",
+  "editorial_status": "source_checked",
+  "paper": [
+    "kozo",
+    "beni"
+  ],
+  "pose": "calling",
+  "anchor": {
+    "clock": {
+      "x": 0.5,
+      "y": 0.36,
+      "scale": 0.88
+    },
+    "quiet": {
+      "x": 0.5,
+      "y": 0.42,
+      "scale": 0.88
+    }
+  },
+  "anchor_semantics": "x is horizontal centre; y is subject canvas top; scale is width/screen width. All normalized.",
+  "occlusion_mask_bbox": [
+    0.028472,
+    0.120139,
+    0.971528,
+    0.880556
+  ],
+  "provenance": {
+    "kind": "supplied_reference",
+    "source": "design/reference/assets/wall_001_crane_dark.svg",
+    "rights_status": "not_verified",
+    "description": "Vector layout stand-in supplied in orihon_package.zip, isolated without baked clock or shadow."
+  },
+  "designer": "Supplied Orihon design package; authorship not independently verified",
+  "art_status": "reference",
+  "release_approved": false,
+  "variants": {
+    "dark": {
+      "size": [
+        1440,
+        1440
+      ],
+      "occlusion_mask_bbox": [
+        0.028472,
+        0.120139,
+        0.971528,
+        0.880556
+      ],
+      "sha256": "57bb70836e3d5c6976faa382141eee14816fd6cc4920fbf6a6926aef91eb8b37",
+      "bytes": 51672
+    }
+  }
+}

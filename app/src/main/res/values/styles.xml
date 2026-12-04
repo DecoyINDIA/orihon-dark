@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Orihon.Base" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">@font/instrument_sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorAccent">#C8442F</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowBackground">#16130F</item>
+    </style>
+    <style name="Theme.Orihon" parent="Theme.Orihon.Base" />
+</resources>

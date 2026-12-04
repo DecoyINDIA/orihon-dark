@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": 19,
+  "fold_id": "No. 019",
+  "edition": 2028,
+  "name": "Bottlenose Dolphin",
+  "family": "Animal",
+  "pose": "gliding",
+  "paper": [
+    "ai"
+  ],
+  "field_note": "",
+  "field_note_source": "",
+  "editorial_status": "missing",
+  "anchor": {
+    "clock": {
+      "x": 0.5,
+      "y": 0.36,
+      "scale": 0.88
+    },
+    "quiet": {
+      "x": 0.5,
+      "y": 0.42,
+      "scale": 0.88
+    }
+  },
+  "occlusion_mask_bbox": [
+    0.177083,
+    0.029861,
+    0.822222,
+    0.970139
+  ],
+  "canvas_normalization": {
+    "scale": 1.3704453441295548,
+    "fit": "94% square, Lanczos"
+  },
+  "provenance": {
+    "kind": "ai_study_cutout",
+    "source": "assets/wallpapers/originals/light/019-bottlenose-dolphin.png",
+    "source_sha256": "20ac60885c6d0959b3af6194f242c2098b0024030d1d0634a7279ad1ca173018",
+    "cutout_model": {
+      "name": "onnx-community/BiRefNet-ONNX",
+      "revision": "534d3c82d3bb8b2f0867db6dfbc3a525b8e42f67",
+      "weights_sha256": "58f621f00f5d756097615970a88a791584600dcf7c45b18a0a6267535a1ebd3c",
+      "licence_text": "license: mit",
+      "licence_source": "https://huggingface.co/onnx-community/BiRefNet-ONNX/blob/534d3c82d3bb8b2f0867db6dfbc3a525b8e42f67/README.md"
+    },
+    "description": "AI-generated paper-sculpture image, cut out; not a verified foldable model."
+  },
+  "art_status": "candidate",
+  "release_approved": false,
+  "variants": {
+    "dark": {
+      "sha256": "05c4c901c868a46a5da1117ee71c5d879d402f9119b2e18a2b202eeb0a72a291",
+      "bytes": 677686,
+      "size": [
+        1440,
+        1440
+      ]
+    }
+  }
+}

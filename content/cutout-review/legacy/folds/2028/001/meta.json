@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": 1,
+  "fold_id": "No. 001",
+  "edition": 2028,
+  "name": "Red-crowned Crane",
+  "family": "Bird",
+  "pose": "calling",
+  "paper": [
+    "kozo",
+    "beni"
+  ],
+  "field_note": "In Hiroshima, folded paper cranes carry wishes for peace from around the world.",
+  "field_note_source": "https://www.city.hiroshima.lg.jp/english/peace/1033408/1009685.html",
+  "editorial_status": "source_checked",
+  "anchor": {
+    "clock": {
+      "x": 0.5,
+      "y": 0.36,
+      "scale": 0.88
+    },
+    "quiet": {
+      "x": 0.5,
+      "y": 0.42,
+      "scale": 0.88
+    }
+  },
+  "occlusion_mask_bbox": [
+    0.117361,
+    0.029861,
+    0.882639,
+    0.970139
+  ],
+  "canvas_normalization": {
+    "scale": 1.3196881091617934,
+    "fit": "94% square, Lanczos"
+  },
+  "provenance": {
+    "kind": "ai_study_cutout",
+    "source": "assets/wallpapers/originals/light/001-red-crowned-crane.png",
+    "source_sha256": "e22366757031880695024d0620b733e812aa85d5ed970bdf25096839e70a01df",
+    "cutout_model": {
+      "name": "onnx-community/BiRefNet-ONNX",
+      "revision": "534d3c82d3bb8b2f0867db6dfbc3a525b8e42f67",
+      "weights_sha256": "58f621f00f5d756097615970a88a791584600dcf7c45b18a0a6267535a1ebd3c",
+      "licence_text": "license: mit",
+      "licence_source": "https://huggingface.co/onnx-community/BiRefNet-ONNX/blob/534d3c82d3bb8b2f0867db6dfbc3a525b8e42f67/README.md"
+    },
+    "description": "AI-generated paper-sculpture image, cut out; not a verified foldable model."
+  },
+  "art_status": "candidate",
+  "release_approved": false,
+  "variants": {
+    "dark": {
+      "sha256": "945382f1b50518ca8626c7118657537bc0f890be7ded18efb358b14a3b7e407e",
+      "bytes": 724050,
+      "size": [
+        1440,
+        1440
+      ]
+    }
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-03",
+  "model": {
+    "name": "onnx-community/BiRefNet-ONNX",
+    "revision": "534d3c82d3bb8b2f0867db6dfbc3a525b8e42f67",
+    "weights_sha256": "58f621f00f5d756097615970a88a791584600dcf7c45b18a0a6267535a1ebd3c",
+    "licence_text": "license: mit",
+    "licence_source": "https://huggingface.co/onnx-community/BiRefNet-ONNX/blob/534d3c82d3bb8b2f0867db6dfbc3a525b8e42f67/README.md"
+  },
+  "local_weight_hash_verified": true,
+  "environment": {
+    "python": "3.14.5",
+    "numpy": "2.5.5",
+    "onnxruntime": "1.32.0",
+    "pillow": "12.3.0",
+    "provider": "CPUExecutionProvider, one thread"
+  },
+  "folds": [
+    {
+      "fold": "001",
+      "source_sha256": "e22366757031880695024d0620b733e812aa85d5ed970bdf25096839e70a01df",
+      "source_hash_matches": true,
+      "output_sha256": {
+        "meta.json": "f6e0f7faa1e5b69276e3e7765e1c3565b5796bde0a83c231837dcdae0b2893fa",
+        "subject_dark.webp": "945382f1b50518ca8626c7118657537bc0f890be7ded18efb358b14a3b7e407e",
+        "subject_light.webp": "fa3df40c4c9419e7d52cbcfafd1caeda7be5e00337b2c8faf430bf641bc6f8b9"
+      },
+      "structure_and_fill_failures": [],
+      "validator_nonrelease_failures": [
+        "No. 001: missing provenance/designer"
+      ],
+      "dark_rgb_check": true,
+      "normalization_scale": 1.3196881091617934,
+      "sharpness_review_over_2x": false
+    },
+    {
+      "fold": "003",
+      "source_sha256": "0b31699844a5ad93a75a7e7b8390389ed06a06506b55b6f4141a3293ce888d61",
+      "source_hash_matches": true,
+      "output_sha256": {
+        "meta.json": "f9777332518c1484fd61e8b839226cc01f2a55e186bdd1db7592e5967a27cb8c",
+        "subject_dark.webp": "d984b7957f6a347f29f6197aec3fb4f3edbf6db1de6614ce00cad2228bfaa966",
+        "subject_light.webp": "ff44590a975e5a4a7050b213f4d9660782f94566240638b004ba721884614452"
+      },
+      "structure_and_fill_failures": [],
+      "validator_nonrelease_failures": [
+        "No. 003: missing sourced field note",
+        "No. 003: missing provenance/designer"
+      ],
+      "dark_rgb_check": true,
+      "normalization_scale": 1.4895489548954894,
+      "sharpness_review_over_2x": false
+    },
+    {
+      "fold": "004",
+      "source_sha256": "0cab8ff28fd253bcc88cb1c969dc0cab49e77d98536f166dbccf9e60d140a4c7",
+      "source_hash_matches": true,
+      "output_sha256": {
+        "meta.json": "dfc4ec4bf920061bff5f909cf7355c8e3bdc7560da615223be2d148dffe0a338",
+        "subject_dark.webp": "624a648018e0145fe65f497a9ce70cf531c01f446781a3340d708d62bd0d8ece",
+        "subject_light.webp": "ebacf9bd4dd95ee3a5a66ba5b93e1db7486486dffef341c39abd2809f55190ab"
+      },
+      "structure_and_fill_failures": [
+        "fill width 94.0% outside 55–90%; flower leaf/pad exceptions require review"
+      ],
+      "validator_nonrelease_failures": [
+        "No. 004: missing sourced field note",
+        "No. 004: missing provenance/designer"
+      ],
+      "dark_rgb_check": true,
+      "normalization_scale": 1.7607282184655397,
+      "sharpness_review_over_2x": false
+    },
+    {
+      "fold": "005",
+      "source_sha256": "533341d197b58b6b9f94f337d2783b172831de7a2da66a850aa3fb13a383a2b4",
+      "source_hash_matches": true,
+      "output_sha256": {
+        "meta.json": "feb90d1dccca75dc8ebb2cc0d469f2ddefcaba6155a98adbd9258e7efb64188c",
+        "subject_dark.webp": "27b549e31ad90341b70aee7081aeab16fd04bfb79e87bcd58fd3c5e30f9e5b17",
+        "subject_light.webp": "92be81ef748e946ba4ca323138ee149366f58927f0d8c4b92a5cef3e6d96714d"
+      },
+      "structure_and_fill_failures": [
+        "fill width 44.0% outside 55–90%; flower leaf/pad exceptions require review"
+      ],
+      "validator_nonrelease_failures": [
+        "No. 005: missing sourced field note",
+        "No. 005: missing provenance/designer"
+      ],
+      "dark_rgb_check": true,
+      "normalization_scale": 1.1672413793103449,
+      "sharpness_review_over_2x": false
+    },
+    {
+      "fold": "016",
+      "source_sha256": "6739fe6ae3134748276fa11befde5e36a6b28b45cf7d979df474f43a7df5be4f",
+      "source_hash_matches": true,
+      "output_sha256": {
+        "meta.json": "279c0aff78f831a2d563407c532010fc7dd82b94ce3d554046059adee3089771",
+        "subject_dark.webp": "0927e72ebba3e694c5c633c4387a776e2fab71d390e74fe28ff42941842b4b89",
+        "subject_light.webp": "f126745cd880d7bbff4e4f2c7244d5f823f10904cec8de6cf6eb503416462fd5"
+      },
+      "structure_and_fill_failures": [
+        "fill width 94.0% outside 55–90%; flower leaf/pad exceptions require review"
+      ],
+      "validator_nonrelease_failures": [
+        "No. 016: missing sourced field note",
+        "No. 016: missing provenance/designer"
+      ],
+      "dark_rgb_check": true,
+      "normalization_scale": 1.7010050251256281,
+      "sharpness_review_over_2x": false
+    },
+    {
+      "fold": "019",
+      "source_sha256": "20ac60885c6d0959b3af6194f242c2098b0024030d1d0634a7279ad1ca173018",
+      "source_hash_matches": true,
+      "output_sha256": {
+        "meta.json": "33b9b2bc28922e7b038139da8f5546051ede0017f6942605827bd1e1abd6a8c8",
+        "subject_dark.webp": "05c4c901c868a46a5da1117ee71c5d879d402f9119b2e18a2b202eeb0a72a291",
+        "subject_light.webp": "ebd28bdf224f427715ba4544a7144f78479a9d8e397a5be21f9c179f7d9037a8"
+      },
+      "structure_and_fill_failures": [],
+      "validator_nonrelease_failures": [
+        "No. 019: missing sourced field note",
+        "No. 019: missing provenance/designer"
+      ],
+      "dark_rgb_check": true,
+      "normalization_scale": 1.3704453441295548,
+      "sharpness_review_over_2x": false
+    },
+    {
+      "fold": "029",
+      "source_sha256": "475dca5c452b061bafeb2968362af7df85b722febb64fe7e58bb3ebaef3b915e",
+      "source_hash_matches": true,
+      "output_sha256": {
+        "meta.json": "4596d2177de5b603dbd73b4a0a4a56dd68c7243675fb9db738c9bf01a59b5da3",
+        "subject_dark.webp": "b1a8712848d7b83e783500b5e71d4cf2ec6f61cc6e43ea59cf972416cb9fb396",
+        "subject_light.webp": "a2e3fc9ca029bc6970946addd5b01e73fa44a8c790b514fe53db478bf0e92a5a"
+      },
+      "structure_and_fill_failures": [],
+      "validator_nonrelease_failures": [
+        "No. 029: missing sourced field note",
+        "No. 029: missing provenance/designer"
+      ],
+      "dark_rgb_check": true,
+      "normalization_scale": 1.363544813695871,
+      "sharpness_review_over_2x": false
+    },
+    {
+      "fold": "061",
+      "source_sha256": "ba5e738847ea012b780f1b470991be322450887daa5a5d6b223ae27861574e0f",
+      "source_hash_matches": true,
+      "output_sha256": {
+        "meta.json": "a2ce765a24a928ab197e0c2a79ad1e3698e4da048090a30ec5579a7469d4e426",
+        "subject_dark.webp": "e630d033f0971d320b73f765cec4f09b8928313a04a8bda18b11eaebeb678950",
+        "subject_light.webp": "d57c7e5cc73fb2d691b522cc78b3be886da0307aefc200961859ead50c1f03eb"
+      },
+      "structure_and_fill_failures": [
+        "fill width 94.0% outside 55–90%; flower leaf/pad exceptions require review"
+      ],
+      "validator_nonrelease_failures": [
+        "No. 061: missing sourced field note",
+        "No. 061: missing provenance/designer"
+      ],
+      "dark_rgb_check": true,
+      "normalization_scale": 1.7699346405228757,
+      "sharpness_review_over_2x": false
+    },
+    {
+      "fold": "076",
+      "source_sha256": "9ccdbc739aef4246889c74d187b5551055aeeb8d4ed2c4c71edfee4c1fe06128",
+      "source_hash_matches": true,
+      "output_sha256": {
+        "meta.json": "530add87082576d3ab46231ed91470221346ef6ce89feafb8e71f1a69de69941",
+        "subject_dark.webp": "925b60c86c6194ad559799d29006f447369c74addcee334fdf3eb8386cdfc56e",
+        "subject_light.webp": "2b37aae48ea4c85cd8df206a88ee50e763cd96804b06960ce1eccbabcc9ea3ac"
+      },
+      "structure_and_fill_failures": [],
+      "validator_nonrelease_failures": [
+        "No. 076: missing sourced field note",
+        "No. 076: missing provenance/designer"
+      ],
+      "dark_rgb_check": true,
+      "normalization_scale": 1.4814004376367615,
+      "sharpness_review_over_2x": false
+    },
+    {
+      "fold": "090",
+      "source_sha256": "875606b510fba550e3f5e4a052d07433beb0b8b0dc0af7b844c9c378e07af902",
+      "source_hash_matches": true,
+      "output_sha256": {
+        "meta.json": "a997a1eb35ca606025351c64e6216b140cc1cbb77e1a25c073cfbc9451eea5fe",
+        "subject_dark.webp": "f4fd81f520406747016f55732414abb3623e76e06ceefa3cd20cab8b80a941ff",
+        "subject_light.webp": "d6e99a7df4167b4627bd1f570b818ae964b2812fbeccc9d25684bbe8cd98b6a2"
+      },
+      "structure_and_fill_failures": [],
+      "validator_nonrelease_failures": [
+        "No. 090: missing sourced field note",
+        "No. 090: missing provenance/designer"
+      ],
+      "dark_rgb_check": true,
+      "normalization_scale": 1.2320291173794358,
+      "sharpness_review_over_2x": false
+    }
+  ],
+  "determinism": "001: independent full inference and all three output files matched byte for byte. The other nine were not independently rerun.",
+  "native_clock_sweep": {
+    "result": "failed",
+    "minutes_per_fold_per_theme": 1440,
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "reason": "061 never created depth overlap in either theme; all minute frames reached the final depth assertion."
+  },
+  "not_verified": [
+    "Complete removal of baked cast/contact shadows",
+    "Halo absence and edge decontamination",
+    "Retention of fine anatomical parts",
+    "Artwork source generator, terms, designer and design IP"
+  ],
+  "manual_mask_corrections": "none"
+}

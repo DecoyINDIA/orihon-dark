@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Runtime messages for wallpaper setup and the canvas label. -->
+    <string name="wallpaper_unsupported">This device does not support changing its wallpaper.</string>
+    <string name="wallpaper_restricted">Wallpaper changes are restricted by this phone’s administrator.</string>
+    <string name="wallpaper_capability_home_depth">The clock can sit behind the paper on your home screen. For the lock screen, use paper only.</string>
+    <string name="wallpaper_fold_number">No. %1$s</string>
+</resources>

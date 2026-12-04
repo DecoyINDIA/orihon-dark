@@ -1,0 +1,120 @@
+[
+  {
+    "type": "string",
+    "name": "ui_size_percent",
+    "text": "Size · %1$d%%",
+    "translatable": true
+  },
+  {
+    "type": "string",
+    "name": "ui_vertical_percent",
+    "text": "Vertical position · %1$d%%",
+    "translatable": true
+  },
+  {
+    "type": "string",
+    "name": "ui_occlusion_percent",
+    "text": "Maximum covered per numeral · %1$d%%",
+    "translatable": true
+  },
+  {
+    "type": "string",
+    "name": "ui_onboarding_progress",
+    "text": "%1$d of %2$d",
+    "translatable": true
+  },
+  {
+    "type": "string",
+    "name": "ui_reminder_time",
+    "text": "Reminder time · %1$s",
+    "translatable": true
+  },
+  {
+    "type": "string",
+    "name": "ui_fold_identity",
+    "text": "%1$s · %2$s",
+    "translatable": true
+  },
+  {
+    "type": "string",
+    "name": "ui_edition",
+    "text": "Edition %1$d",
+    "translatable": true
+  },
+  {
+    "type": "string",
+    "name": "ui_edition_begins",
+    "text": "Edition %1$d begins on 1 January.",
+    "translatable": true
+  },
+  {
+    "type": "string",
+    "name": "ui_family_bird",
+    "text": "Bird",
+    "translatable": true
+  },
+  {
+    "type": "string",
+    "name": "ui_family_animal",
+    "text": "Animal",
+    "translatable": true
+  },
+  {
+    "type": "string",
+    "name": "ui_family_insect",
+    "text": "Insect",
+    "translatable": true
+  },
+  {
+    "type": "string",
+    "name": "ui_family_flower",
+    "text": "Flower",
+    "translatable": true
+  },
+  {
+    "type": "string",
+    "name": "ui_app_version",
+    "text": "Orihon %1$s",
+    "translatable": false
+  },
+  {
+    "type": "plurals",
+    "name": "ui_edition_book_opened",
+    "items": {
+      "one": "Edition %1$d · %2$d page opened",
+      "other": "Edition %1$d · %2$d pages opened"
+    }
+  },
+  {
+    "type": "string",
+    "name": "ui_prelude_title",
+    "text": "December Prelude 2027",
+    "translatable": true
+  },
+  {
+    "type": "plurals",
+    "name": "ui_period_book_opened",
+    "items": {
+      "one": "%1$s · %2$d page opened",
+      "other": "%1$s · %2$d pages opened"
+    }
+  },
+  {
+    "type": "string",
+    "name": "ui_welcome_intro",
+    "text": "Set folded paper as your wallpaper, with a live clock behind it on your home screen. Your wallpaper works offline.",
+    "translatable": true
+  },
+  {
+    "type": "string",
+    "name": "ui_get_started",
+    "text": "Get started",
+    "translatable": true
+  },
+  {
+    "type": "string",
+    "name": "ui_skip_setup",
+    "text": "Skip setup",
+    "translatable": true
+  }
+]

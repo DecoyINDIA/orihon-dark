@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": 1,
+  "fold_id": "No. 001",
+  "edition": 2028,
+  "name": "Red-crowned Crane",
+  "family": "Bird",
+  "field_note": "In Hiroshima, folded paper cranes carry wishes for peace from around the world.",
+  "field_note_source": "https://www.city.hiroshima.lg.jp/english/peace/1033408/1009685.html",
+  "editorial_status": "source_checked",
+  "paper": [
+    "kozo",
+    "beni"
+  ],
+  "pose": "calling",
+  "anchor": {
+    "clock": {
+      "x": 0.5,
+      "y": 0.36,
+      "scale": 0.88
+    },
+    "quiet": {
+      "x": 0.5,
+      "y": 0.42,
+      "scale": 0.88
+    }
+  },
+  "anchor_semantics": "x is horizontal centre; y is subject canvas top; scale is width/screen width. All normalized.",
+  "occlusion_mask_bbox": [
+    0.029861,
+    0.169444,
+    0.970139,
+    0.830556
+  ],
+  "canvas_normalization": "Aspect preserved; alpha crop fitted within 94% of square 1440px canvas.",
+  "provenance": {
+    "kind": "original_procedural_geometry",
+    "source": "tools/content/render_gate0.py",
+    "rights_status": "requires_owner_review",
+    "description": "Original mesh coordinates authored for Orihon. Multi-facet paper sculpture, not a verified single-sheet crease pattern. No image generation model or third-party model used."
+  },
+  "designer": "Orihon procedural study / code-authored geometry; art direction review pending",
+  "art_status": "candidate",
+  "release_approved": false,
+  "approval": {
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "variants": {
+    "dark": {
+      "sha256": "ea2b0a62daefe6aafbf122e7eee86c9833f17ab7c516089afa6ebdce45772f45",
+      "bytes": 52454,
+      "size": [
+        1440,
+        1440
+      ]
+    }
+  }
+}

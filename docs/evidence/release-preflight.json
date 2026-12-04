@@ -1,0 +1,18 @@
+{
+  "production_release_approved": false,
+  "gates": {
+    "content": {
+      "exit_code": 1,
+      "blocked": true,
+      "reported_errors": 211
+    },
+    "localization": {
+      "exit_code": 1,
+      "blocked": true
+    },
+    "clock": {
+      "exit_code": 1,
+      "blocked": true
+    }
+  }
+}

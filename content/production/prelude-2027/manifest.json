@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "id": "prelude-2027",
+  "year": 2027,
+  "catalogue_edition": 2028,
+  "hemisphere_policy": "shared",
+  "release_approved": false,
+  "notice": "Unapproved schedule only. No Prelude artwork is supplied or approved. Both hemispheres share these 31 gift pages; seasonal mapping starts on 1 January 2028.",
+  "folds": [
+    {
+      "date": "2027-12-01",
+      "fold_no": 336,
+      "fold_id": "No. 336",
+      "name": "Common Green Darner",
+      "family": "Insect",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-02",
+      "fold_no": 337,
+      "fold_id": "No. 337",
+      "name": "Snowy Owl",
+      "family": "Bird",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-03",
+      "fold_no": 338,
+      "fold_id": "No. 338",
+      "name": "Wasp Beetle",
+      "family": "Insect",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-04",
+      "fold_no": 339,
+      "fold_id": "No. 339",
+      "name": "Indian Rhinoceros",
+      "family": "Animal",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-05",
+      "fold_no": 340,
+      "fold_id": "No. 340",
+      "name": "Violet Carpenter Bee",
+      "family": "Insect",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-06",
+      "fold_no": 341,
+      "fold_id": "No. 341",
+      "name": "Torch Ginger",
+      "family": "Flower",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-07",
+      "fold_no": 342,
+      "fold_id": "No. 342",
+      "name": "Raccoon",
+      "family": "Animal",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-08",
+      "fold_no": 343,
+      "fold_id": "No. 343",
+      "name": "Caribbean Hermit Crab",
+      "family": "Animal",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-09",
+      "fold_no": 344,
+      "fold_id": "No. 344",
+      "name": "Wood Duck",
+      "family": "Bird",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-10",
+      "fold_no": 345,
+      "fold_id": "No. 345",
+      "name": "European Rabbit",
+      "family": "Animal",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-11",
+      "fold_no": 346,
+      "fold_id": "No. 346",
+      "name": "Common Kingfisher",
+      "family": "Bird",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-12",
+      "fold_no": 347,
+      "fold_id": "No. 347",
+      "name": "North Island Brown Kiwi",
+      "family": "Bird",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-13",
+      "fold_no": 348,
+      "fold_id": "No. 348",
+      "name": "Cheetah",
+      "family": "Animal",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-14",
+      "fold_no": 349,
+      "fold_id": "No. 349",
+      "name": "European Bee-eater",
+      "family": "Bird",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-15",
+      "fold_no": 350,
+      "fold_id": "No. 350",
+      "name": "Baltimore Oriole",
+      "family": "Bird",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-16",
+      "fold_no": 351,
+      "fold_id": "No. 351",
+      "name": "Amaryllis",
+      "family": "Flower",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-17",
+      "fold_no": 352,
+      "fold_id": "No. 352",
+      "name": "European Paper Wasp",
+      "family": "Insect",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-18",
+      "fold_no": 353,
+      "fold_id": "No. 353",
+      "name": "Zebra Longwing",
+      "family": "Insect",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-19",
+      "fold_no": 354,
+      "fold_id": "No. 354",
+      "name": "Greater Flamingo",
+      "family": "Bird",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-20",
+      "fold_no": 355,
+      "fold_id": "No. 355",
+      "name": "Rainbow Scarab",
+      "family": "Insect",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-21",
+      "fold_no": 356,
+      "fold_id": "No. 356",
+      "name": "Common Octopus",
+      "family": "Animal",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-22",
+      "fold_no": 357,
+      "fold_id": "No. 357",
+      "name": "Leafcutter Ant",
+      "family": "Insect",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-23",
+      "fold_no": 358,
+      "fold_id": "No. 358",
+      "name": "Wandering Albatross",
+      "family": "Bird",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-24",
+      "fold_no": 359,
+      "fold_id": "No. 359",
+      "name": "Red Panda",
+      "family": "Animal",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-25",
+      "fold_no": 360,
+      "fold_id": "No. 360",
+      "name": "Owl Butterfly",
+      "family": "Insect",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-26",
+      "fold_no": 361,
+      "fold_id": "No. 361",
+      "name": "Poinsettia",
+      "family": "Flower",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-27",
+      "fold_no": 362,
+      "fold_id": "No. 362",
+      "name": "Satin Bowerbird",
+      "family": "Bird",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-28",
+      "fold_no": 363,
+      "fold_id": "No. 363",
+      "name": "European Badger",
+      "family": "Animal",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-29",
+      "fold_no": 364,
+      "fold_id": "No. 364",
+      "name": "Seven-spot Ladybird",
+      "family": "Insect",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-30",
+      "fold_no": 365,
+      "fold_id": "No. 365",
+      "name": "Japanese Rhinoceros Beetle",
+      "family": "Insect",
+      "field_note": "",
+      "field_note_source": ""
+    },
+    {
+      "date": "2027-12-31",
+      "fold_no": 366,
+      "fold_id": "No. 366",
+      "name": "Arctic Tern",
+      "family": "Bird",
+      "field_note": "Tracked Arctic terns have travelled more than 80,000 kilometres on an annual migration.",
+      "field_note_source": "https://pubmed.ncbi.nlm.nih.gov/20080662/"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "edition": 2028,
+  "source_catalogue_sha256": "23dc8d9e2ac6a244ddde9699557ef65f468125b5d978b32deef01f1406f6a0d5",
+  "catalogue_count": 366,
+  "source_checked_notes": 11,
+  "approved_art_count": 0,
+  "reference_fold_numbers": [
+    1,
+    35,
+    189
+  ],
+  "production_fold_numbers": [],
+  "production_ready": false,
+  "reference_only": true,
+  "reference_pack": "reference/folds/2028",
+  "production_pack": "production/folds/2028",
+  "prelude": {
+    "edition": "prelude-2027",
+    "start_date": "2027-12-01",
+    "days": 31,
+    "approved_count": 0
+  },
+  "folds": [
+    {
+      "id": 1,
+      "path": "reference/folds/2028/001",
+      "art_status": "reference",
+      "variants": {
+        "dark": {
+          "size": [
+            1440,
+            1440
+          ],
+          "occlusion_mask_bbox": [
+            0.028472,
+            0.120139,
+            0.971528,
+            0.880556
+          ],
+          "sha256": "57bb70836e3d5c6976faa382141eee14816fd6cc4920fbf6a6926aef91eb8b37",
+          "bytes": 51672
+        }
+      }
+    },
+    {
+      "id": 35,
+      "path": "reference/folds/2028/035",
+      "art_status": "reference",
+      "variants": {
+        "dark": {
+          "size": [
+            1440,
+            1440
+          ],
+          "occlusion_mask_bbox": [
+            0.028472,
+            0.125,
+            0.971528,
+            0.875
+          ],
+          "sha256": "12fd4611d9d4a97d5352b1949745c4e26c484cd2781ff706efa6d3057a234f81",
+          "bytes": 52468
+        }
+      }
+    },
+    {
+      "id": 189,
+      "path": "reference/folds/2028/189",
+      "art_status": "reference",
+      "variants": {
+        "dark": {
+          "size": [
+            1440,
+            1440
+          ],
+          "occlusion_mask_bbox": [
+            0.029167,
+            0.197222,
+            0.970833,
+            0.802778
+          ],
+          "sha256": "303bfc0cdba6ee3dcd8b639865224737acc431c8eebd5a03967e408a40126e6a",
+          "bytes": 44008
+        }
+      }
+    }
+  ]
+}

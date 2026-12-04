@@ -1,0 +1,222 @@
+{
+  "scope": "candidates",
+  "release_ready": false,
+  "folds_checked": 365,
+  "folds_passed": 322,
+  "findings": {
+    "005": [
+      "No. 005 light: fill width 44.0% outside 55\u201390%"
+    ],
+    "020": [
+      "No. 020 light: fill width 44.0% outside 55\u201390%",
+      "No. 020 dark: fill width 41.0% outside 55\u201390%"
+    ],
+    "026": [
+      "No. 026 light: fill width 45.6% outside 55\u201390%",
+      "No. 026 dark: fill width 37.9% outside 55\u201390%"
+    ],
+    "034": [
+      "No. 034 light: fill width 53.4% outside 55\u201390%"
+    ],
+    "035": [
+      "No. 035 dark: possible halo: 53/439 sampled fractional edge pixels carry backdrop tint"
+    ],
+    "036": [
+      "No. 036 dark: fill width 53.3% outside 55\u201390%"
+    ],
+    "037": [
+      "No. 037 light: fill width 51.9% outside 55\u201390%",
+      "No. 037 dark: fill width 49.3% outside 55\u201390%"
+    ],
+    "065": [
+      "No. 065 dark: backdrop minimum clock contrast 3.66:1 is below 4.5:1"
+    ],
+    "070": [
+      "No. 070 light: fill width 47.4% outside 55\u201390%",
+      "No. 070 dark: fill width 52.4% outside 55\u201390%"
+    ],
+    "080": [
+      "No. 080 light: fill width 52.8% outside 55\u201390%",
+      "No. 080 dark: fill width 53.5% outside 55\u201390%"
+    ],
+    "100": [
+      "No. 100 light: fill width 50.8% outside 55\u201390%",
+      "No. 100 dark: fill width 51.0% outside 55\u201390%"
+    ],
+    "103": [
+      "No. 103 light: fill width 45.5% outside 55\u201390%",
+      "No. 103 dark: fill width 46.9% outside 55\u201390%"
+    ],
+    "110": [
+      "No. 110 light: possible halo: 47/385 sampled fractional edge pixels carry backdrop tint"
+    ],
+    "115": [
+      "No. 115 light: fill width 54.3% outside 55\u201390%"
+    ],
+    "116": [
+      "No. 116 light: fill width 50.7% outside 55\u201390%",
+      "No. 116 dark: fill width 52.2% outside 55\u201390%"
+    ],
+    "128": [
+      "No. 128 dark: fill width 54.7% outside 55\u201390%"
+    ],
+    "134": [
+      "No. 134 light: fill width 36.7% outside 55\u201390%",
+      "No. 134 dark: fill width 37.6% outside 55\u201390%"
+    ],
+    "135": [
+      "No. 135 light: fill width 47.2% outside 55\u201390%",
+      "No. 135 dark: fill width 50.6% outside 55\u201390%"
+    ],
+    "139": [
+      "No. 139 light: fill width 42.1% outside 55\u201390%",
+      "No. 139 dark: fill width 40.8% outside 55\u201390%"
+    ],
+    "146": [
+      "No. 146 light: fill width 39.1% outside 55\u201390%",
+      "No. 146 dark: fill width 34.4% outside 55\u201390%"
+    ],
+    "154": [
+      "No. 154 dark: fill width 48.0% outside 55\u201390%"
+    ],
+    "155": [
+      "No. 155 dark: fill width 54.4% outside 55\u201390%"
+    ],
+    "156": [
+      "No. 156 light: fill width 50.0% outside 55\u201390%",
+      "No. 156 dark: fill width 49.7% outside 55\u201390%"
+    ],
+    "158": [
+      "No. 158 light: fill width 52.1% outside 55\u201390%",
+      "No. 158 dark: fill width 53.1% outside 55\u201390%"
+    ],
+    "164": [
+      "No. 164 light: fill width 53.8% outside 55\u201390%",
+      "No. 164 dark: fill width 52.9% outside 55\u201390%"
+    ],
+    "165": [
+      "No. 165 light: fill width 45.9% outside 55\u201390%",
+      "No. 165 dark: fill width 51.9% outside 55\u201390%"
+    ],
+    "169": [
+      "No. 169 dark: backdrop minimum clock contrast 4.39:1 is below 4.5:1"
+    ],
+    "175": [
+      "No. 175 dark: fill width 52.8% outside 55\u201390%"
+    ],
+    "181": [
+      "No. 181 light: fill width 42.2% outside 55\u201390%",
+      "No. 181 dark: fill width 44.1% outside 55\u201390%"
+    ],
+    "186": [
+      "No. 186 light: fill width 50.1% outside 55\u201390%",
+      "No. 186 dark: fill width 46.6% outside 55\u201390%",
+      "No. 186 dark: possible halo: 114/972 sampled fractional edge pixels carry backdrop tint"
+    ],
+    "190": [
+      "No. 190 dark: backdrop minimum clock contrast 4.06:1 is below 4.5:1"
+    ],
+    "199": [
+      "No. 199 dark: fill width 50.8% outside 55\u201390%"
+    ],
+    "207": [
+      "No. 207 light: fill width 35.9% outside 55\u201390%"
+    ],
+    "208": [
+      "No. 208 light: fill width 46.7% outside 55\u201390%"
+    ],
+    "217": [
+      "No. 217 light: possible halo: 179/1423 sampled fractional edge pixels carry backdrop tint"
+    ],
+    "219": [
+      "No. 219 light: fill width 52.2% outside 55\u201390%",
+      "No. 219 dark: fill width 54.4% outside 55\u201390%"
+    ],
+    "236": [
+      "No. 236 light: fill width 44.5% outside 55\u201390%"
+    ],
+    "263": [
+      "No. 263 light: fill width 54.0% outside 55\u201390%"
+    ],
+    "283": [
+      "No. 283 light: fill width 49.0% outside 55\u201390%"
+    ],
+    "305": [
+      "No. 305 light: fill width 48.1% outside 55\u201390%"
+    ],
+    "310": [
+      "No. 310 light: fill width 53.1% outside 55\u201390%"
+    ],
+    "311": [
+      "No. 311 light: fill width 54.7% outside 55\u201390%"
+    ],
+    "313": [
+      "No. 313 light: fill width 54.8% outside 55\u201390%"
+    ]
+  },
+  "errors": [
+    "No. 005 light: fill width 44.0% outside 55\u201390%",
+    "No. 020 light: fill width 44.0% outside 55\u201390%",
+    "No. 020 dark: fill width 41.0% outside 55\u201390%",
+    "No. 026 light: fill width 45.6% outside 55\u201390%",
+    "No. 026 dark: fill width 37.9% outside 55\u201390%",
+    "No. 034 light: fill width 53.4% outside 55\u201390%",
+    "No. 035 dark: possible halo: 53/439 sampled fractional edge pixels carry backdrop tint",
+    "No. 036 dark: fill width 53.3% outside 55\u201390%",
+    "No. 037 light: fill width 51.9% outside 55\u201390%",
+    "No. 037 dark: fill width 49.3% outside 55\u201390%",
+    "No. 065 dark: backdrop minimum clock contrast 3.66:1 is below 4.5:1",
+    "No. 070 light: fill width 47.4% outside 55\u201390%",
+    "No. 070 dark: fill width 52.4% outside 55\u201390%",
+    "No. 080 light: fill width 52.8% outside 55\u201390%",
+    "No. 080 dark: fill width 53.5% outside 55\u201390%",
+    "No. 100 light: fill width 50.8% outside 55\u201390%",
+    "No. 100 dark: fill width 51.0% outside 55\u201390%",
+    "No. 103 light: fill width 45.5% outside 55\u201390%",
+    "No. 103 dark: fill width 46.9% outside 55\u201390%",
+    "No. 110 light: possible halo: 47/385 sampled fractional edge pixels carry backdrop tint",
+    "No. 115 light: fill width 54.3% outside 55\u201390%",
+    "No. 116 light: fill width 50.7% outside 55\u201390%",
+    "No. 116 dark: fill width 52.2% outside 55\u201390%",
+    "No. 128 dark: fill width 54.7% outside 55\u201390%",
+    "No. 134 light: fill width 36.7% outside 55\u201390%",
+    "No. 134 dark: fill width 37.6% outside 55\u201390%",
+    "No. 135 light: fill width 47.2% outside 55\u201390%",
+    "No. 135 dark: fill width 50.6% outside 55\u201390%",
+    "No. 139 light: fill width 42.1% outside 55\u201390%",
+    "No. 139 dark: fill width 40.8% outside 55\u201390%",
+    "No. 146 light: fill width 39.1% outside 55\u201390%",
+    "No. 146 dark: fill width 34.4% outside 55\u201390%",
+    "No. 154 dark: fill width 48.0% outside 55\u201390%",
+    "No. 155 dark: fill width 54.4% outside 55\u201390%",
+    "No. 156 light: fill width 50.0% outside 55\u201390%",
+    "No. 156 dark: fill width 49.7% outside 55\u201390%",
+    "No. 158 light: fill width 52.1% outside 55\u201390%",
+    "No. 158 dark: fill width 53.1% outside 55\u201390%",
+    "No. 164 light: fill width 53.8% outside 55\u201390%",
+    "No. 164 dark: fill width 52.9% outside 55\u201390%",
+    "No. 165 light: fill width 45.9% outside 55\u201390%",
+    "No. 165 dark: fill width 51.9% outside 55\u201390%",
+    "No. 169 dark: backdrop minimum clock contrast 4.39:1 is below 4.5:1",
+    "No. 175 dark: fill width 52.8% outside 55\u201390%",
+    "No. 181 light: fill width 42.2% outside 55\u201390%",
+    "No. 181 dark: fill width 44.1% outside 55\u201390%",
+    "No. 186 light: fill width 50.1% outside 55\u201390%",
+    "No. 186 dark: fill width 46.6% outside 55\u201390%",
+    "No. 186 dark: possible halo: 114/972 sampled fractional edge pixels carry backdrop tint",
+    "No. 190 dark: backdrop minimum clock contrast 4.06:1 is below 4.5:1",
+    "No. 199 dark: fill width 50.8% outside 55\u201390%",
+    "No. 207 light: fill width 35.9% outside 55\u201390%",
+    "No. 208 light: fill width 46.7% outside 55\u201390%",
+    "No. 217 light: possible halo: 179/1423 sampled fractional edge pixels carry backdrop tint",
+    "No. 219 light: fill width 52.2% outside 55\u201390%",
+    "No. 219 dark: fill width 54.4% outside 55\u201390%",
+    "No. 236 light: fill width 44.5% outside 55\u201390%",
+    "No. 263 light: fill width 54.0% outside 55\u201390%",
+    "No. 283 light: fill width 49.0% outside 55\u201390%",
+    "No. 305 light: fill width 48.1% outside 55\u201390%",
+    "No. 310 light: fill width 53.1% outside 55\u201390%",
+    "No. 311 light: fill width 54.7% outside 55\u201390%",
+    "No. 313 light: fill width 54.8% outside 55\u201390%"
+  ]
+}

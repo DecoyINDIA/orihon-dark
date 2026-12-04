@@ -1,0 +1,7 @@
+{
+  "reference_valid": true,
+  "release_ready": false,
+  "errors": [],
+  "note": "Passing reference validation does not authorize production release.",
+  "identity_references_valid": true
+}

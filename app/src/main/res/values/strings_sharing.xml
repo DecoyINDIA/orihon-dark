@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sharing_fold_heading">"%1$s  ·  %2$s"</string>
+    <string name="sharing_fold_identity">%1$s · %2$s</string>
+    <string name="sharing_prelude_footer">Prelude %1$d · a December gift</string>
+    <string name="sharing_year_footer">A year, folded.</string>
+    <string name="sharing_reference_fold_footer">Composition study · preview artwork</string>
+    <string name="sharing_reference_fold_caption">Orihon composition study: %1$s (%2$s), %3$s. Preview artwork; not an approved Edition.</string>
+    <string name="sharing_today_introduction">Today\'s fold</string>
+    <string name="sharing_archive_introduction">A page from my Year Book</string>
+    <string name="sharing_fold_caption">%1$s: %2$s (%3$s). Orihon, a year folded. %4$s</string>
+    <string name="sharing_source_caption">%1$s\nField note source: %2$s</string>
+    <string name="sharing_week_heading">Week %1$d · %2$s</string>
+    <string name="sharing_awaiting_update">Awaiting an update</string>
+    <string name="sharing_another_edition">Another Edition</string>
+    <string name="sharing_page_not_opened">Page not opened</string>
+    <string name="sharing_awaiting_leap_day">Awaiting 29 February</string>
+    <string name="sharing_reference_week_footer">Composition study · unavailable pages stay blank</string>
+    <string name="sharing_week_footer">Seven days, folded.</string>
+    <string name="sharing_reference_week_caption">Orihon composition study, %1$s. Preview artwork; not an approved Edition.</string>
+    <string name="sharing_week_caption">My week in Orihon: %1$s. A year, folded. %2$s</string>
+    <string name="sharing_prelude_title">Prelude %1$d</string>
+    <string name="sharing_year_title">%1$d, folded.</string>
+    <string name="sharing_year_count">%1$d pages. You opened %2$d.</string>
+    <string name="sharing_year_legend">Each filled page is a day you opened.</string>
+    <string name="sharing_reference_year_footer">Composition study · counts use local history</string>
+    <string name="sharing_prelude_year_footer">31 days, folded.</string>
+    <string name="sharing_reference_year_caption">Orihon Year Book composition study. %1$d has %2$d pages; local history records %3$d opened.</string>
+    <string name="sharing_prelude_year_caption">Prelude %1$d. %2$d pages. I opened %3$d. Orihon. %4$s</string>
+    <string name="sharing_year_caption">%1$d, folded. %2$d pages. I opened %3$d. Orihon. %4$s</string>
+    <string name="sharing_wordmark" translatable="false">orihon</string>
+    <string name="sharing_subject">Orihon · A year, folded.</string>
+    <string name="sharing_clip_label">Orihon share card</string>
+    <string name="sharing_date_range_same_year">%1$s – %2$s %3$d</string>
+    <string name="sharing_date_range_other_years">%1$s – %2$s</string>
+</resources>

@@ -1,0 +1,329 @@
+{
+  "notice": "Machine-authored draft translations. Native review is required before packaging.",
+  "locales": [
+    "hi",
+    "es",
+    "pt-BR",
+    "de",
+    "fr",
+    "ja",
+    "id"
+  ],
+  "translations": {
+    "Today": {
+      "hi": "आज",
+      "es": "Hoy",
+      "pt-BR": "Hoje",
+      "de": "Heute",
+      "fr": "Aujourd’hui",
+      "ja": "今日",
+      "id": "Hari ini"
+    },
+    "Year Book": {
+      "hi": "वर्ष पुस्तक",
+      "es": "Libro del año",
+      "pt-BR": "Livro do ano",
+      "de": "Jahrbuch",
+      "fr": "Livre de l’année",
+      "ja": "一年の本",
+      "id": "Buku Tahunan"
+    },
+    "Clock": {
+      "hi": "घड़ी",
+      "es": "Reloj",
+      "pt-BR": "Relógio",
+      "de": "Uhr",
+      "fr": "Horloge",
+      "ja": "時計",
+      "id": "Jam"
+    },
+    "Settings": {
+      "hi": "सेटिंग्स",
+      "es": "Ajustes",
+      "pt-BR": "Configurações",
+      "de": "Einstellungen",
+      "fr": "Réglages",
+      "ja": "設定",
+      "id": "Pengaturan"
+    },
+    "Skip": {
+      "hi": "छोड़ें",
+      "es": "Omitir",
+      "pt-BR": "Pular",
+      "de": "Überspringen",
+      "fr": "Passer",
+      "ja": "スキップ",
+      "id": "Lewati"
+    },
+    "Begin": {
+      "hi": "शुरू करें",
+      "es": "Empezar",
+      "pt-BR": "Começar",
+      "de": "Beginnen",
+      "fr": "Commencer",
+      "ja": "はじめる",
+      "id": "Mulai"
+    },
+    "Continue": {
+      "hi": "आगे बढ़ें",
+      "es": "Continuar",
+      "pt-BR": "Continuar",
+      "de": "Weiter",
+      "fr": "Continuer",
+      "ja": "続ける",
+      "id": "Lanjutkan"
+    },
+    "Not now": {
+      "hi": "अभी नहीं",
+      "es": "Ahora no",
+      "pt-BR": "Agora não",
+      "de": "Jetzt nicht",
+      "fr": "Pas maintenant",
+      "ja": "今はしない",
+      "id": "Nanti saja"
+    },
+    "Close": {
+      "hi": "बंद करें",
+      "es": "Cerrar",
+      "pt-BR": "Fechar",
+      "de": "Schließen",
+      "fr": "Fermer",
+      "ja": "閉じる",
+      "id": "Tutup"
+    },
+    "Restore purchases": {
+      "hi": "खरीदारी बहाल करें",
+      "es": "Restaurar compras",
+      "pt-BR": "Restaurar compras",
+      "de": "Käufe wiederherstellen",
+      "fr": "Restaurer les achats",
+      "ja": "購入を復元",
+      "id": "Pulihkan pembelian"
+    },
+    "Set as wallpaper": {
+      "hi": "वॉलपेपर बनाएँ",
+      "es": "Establecer como fondo",
+      "pt-BR": "Definir como papel de parede",
+      "de": "Als Hintergrund festlegen",
+      "fr": "Définir comme fond d’écran",
+      "ja": "壁紙に設定",
+      "id": "Jadikan wallpaper"
+    },
+    "Share this fold": {
+      "hi": "यह आकृति साझा करें",
+      "es": "Compartir esta figura",
+      "pt-BR": "Compartilhar esta dobradura",
+      "de": "Diese Faltung teilen",
+      "fr": "Partager ce pliage",
+      "ja": "この折り紙を共有",
+      "id": "Bagikan lipatan ini"
+    },
+    "Share this week": {
+      "hi": "यह सप्ताह साझा करें",
+      "es": "Compartir esta semana",
+      "pt-BR": "Compartilhar esta semana",
+      "de": "Diese Woche teilen",
+      "fr": "Partager cette semaine",
+      "ja": "今週を共有",
+      "id": "Bagikan minggu ini"
+    },
+    "Share the year": {
+      "hi": "यह वर्ष साझा करें",
+      "es": "Compartir el año",
+      "pt-BR": "Compartilhar o ano",
+      "de": "Das Jahr teilen",
+      "fr": "Partager l’année",
+      "ja": "一年を共有",
+      "id": "Bagikan tahun ini"
+    },
+    "North": {
+      "hi": "उत्तर",
+      "es": "Norte",
+      "pt-BR": "Norte",
+      "de": "Norden",
+      "fr": "Nord",
+      "ja": "北",
+      "id": "Utara"
+    },
+    "South": {
+      "hi": "दक्षिण",
+      "es": "Sur",
+      "pt-BR": "Sul",
+      "de": "Süden",
+      "fr": "Sud",
+      "ja": "南",
+      "id": "Selatan"
+    },
+    "Northern hemisphere": {
+      "hi": "उत्तरी गोलार्ध",
+      "es": "Hemisferio norte",
+      "pt-BR": "Hemisfério norte",
+      "de": "Nordhalbkugel",
+      "fr": "Hémisphère nord",
+      "ja": "北半球",
+      "id": "Belahan bumi utara"
+    },
+    "Southern hemisphere": {
+      "hi": "दक्षिणी गोलार्ध",
+      "es": "Hemisferio sur",
+      "pt-BR": "Hemisfério sul",
+      "de": "Südhalbkugel",
+      "fr": "Hémisphère sud",
+      "ja": "南半球",
+      "id": "Belahan bumi selatan"
+    },
+    "Light": {
+      "hi": "हल्का",
+      "es": "Claro",
+      "pt-BR": "Claro",
+      "de": "Hell",
+      "fr": "Clair",
+      "ja": "ライト",
+      "id": "Terang"
+    },
+    "Dark": {
+      "hi": "गहरा",
+      "es": "Oscuro",
+      "pt-BR": "Escuro",
+      "de": "Dunkel",
+      "fr": "Sombre",
+      "ja": "ダーク",
+      "id": "Gelap"
+    },
+    "System": {
+      "hi": "सिस्टम",
+      "es": "Sistema",
+      "pt-BR": "Sistema",
+      "de": "System",
+      "fr": "Système",
+      "ja": "システム",
+      "id": "Sistem"
+    },
+    "Evening": {
+      "hi": "शाम",
+      "es": "Tarde",
+      "pt-BR": "Noite",
+      "de": "Abends",
+      "fr": "Soir",
+      "ja": "夜間",
+      "id": "Malam"
+    },
+    "Layout": {
+      "hi": "लेआउट",
+      "es": "Diseño",
+      "pt-BR": "Layout",
+      "de": "Anordnung",
+      "fr": "Disposition",
+      "ja": "レイアウト",
+      "id": "Tata letak"
+    },
+    "None": {
+      "hi": "कोई नहीं",
+      "es": "Ninguno",
+      "pt-BR": "Nenhum",
+      "de": "Keine",
+      "fr": "Aucun",
+      "ja": "なし",
+      "id": "Tidak ada"
+    },
+    "Date only": {
+      "hi": "केवल तारीख",
+      "es": "Solo fecha",
+      "pt-BR": "Somente data",
+      "de": "Nur Datum",
+      "fr": "Date uniquement",
+      "ja": "日付のみ",
+      "id": "Tanggal saja"
+    },
+    "Left": {
+      "hi": "बायाँ",
+      "es": "Izquierda",
+      "pt-BR": "Esquerda",
+      "de": "Links",
+      "fr": "Gauche",
+      "ja": "左",
+      "id": "Kiri"
+    },
+    "Centre": {
+      "hi": "बीच",
+      "es": "Centro",
+      "pt-BR": "Centro",
+      "de": "Mitte",
+      "fr": "Centre",
+      "ja": "中央",
+      "id": "Tengah"
+    },
+    "Right": {
+      "hi": "दायाँ",
+      "es": "Derecha",
+      "pt-BR": "Direita",
+      "de": "Rechts",
+      "fr": "Droite",
+      "ja": "右",
+      "id": "Kanan"
+    },
+    "Show the date": {
+      "hi": "तारीख दिखाएँ",
+      "es": "Mostrar la fecha",
+      "pt-BR": "Mostrar a data",
+      "de": "Datum anzeigen",
+      "fr": "Afficher la date",
+      "ja": "日付を表示",
+      "id": "Tampilkan tanggal"
+    },
+    "Automatic": {
+      "hi": "अपने आप",
+      "es": "Automático",
+      "pt-BR": "Automático",
+      "de": "Automatisch",
+      "fr": "Automatique",
+      "ja": "自動",
+      "id": "Otomatis"
+    },
+    "Show": {
+      "hi": "दिखाएँ",
+      "es": "Mostrar",
+      "pt-BR": "Mostrar",
+      "de": "Anzeigen",
+      "fr": "Afficher",
+      "ja": "表示",
+      "id": "Tampilkan"
+    },
+    "Hide": {
+      "hi": "छिपाएँ",
+      "es": "Ocultar",
+      "pt-BR": "Ocultar",
+      "de": "Ausblenden",
+      "fr": "Masquer",
+      "ja": "非表示",
+      "id": "Sembunyikan"
+    },
+    "About": {
+      "hi": "परिचय",
+      "es": "Acerca de",
+      "pt-BR": "Sobre",
+      "de": "Über Orihon",
+      "fr": "À propos",
+      "ja": "このアプリについて",
+      "id": "Tentang"
+    },
+    "Help and support": {
+      "hi": "मदद और सहायता",
+      "es": "Ayuda y soporte",
+      "pt-BR": "Ajuda e suporte",
+      "de": "Hilfe und Support",
+      "fr": "Aide et assistance",
+      "ja": "ヘルプとサポート",
+      "id": "Bantuan dan dukungan"
+    },
+    "Price unavailable": {
+      "hi": "कीमत उपलब्ध नहीं",
+      "es": "Precio no disponible",
+      "pt-BR": "Preço indisponível",
+      "de": "Preis nicht verfügbar",
+      "fr": "Prix indisponible",
+      "ja": "価格を取得できません",
+      "id": "Harga tidak tersedia"
+    }
+  }
+}

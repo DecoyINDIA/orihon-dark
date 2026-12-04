@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": 35,
+  "fold_id": "No. 035",
+  "edition": 2028,
+  "name": "Blue Morpho",
+  "family": "Insect",
+  "field_note": "Its blue comes from microscopic wing scales that scatter light, rather than blue pigment.",
+  "field_note_source": "https://www.si.edu/collections/snapshot/beautiful-blue-morpho",
+  "editorial_status": "source_checked",
+  "paper": [
+    "ai",
+    "kuro"
+  ],
+  "pose": "wings open",
+  "anchor": {
+    "clock": {
+      "x": 0.5,
+      "y": 0.29,
+      "scale": 0.88
+    },
+    "quiet": {
+      "x": 0.5,
+      "y": 0.42,
+      "scale": 0.88
+    }
+  },
+  "anchor_semantics": "x is horizontal centre; y is subject canvas top; scale is width/screen width. All normalized.",
+  "occlusion_mask_bbox": [
+    0.028472,
+    0.125,
+    0.971528,
+    0.875
+  ],
+  "provenance": {
+    "kind": "supplied_reference",
+    "source": "design/reference/assets/wall_035_morpho_dark.svg",
+    "rights_status": "not_verified",
+    "description": "Vector layout stand-in supplied in orihon_package.zip, isolated without baked clock or shadow."
+  },
+  "designer": "Supplied Orihon design package; authorship not independently verified",
+  "art_status": "reference",
+  "release_approved": false,
+  "variants": {
+    "dark": {
+      "size": [
+        1440,
+        1440
+      ],
+      "occlusion_mask_bbox": [
+        0.028472,
+        0.125,
+        0.971528,
+        0.875
+      ],
+      "sha256": "12fd4611d9d4a97d5352b1949745c4e26c484cd2781ff706efa6d3057a234f81",
+      "bytes": 52468
+    }
+  }
+}

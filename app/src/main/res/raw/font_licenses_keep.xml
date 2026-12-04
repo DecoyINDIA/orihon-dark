@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@raw/fraunces_ofl,@raw/instrument_sans_ofl,@raw/font_sources,@font/fraunces,@font/fraunces_italic" />

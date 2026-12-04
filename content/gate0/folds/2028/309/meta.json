@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": 309,
+  "fold_id": "No. 309",
+  "edition": 2028,
+  "name": "Red Fox",
+  "family": "Animal",
+  "field_note": "It can locate a mouse beneath snow by listening.",
+  "field_note_source": "https://home.nps.gov/articles/red-fox.htm",
+  "editorial_status": "source_checked",
+  "paper": [
+    "beni"
+  ],
+  "pose": "seated",
+  "anchor": {
+    "clock": {
+      "x": 0.5,
+      "y": 0.36,
+      "scale": 0.88
+    },
+    "quiet": {
+      "x": 0.5,
+      "y": 0.42,
+      "scale": 0.88
+    }
+  },
+  "anchor_semantics": "x is horizontal centre; y is subject canvas top; scale is width/screen width. All normalized.",
+  "occlusion_mask_bbox": [
+    0.063194,
+    0.029861,
+    0.936806,
+    0.970139
+  ],
+  "canvas_normalization": "Aspect preserved; alpha crop fitted within 94% of square 1440px canvas.",
+  "provenance": {
+    "kind": "original_procedural_geometry",
+    "source": "tools/content/render_gate0.py",
+    "rights_status": "requires_owner_review",
+    "description": "Original mesh coordinates authored for Orihon. Multi-facet paper sculpture, not a verified single-sheet crease pattern. No image generation model or third-party model used."
+  },
+  "designer": "Orihon procedural study / code-authored geometry; art direction review pending",
+  "art_status": "candidate",
+  "release_approved": false,
+  "approval": {
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "variants": {
+    "dark": {
+      "sha256": "c804fdcedb06abaeb74173bf6bb395886650aad0b58ebe782666a33385f4b427",
+      "bytes": 76508,
+      "size": [
+        1440,
+        1440
+      ]
+    }
+  }
+}

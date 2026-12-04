@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": 189,
+  "fold_id": "No. 189",
+  "edition": 2028,
+  "name": "Sacred Lotus",
+  "family": "Flower",
+  "field_note": "A lotus seed from a Chinese lakebed germinated after about 1,300 years.",
+  "field_note_source": "https://bsapubs.onlinelibrary.wiley.com/doi/abs/10.1002/j.1537-2197.1995.tb12673.x",
+  "editorial_status": "source_checked",
+  "paper": [
+    "sakura",
+    "jade"
+  ],
+  "pose": "single bloom",
+  "anchor": {
+    "clock": {
+      "x": 0.5,
+      "y": 0.33,
+      "scale": 0.88
+    },
+    "quiet": {
+      "x": 0.5,
+      "y": 0.42,
+      "scale": 0.88
+    }
+  },
+  "anchor_semantics": "x is horizontal centre; y is subject canvas top; scale is width/screen width. All normalized.",
+  "occlusion_mask_bbox": [
+    0.029167,
+    0.197222,
+    0.970833,
+    0.802778
+  ],
+  "provenance": {
+    "kind": "supplied_reference",
+    "source": "design/reference/assets/wall_189_lotus_dark.svg",
+    "rights_status": "not_verified",
+    "description": "Vector layout stand-in supplied in orihon_package.zip, isolated without baked clock or shadow."
+  },
+  "designer": "Supplied Orihon design package; authorship not independently verified",
+  "art_status": "reference",
+  "release_approved": false,
+  "variants": {
+    "dark": {
+      "size": [
+        1440,
+        1440
+      ],
+      "occlusion_mask_bbox": [
+        0.029167,
+        0.197222,
+        0.970833,
+        0.802778
+      ],
+      "sha256": "303bfc0cdba6ee3dcd8b639865224737acc431c8eebd5a03967e408a40126e6a",
+      "bytes": 44008
+    }
+  }
+}

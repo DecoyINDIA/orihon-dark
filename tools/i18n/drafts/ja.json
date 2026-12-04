@@ -1,0 +1,1490 @@
+{
+  "schema_version": 1,
+  "locale": "ja",
+  "publishable": false,
+  "notice": "Machine-authored drafts are not native-reviewed and must not be packaged as release translations.",
+  "entries": [
+    {
+      "key": "ui_12_hour_9ce198",
+      "source": "12 hour",
+      "translation": "12時間表示",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_24_hour_84f069",
+      "source": "24 hour",
+      "translation": "24時間表示",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_a_daily_reminder_4e96e9",
+      "source": "A daily reminder",
+      "translation": "毎日のリマインダー",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_a_missed_page_c6bb6c",
+      "source": "A missed page",
+      "translation": "開かなかったページ",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_a_new_page_is_waiting_in_an_d2e714",
+      "source": "A new page is waiting in an update.",
+      "translation": "新しいページがアップデートで届きます。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_a_page_for_your_phone_aafef6",
+      "source": "A page for your phone.",
+      "translation": "あなたのスマートフォンに、一枚を。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_a_page_to_come_984dad",
+      "source": "A page to come",
+      "translation": "これからのページ",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_a_year_folded_686d24",
+      "source": "A year, folded.",
+      "translation": "折り重なる、一年。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_a_year_is_taking_shape_82a2b8",
+      "source": "A year is taking shape.",
+      "translation": "一年が、かたちになっていく。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_about_4efca0",
+      "source": "About",
+      "translation": "このアプリについて",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_about_orihon_and_artwork_credits_6816d1",
+      "source": "About Orihon and artwork credits",
+      "translation": "Orihonについて・作品クレジット",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_allow_orihon_notifications_in_your_phone_s_535881",
+      "source": "Allow Orihon notifications in your phone’s settings to receive a reminder.",
+      "translation": "リマインダーを受け取るには、端末の設定でOrihonの通知を許可してください。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_almanac_63556c",
+      "source": "Almanac",
+      "translation": "日めくり",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_auto_028624",
+      "source": "Auto",
+      "translation": "自動調整",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_auto_moves_the_clock_up_reduces_its_b49b12",
+      "source": "Auto moves the clock up, reduces its size, then brings it forward if any numeral is too hidden.",
+      "translation": "数字が隠れすぎている場合は、時計を上へ移動し、小さくして、それでも必要なら手前に表示します。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_automatic_d461a4",
+      "source": "Automatic",
+      "translation": "自動",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_awaiting_29_february_c6ac33",
+      "source": "Awaiting 29 February",
+      "translation": "2月29日を待っています",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_battery_saving_may_delay_reminders_turning_notification_d8e16f",
+      "source": "Battery saving may delay reminders. Turning notifications off keeps the wallpaper working.",
+      "translation": "省電力設定により、リマインダーが遅れることがあります。通知をオフにしても壁紙は使えます。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_behind_the_paper_aa02a5",
+      "source": "Behind the paper",
+      "translation": "紙の後ろに",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_centre_45c193",
+      "source": "Centre",
+      "translation": "中央",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_clock_93ff92",
+      "source": "Clock",
+      "translation": "時計",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_close_7d9eb7",
+      "source": "Close",
+      "translation": "閉じる",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_compact_994526",
+      "source": "Compact",
+      "translation": "コンパクト",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_composition_studies_0dea44",
+      "source": "Composition studies",
+      "translation": "構成の検討用作品",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_composition_study_not_final_artwork_c9a42a",
+      "source": "COMPOSITION STUDY · NOT FINAL ARTWORK",
+      "translation": "構成検討用 · 完成作品ではありません",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_continue_31fbef",
+      "source": "Continue",
+      "translation": "続ける",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_couldn_t_open_wallpaper_settings_on_this_173df4",
+      "source": "Couldn't open wallpaper settings on this phone.",
+      "translation": "この端末では壁紙の設定を開けませんでした。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_couldn_t_prepare_this_page_to_share_36093d",
+      "source": "Couldn't prepare this page to share. Please try again.",
+      "translation": "共有するページを準備できませんでした。もう一度お試しください。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_couldn_t_save_this_page_cd6e6d",
+      "source": "Couldn't save this page",
+      "translation": "このページを保存できませんでした",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_couldn_t_set_the_wallpaper_your_phone_f84fc9",
+      "source": "Couldn't set the wallpaper. Your phone may need permission in Settings → Wallpaper.",
+      "translation": "壁紙を設定できませんでした。端末の「設定 → 壁紙」で許可が必要な場合があります。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_crane_cf5445",
+      "source": "Crane",
+      "translation": "ツル",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_date_and_numerals_03a350",
+      "source": "Date and numerals",
+      "translation": "日付と数字",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_date_only_3280b0",
+      "source": "Date only",
+      "translation": "日付のみ",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_depth_f1dbc3",
+      "source": "Depth",
+      "translation": "奥行き",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_edition_dates_follow_your_phone_s_timezone_240b2c",
+      "source": "Edition dates follow your phone’s timezone.",
+      "translation": null,
+      "status": "missing",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_every_downloaded_fold_has_had_its_turn_b1107a",
+      "source": "Every downloaded fold has had its turn. Your last fold stays.",
+      "translation": "ダウンロード済みの折り紙はすべて表示されました。最後の折り紙がそのまま残ります。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_explore_orihon_first_cd4daf",
+      "source": "Explore Orihon first",
+      "translation": "まずOrihonを見てみる",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_face_304afc",
+      "source": "Face",
+      "translation": "書体",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_finishing_touches_93a32b",
+      "source": "Finishing touches",
+      "translation": "仕上げの設定",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_fold_label_d3e3e2",
+      "source": "Fold label",
+      "translation": "折り紙のラベル",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_help_and_support_3e3825",
+      "source": "Help and support",
+      "translation": "ヘルプとサポート",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_hemisphere_b787dd",
+      "source": "Hemisphere",
+      "translation": "半球",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_hide_ac20a5",
+      "source": "Hide",
+      "translation": "非表示",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_home_screen_labels_stay_clear_of_your_1ee05a",
+      "source": "Home-screen labels stay clear of your dock. Lock-screen paper leaves the system clock room to breathe.",
+      "translation": "ホーム画面のラベルはドックに重なりません。ロック画面の紙は、システム時計のための余白を残します。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_home_screen_live_depth_clock_e460a9",
+      "source": "Home screen · live depth clock",
+      "translation": "ホーム画面 · 奥行きのあるライブ時計",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_in_front_8a5b9b",
+      "source": "In front",
+      "translation": "手前に",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_ink_bone_7d17e6",
+      "source": "Ink / bone",
+      "translation": "墨色 / アイボリー",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_inline_99ed40",
+      "source": "Inline",
+      "translation": "横並び",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_layout_a51190",
+      "source": "Layout",
+      "translation": "レイアウト",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_left_58eb90",
+      "source": "Left",
+      "translation": "左",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_lock_screen_paper_only_66b56c",
+      "source": "Lock screen · paper only",
+      "translation": "ロック画面 · 紙のみ",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_long_d1d87c",
+      "source": "Long",
+      "translation": "長い形式",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_lotus_a1fa80",
+      "source": "Lotus",
+      "translation": "ハス",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_make_room_for_paper_56123f",
+      "source": "Make room for paper.",
+      "translation": "紙のための余白を。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_morpho_18d4f4",
+      "source": "Morpho",
+      "translation": "モルフォ",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_new_pages_are_needed_your_last_downloaded_9f541a",
+      "source": "New pages are needed. Your last downloaded fold stays on your wallpaper.",
+      "translation": "新しいページが必要です。最後にダウンロードした折り紙が壁紙に残ります。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_none_dc937b",
+      "source": "None",
+      "translation": "なし",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_north_43f853",
+      "source": "North",
+      "translation": "北",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_northern_hemisphere_f42f97",
+      "source": "Northern hemisphere",
+      "translation": "北半球",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_numeral_colour_0b4120",
+      "source": "Numeral colour",
+      "translation": "数字の色",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_one_fold_one_day_685bae",
+      "source": "One fold, one day.",
+      "translation": "一日、ひと折り。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_one_reminder_a_day_at_the_time_04c364",
+      "source": "One reminder a day, at the time you choose.",
+      "translation": "お好きな時刻に、一日一度のリマインダー。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_open_your_year_book_029e25",
+      "source": "Open your Year Book",
+      "translation": "一年の本を開く",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_orihon_has_no_account_advertising_sdk_analytics_0ff6d4",
+      "source": "Orihon works offline and has no app account. Your settings, opened pages and Shuffle history stay on this phone. Sharing sends the card and text you choose to the app you select. Android app backup is disabled. Uninstalling removes Orihon’s local data.",
+      "translation": null,
+      "status": "missing",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_orihon_is_a_page_a_day_almanac_5f9fa9",
+      "source": "Orihon is a page-a-day almanac of folded paper. 366 creatures and flowers, one for each date. Made to be lived with, not scrolled.",
+      "translation": "Orihonは、折り紙の日めくりです。366の生き物と花が、それぞれの日付を彩ります。スクロールするためではなく、毎日をともにするために。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_orihon_is_your_live_wallpaper_5ed06f",
+      "source": "Orihon is your live wallpaper.",
+      "translation": "Orihonがライブ壁紙になりました。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_otherwise_numerals_follow_your_language_037e02",
+      "source": "Otherwise numerals follow your language.",
+      "translation": "オフにすると、選択した言語の数字を使います。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_page_order_9a3fae",
+      "source": "Page order",
+      "translation": "ページの順序",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_paper_only_on_both_screens_0fcc4d",
+      "source": "Paper only on both screens",
+      "translation": "両方の画面に紙のみを設定",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_preparing_your_page_4339de",
+      "source": "Preparing your page…",
+      "translation": "ページを準備中…",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_privacy_and_local_data_492ba6",
+      "source": "Privacy and local data",
+      "translation": "プライバシーと端末内のデータ",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_read_the_field_note_source_44ab4f",
+      "source": "Read the field-note source",
+      "translation": "解説の出典を読む",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_reminders_are_off_you_can_enable_them_b9cdc9",
+      "source": "Reminders are off. You can enable them in your phone’s notification settings.",
+      "translation": "リマインダーはオフです。端末の通知設定から有効にできます。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_reset_clock_settings_0aff11",
+      "source": "Reset clock settings",
+      "translation": "時計の設定をリセット",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_right_883361",
+      "source": "Right",
+      "translation": "右",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_set_as_wallpaper_299fde",
+      "source": "Set as wallpaper",
+      "translation": "壁紙に設定",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_set_this_fold_as_wallpaper_0023b1",
+      "source": "Set this fold as wallpaper",
+      "translation": "この折り紙を壁紙に設定",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_set_today_s_fold_1490be",
+      "source": "Set today's fold",
+      "translation": "今日の折り紙を設定",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_settings_74a883",
+      "source": "Settings",
+      "translation": "設定",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_share_a_page_5a5319",
+      "source": "Share a page",
+      "translation": "ページを共有",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_share_the_year_d3ff77",
+      "source": "Share the year",
+      "translation": "一年を共有",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_share_this_fold_cbce7c",
+      "source": "Share this fold",
+      "translation": "この折り紙を共有",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_share_this_week_035dd6",
+      "source": "Share this week",
+      "translation": "今週を共有",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_short_f5d61e",
+      "source": "Short",
+      "translation": "短い形式",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_show_0df6f1",
+      "source": "Show",
+      "translation": "表示",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_show_the_date_92b307",
+      "source": "Show the date",
+      "translation": "日付を表示",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_shuffle_317cb3",
+      "source": "Shuffle",
+      "translation": "シャッフル",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_shuffle_keeps_a_record_on_this_phone_a93a20",
+      "source": "Shuffle keeps a record on this phone so a fold won't repeat in the same year. A new year begins a fresh order.",
+      "translation": "シャッフルはこの端末に履歴を残し、同じ年に同じ折り紙を繰り返しません。新しい年には、新しい順序が始まります。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_size_and_position_69abeb",
+      "source": "Size and position",
+      "translation": "サイズと位置",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_so_the_flowers_bloom_in_your_season_b6d9f0",
+      "source": "So the flowers bloom in your season.",
+      "translation": "あなたの季節に、花が咲くように。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_south_0dd2da",
+      "source": "South",
+      "translation": "南",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_southern_hemisphere_123ced",
+      "source": "Southern hemisphere",
+      "translation": "南半球",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_stacked_c2fed7",
+      "source": "Stacked",
+      "translation": "縦並び",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_suggested_from_your_timezone_orihon_never_requests_2cca95",
+      "source": "Suggested from your timezone. Orihon never requests your location.",
+      "translation": "タイムゾーンをもとにした提案です。Orihonは位置情報を求めません。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_system_time_d34649",
+      "source": "System time",
+      "translation": "システムの時刻形式",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_the_artwork_credit_is_being_prepared_d8fc6b",
+      "source": "The artwork credit is being prepared.",
+      "translation": "作品のクレジットを準備中です。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_the_date_changed_your_last_fold_stays_a14619",
+      "source": "The date changed. Your last fold stays until the calendar catches up.",
+      "translation": "日付が変わりました。カレンダーが追いつくまで、最後の折り紙がそのまま残ります。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_the_field_note_for_this_page_is_0a4987",
+      "source": "The field note for this page is being prepared.",
+      "translation": "このページの解説を準備中です。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_the_first_pages_b74d1b",
+      "source": "The first pages.",
+      "translation": "はじめのページ。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_the_pages_you_lived_with_tomorrow_stays_a0aa63",
+      "source": "The pages you lived with. Tomorrow stays folded.",
+      "translation": "ともに過ごしたページ。明日は、まだ折りたたまれたまま。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_the_same_fold_on_the_same_day_8091d4",
+      "source": "The same fold, on the same day, for your half of the world.",
+      "translation": "同じ半球の人と、同じ日に、同じ折り紙を。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_the_time_behind_paper_582ada",
+      "source": "The time, behind paper.",
+      "translation": "紙の後ろに、時を。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_this_edition_has_ended_your_last_fold_93a63d",
+      "source": "This Edition has ended. Your last fold stays.",
+      "translation": "この版は終了しました。最後の折り紙がそのまま残ります。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_this_page_is_waiting_for_its_field_16a7eb",
+      "source": "This page is waiting for its field note.",
+      "translation": "このページの解説はまだ届いていません。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_this_preview_contains_three_composition_studies_final_d51202",
+      "source": "This preview contains three composition studies. Final artwork is still in preparation.",
+      "translation": "このプレビューには、構成検討用の作品が3点あります。完成作品はまだ準備中です。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_three_supplied_layout_studies_art_approval_and_4f1ab1",
+      "source": "Three supplied layout studies. Art approval and the full daily collection are still in progress.",
+      "translation": "提供された3点のレイアウト検討用作品です。作品の承認と毎日のコレクション全体の準備は、まだ進行中です。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_today_2b065c",
+      "source": "Today",
+      "translation": "今日",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_today_s_page_2d41c9",
+      "source": "Today's page",
+      "translation": "今日のページ",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_today_s_paper_is_set_ca463b",
+      "source": "Today's paper is set.",
+      "translation": "今日の紙を壁紙に設定しました。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_typography_fraunces_by_undercase_type_instrument_sans_8f12fc",
+      "source": "Typography: Fraunces by Undercase Type; Instrument Sans by Instrument. Both bundled under the SIL Open Font License.",
+      "translation": "書体：Undercase TypeのFraunces、InstrumentのInstrument Sans。どちらもSIL Open Font Licenseに基づき同梱しています。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_unopened_971826",
+      "source": "Unopened",
+      "translation": "未開封",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_use_latin_numerals_480ab3",
+      "source": "Use Latin numerals",
+      "translation": "数字を0〜9で表示",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_use_today_s_real_date_312223",
+      "source": "Use today's real date",
+      "translation": "実際の今日の日付を使う",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_vermilion_88f4d8",
+      "source": "Vermilion",
+      "translation": "朱色",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_wallpaper_settings_closed_you_can_set_the_48783e",
+      "source": "Wallpaper settings closed. You can set the page again anytime.",
+      "translation": "壁紙の設定を閉じました。ページはいつでも設定し直せます。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_where_the_clock_lives_8723bf",
+      "source": "Where the clock lives.",
+      "translation": "時計の居場所。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_which_half_of_the_world_are_you_4b7bb6",
+      "source": "Which half of the world are you in?",
+      "translation": "どちらの半球にいますか？",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_year_book_806c08",
+      "source": "Year Book",
+      "translation": "一年の本",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_your_almanac_fcd8c3",
+      "source": "Your almanac",
+      "translation": "あなたの日めくり",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_your_last_downloaded_fold_stays_on_your_4ce968",
+      "source": "Your last downloaded fold stays on your phone until the next pages arrive.",
+      "translation": "次のページが届くまで、最後にダウンロードした折り紙が端末に残ります。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_your_new_page_is_ready_on_the_d56246",
+      "source": "Your new page is ready on the home screen.",
+      "translation": "新しいページがホーム画面に表示されました。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_your_pages_stay_here_9a53dd",
+      "source": "Your pages stay here.",
+      "translation": "あなたのページは、ここに。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_your_phone_s_wallpaper_picker_controls_where_41669d",
+      "source": "Your phone’s wallpaper picker controls where a live wallpaper is applied. Orihon hides its clock while your phone is locked.",
+      "translation": "ライブ壁紙を表示する場所は、端末の壁紙選択画面で決まります。端末がロックされている間、Orihonの時計は非表示になります。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_your_year_book_f3f4c6",
+      "source": "Your Year Book.",
+      "translation": "あなたの一年の本。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_size_percent",
+      "source": "Size · %1$d%%",
+      "translation": "サイズ · %1$d%%",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_vertical_percent",
+      "source": "Vertical position · %1$d%%",
+      "translation": "上下の位置 · %1$d%%",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_occlusion_percent",
+      "source": "Maximum covered per numeral · %1$d%%",
+      "translation": "数字ごとの最大の隠れ具合 · %1$d%%",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_onboarding_progress",
+      "source": "%1$d of %2$d",
+      "translation": "%2$d中%1$d",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_reminder_time",
+      "source": "Reminder time · %1$s",
+      "translation": "リマインダーの時刻 · %1$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_fold_identity",
+      "source": "%1$s · %2$s",
+      "translation": "%1$s · %2$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_edition",
+      "source": "Edition %1$d",
+      "translation": "%1$d年版",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_edition_begins",
+      "source": "Edition %1$d begins on 1 January.",
+      "translation": "%1$d年版は1月1日から始まります。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_family_bird",
+      "source": "Bird",
+      "translation": "鳥",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_family_animal",
+      "source": "Animal",
+      "translation": "動物",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_family_insect",
+      "source": "Insect",
+      "translation": "昆虫",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_family_flower",
+      "source": "Flower",
+      "translation": "花",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_edition_book_opened__one",
+      "source": "Edition %1$d · %2$d page opened",
+      "translation": "%1$d年版 · %2$dページを開きました",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_edition_book_opened__other",
+      "source": "Edition %1$d · %2$d pages opened",
+      "translation": "%1$d年版 · %2$dページを開きました",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_prelude_title",
+      "source": "December Prelude 2027",
+      "translation": "2027年12月のプレリュード",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_period_book_opened__one",
+      "source": "%1$s · %2$d page opened",
+      "translation": "%1$s · %2$dページを開きました",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_period_book_opened__other",
+      "source": "%1$s · %2$d pages opened",
+      "translation": "%1$s · %2$dページを開きました",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_welcome_intro",
+      "source": "Set folded paper as your wallpaper, with a live clock behind it on your home screen. Your wallpaper works offline.",
+      "translation": null,
+      "status": "missing",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_get_started",
+      "source": "Get started",
+      "translation": null,
+      "status": "missing",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_skip_setup",
+      "source": "Skip setup",
+      "translation": null,
+      "status": "missing",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "wallpaper_description",
+      "source": "One folded-paper page, with a clock behind the paper.",
+      "translation": "紙の後ろに時計を置いた、一枚の折り紙のページ。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "notification_channel_name",
+      "source": "Today’s fold",
+      "translation": "今日の折り紙",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "notification_channel_description",
+      "source": "One optional reminder at your chosen time.",
+      "translation": "お好きな時刻に届く、任意のリマインダー。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "notification_title",
+      "source": "Today’s page is ready.",
+      "translation": "今日のページが届きました。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "notification_body",
+      "source": "Open Orihon to see it.",
+      "translation": null,
+      "status": "missing",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "wallpaper_unsupported",
+      "source": "This device does not support changing its wallpaper.",
+      "translation": "この端末では壁紙を変更できません。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "wallpaper_restricted",
+      "source": "Wallpaper changes are restricted by this phone’s administrator.",
+      "translation": "この端末の管理者が壁紙の変更を制限しています。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "wallpaper_capability_home_depth",
+      "source": "The clock can sit behind the paper on your home screen. For the lock screen, use paper only.",
+      "translation": "ホーム画面では、紙の後ろに時計を表示できます。ロック画面には紙のみを使ってください。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "wallpaper_fold_number",
+      "source": "No. %1$s",
+      "translation": "No. %1$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_fold_heading",
+      "source": "%1$s  ·  %2$s",
+      "translation": "%1$s  ·  %2$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_fold_identity",
+      "source": "%1$s · %2$s",
+      "translation": "%1$s · %2$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_prelude_footer",
+      "source": "Prelude %1$d · a December gift",
+      "translation": "%1$d年のプレリュード · 12月の贈り物",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_year_footer",
+      "source": "A year, folded.",
+      "translation": "折り重なる、一年。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_reference_fold_footer",
+      "source": "Composition study · preview artwork",
+      "translation": "構成検討用 · 作品のプレビュー",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_reference_fold_caption",
+      "source": "Orihon composition study: %1$s (%2$s), %3$s. Preview artwork; not an approved Edition.",
+      "translation": "Orihonの構成検討用作品：%1$s（%2$s）、%3$s。プレビュー用の作品であり、承認済みの版ではありません。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_today_introduction",
+      "source": "Today's fold",
+      "translation": "今日の折り紙",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_archive_introduction",
+      "source": "A page from my Year Book",
+      "translation": "一年の本から一枚",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_fold_caption",
+      "source": "%1$s: %2$s (%3$s). Orihon, a year folded. %4$s",
+      "translation": "%1$s：%2$s（%3$s）。Orihon、折り重なる一年。%4$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_source_caption",
+      "source": "%1$s\nField note source: %2$s",
+      "translation": "%1$s\n解説の出典：%2$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_week_heading",
+      "source": "Week %1$d · %2$s",
+      "translation": "第%1$d週 · %2$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_awaiting_update",
+      "source": "Awaiting an update",
+      "translation": "アップデートを待っています",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_another_edition",
+      "source": "Another Edition",
+      "translation": "別の版",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_page_not_opened",
+      "source": "Page not opened",
+      "translation": "開いていないページ",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_awaiting_leap_day",
+      "source": "Awaiting 29 February",
+      "translation": "2月29日を待っています",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_reference_week_footer",
+      "source": "Composition study · unavailable pages stay blank",
+      "translation": "構成検討用 · 利用できないページは空欄のまま",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_week_footer",
+      "source": "Seven days, folded.",
+      "translation": "折り重なる、七日間。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_reference_week_caption",
+      "source": "Orihon composition study, %1$s. Preview artwork; not an approved Edition.",
+      "translation": "Orihonの構成検討用作品、%1$s。プレビュー用の作品であり、承認済みの版ではありません。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_week_caption",
+      "source": "My week in Orihon: %1$s. A year, folded. %2$s",
+      "translation": "Orihonと過ごした一週間：%1$s。折り重なる、一年。%2$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_prelude_title",
+      "source": "Prelude %1$d",
+      "translation": "%1$d年のプレリュード",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_year_title",
+      "source": "%1$d, folded.",
+      "translation": "%1$d年、折り重ねて。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_year_count",
+      "source": "%1$d pages. You opened %2$d.",
+      "translation": "全%1$dページ。%2$dページを開きました。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_year_legend",
+      "source": "Each filled page is a day you opened.",
+      "translation": "塗られたページは、その日を開いた記録です。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_reference_year_footer",
+      "source": "Composition study · counts use local history",
+      "translation": "構成検討用 · 端末内の履歴を集計",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_prelude_year_footer",
+      "source": "31 days, folded.",
+      "translation": "折り重なる、31日間。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_reference_year_caption",
+      "source": "Orihon Year Book composition study. %1$d has %2$d pages; local history records %3$d opened.",
+      "translation": "Orihon「一年の本」の構成検討用作品。%1$d年は全%2$dページ。端末内の履歴では、%3$dページを開いています。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_prelude_year_caption",
+      "source": "Prelude %1$d. %2$d pages. I opened %3$d. Orihon. %4$s",
+      "translation": "%1$d年のプレリュード。全%2$dページ。私は%3$dページを開きました。Orihon。%4$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_year_caption",
+      "source": "%1$d, folded. %2$d pages. I opened %3$d. Orihon. %4$s",
+      "translation": "%1$d年、折り重ねて。全%2$dページ。私は%3$dページを開きました。Orihon。%4$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_subject",
+      "source": "Orihon · A year, folded.",
+      "translation": "Orihon · 折り重なる、一年。",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_clip_label",
+      "source": "Orihon share card",
+      "translation": "Orihonの共有カード",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_date_range_same_year",
+      "source": "%1$s – %2$s %3$d",
+      "translation": "%1$s – %2$s %3$d",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_date_range_other_years",
+      "source": "%1$s – %2$s",
+      "translation": "%1$s – %2$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    }
+  ],
+  "catalogue_translation_status": "missing",
+  "native_reviewer": null
+}

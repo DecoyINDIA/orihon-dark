@@ -1,0 +1,48 @@
+{
+  "scope": "reference",
+  "passed": true,
+  "fold_paths": [
+    "folds\/2028\/001",
+    "folds\/2028\/035",
+    "folds\/2028\/189"
+  ],
+  "frames": 8640,
+  "minutes_per_fold": 1440,
+  "variants": [
+    "light",
+    "dark"
+  ],
+  "width": 1080,
+  "height": 2400,
+  "sdk": 35,
+  "hour_format": "24",
+  "graphics": "Robolectric native Android\/Skia",
+  "layout": "inline",
+  "findings": {},
+  "asset_sha256": {
+    "folds\/2028\/001\/meta.json": "14e40920194ac89494666548513f576d6eeaf64cc8a67ba78f03ae53aa9e5162",
+    "folds\/2028\/001\/subject_light.webp": "aaf1f390c0fbd81d7c3b3c2a4ba86932dffc5a3a11c73c6acf64eaca5481155e",
+    "folds\/2028\/001\/subject_dark.webp": "57bb70836e3d5c6976faa382141eee14816fd6cc4920fbf6a6926aef91eb8b37",
+    "folds\/2028\/035\/meta.json": "6dc3ea5d89da768941a5d5895d8878b53023244436ae8247456094528399d081",
+    "folds\/2028\/035\/subject_light.webp": "2debaf3ab1b076ce5c69969e2129481b12aacfd283cc52b83cc6cbfad6357193",
+    "folds\/2028\/035\/subject_dark.webp": "12fd4611d9d4a97d5352b1949745c4e26c484cd2781ff706efa6d3057a234f81",
+    "folds\/2028\/189\/meta.json": "99ed39b4ed0c93a9ea04f30724281aff8bec6eeb07edc174995ca11b11a384c2",
+    "folds\/2028\/189\/subject_light.webp": "968adccb2f598403ebad9f5de88b582c87ca5e2ebd6169421d6656ce41840564",
+    "folds\/2028\/189\/subject_dark.webp": "303bfc0cdba6ee3dcd8b639865224737acc431c8eebd5a03967e408a40126e6a"
+  },
+  "source_sha256": {
+    "app\/src\/main\/java\/com\/orihon\/app\/platform\/SubjectArt.kt": "4571c563d46b73d02b7b2df8de0af489d763bfc097352b475a42d41db5fca817",
+    "app\/src\/main\/java\/com\/orihon\/app\/platform\/WallpaperRenderer.kt": "6098a8afbc7d355176f48b63cd97d5271c038c6f3763fadfec0b109efae5511e",
+    "app\/src\/main\/java\/com\/orihon\/app\/platform\/WallpaperScene.kt": "03071e20e3fb0340426705fcf2a7717694911ca108c90551195bb8ab7e974d0d",
+    "app\/src\/main\/res\/drawable-nodpi\/paper_grain.png": "28d346948eeda84ee27a4891c50680e5b35a2826dd0cd133504802e7fb9064f5",
+    "app\/src\/main\/res\/font\/fraunces.ttf": "177ff6c0f14e5550a3c624247cd1189611d4eb65d000b14944c63d967958abbb",
+    "app\/src\/main\/res\/font\/fraunces_italic.ttf": "b24448c43702fac4ee856781d461a0dfba8d8e594b6e8e190234b75fed2c0e01",
+    "app\/src\/main\/res\/font\/fraunces_light.ttf": "2b72d0fb713f6f6a2fe3864c0d0cf4ad21e0a5f084f62c570b9b6ad31a76c82a",
+    "app\/src\/main\/res\/font\/fraunces_light_italic.ttf": "367c78ba89cb25a9f447a36a9f106115e28fd8e96daf55b50a15fb0143990f65",
+    "app\/src\/main\/res\/font\/fraunces_soft.ttf": "9609dc76092271da6c649dc8e6c4b593389d42f929e0e148ecc5de08ce25ee96",
+    "app\/src\/main\/res\/font\/instrument_medium.ttf": "aff6ebdd95ce7bf949b4306b7e851d5629dd377703ba6973ea0f3cc7f8c9d1b7",
+    "app\/src\/main\/res\/font\/instrument_sans.ttf": "b24f1812584816958afcf22e22d08e44318c5e51651e25d2438efdde389b33b1",
+    "app\/src\/test\/java\/com\/orihon\/app\/platform\/WallpaperRendererTest.kt": "f7d4c0d111a3d3d44a65478906006b7ca5be38d0a9c9c8b5a5d6129bf681acff",
+    "core\/src\/main\/kotlin\/com\/orihon\/core\/Clock.kt": "9e36d5dbf6a8bfc38f22a43e796d79ab1a45f4fd86272a694c83b1ea6b6b916f"
+  }
+}

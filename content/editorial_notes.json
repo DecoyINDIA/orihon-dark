@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "locale": "en",
+  "notes": [
+    {
+      "fold_no": 1,
+      "note": "In Hiroshima, folded paper cranes carry wishes for peace from around the world.",
+      "source_title": "Paper Cranes and Children’s Peace Monument",
+      "source_url": "https://www.city.hiroshima.lg.jp/english/peace/1033408/1009685.html",
+      "publisher": "City of Hiroshima",
+      "source_type": "primary institutional",
+      "checked_on": "2026-12-02",
+      "status": "source_checked",
+      "change_from_draft": "Use documented Hiroshima custom without conflating species biology and cultural tradition."
+    },
+    {
+      "fold_no": 35,
+      "note": "Its blue comes from microscopic wing scales that scatter light, rather than blue pigment.",
+      "source_title": "What Makes This Butterfly Blue?",
+      "source_url": "https://www.si.edu/collections/snapshot/beautiful-blue-morpho",
+      "publisher": "Smithsonian Institution",
+      "source_type": "primary institutional",
+      "checked_on": "2026-12-02",
+      "status": "source_checked",
+      "change_from_draft": "Distinguish blue structural colour from the brown pigment present in the wings."
+    },
+    {
+      "fold_no": 60,
+      "note": "Sticky toe pads let this nocturnal frog climb smooth leaves.",
+      "source_title": "Red-eyed tree frog",
+      "source_url": "https://www.sfzoo.org/animals-exhibits/a-to-z/red-eyed-tree-frog/",
+      "publisher": "San Francisco Zoo & Gardens",
+      "source_type": "primary institutional",
+      "checked_on": "2026-12-02",
+      "status": "source_checked",
+      "change_from_draft": "Replace predator-startle claim: the source says the function of the red eyes is uncertain."
+    },
+    {
+      "fold_no": 101,
+      "note": "Its wings beat about 53 times each second.",
+      "source_title": "Ruby-throated Hummingbird Overview",
+      "source_url": "https://www.allaboutbirds.org/guide/Ruby-throated_Hummingbird/overview",
+      "publisher": "Cornell Lab of Ornithology",
+      "source_type": "primary institutional",
+      "checked_on": "2026-12-02",
+      "status": "source_checked",
+      "change_from_draft": "New note for Gate 0 candidate."
+    },
+    {
+      "fold_no": 132,
+      "note": "Broad, furry hind feet help it travel across deep snow.",
+      "source_title": "Snowshoe Hare",
+      "source_url": "https://www.nps.gov/yell/learn/nature/snowshoe-hare.htm",
+      "publisher": "U.S. National Park Service",
+      "source_type": "primary institutional",
+      "checked_on": "2026-12-02",
+      "status": "source_checked",
+      "change_from_draft": "New note for Gate 0 candidate."
+    },
+    {
+      "fold_no": 138,
+      "note": "The koi in ornamental ponds are domesticated carp, bred for colour.",
+      "source_title": "Japanese koi",
+      "source_url": "https://nationalzoo.si.edu/animals/japanese-koi",
+      "publisher": "Smithsonian National Zoo",
+      "source_type": "primary institutional",
+      "checked_on": "2026-12-02",
+      "status": "source_checked",
+      "change_from_draft": "New note for Gate 0 candidate."
+    },
+    {
+      "fold_no": 189,
+      "note": "A lotus seed from a Chinese lakebed germinated after about 1,300 years.",
+      "source_title": "Exceptional seed longevity and robust growth: ancient Sacred Lotus from China",
+      "source_url": "https://bsapubs.onlinelibrary.wiley.com/doi/abs/10.1002/j.1537-2197.1995.tb12673.x",
+      "publisher": "American Journal of Botany",
+      "source_type": "primary research",
+      "checked_on": "2026-12-02",
+      "status": "source_checked",
+      "change_from_draft": "A single directly dated seed was 1,288 ± 271 years old; avoid implying multiple seeds of this exact age."
+    },
+    {
+      "fold_no": 226,
+      "note": "Females place their eggs in floating water plants, without a partner alongside.",
+      "source_title": "Emperor Dragonfly",
+      "source_url": "https://british-dragonflies.org.uk/species/emperor-dragonfly/",
+      "publisher": "British Dragonfly Society",
+      "source_type": "primary institutional",
+      "checked_on": "2026-12-02",
+      "status": "source_checked",
+      "change_from_draft": "New note for Gate 0 candidate."
+    },
+    {
+      "fold_no": 309,
+      "note": "It can locate a mouse beneath snow by listening.",
+      "source_title": "Red Fox",
+      "source_url": "https://home.nps.gov/articles/red-fox.htm",
+      "publisher": "U.S. National Park Service",
+      "source_type": "primary institutional",
+      "checked_on": "2026-12-02",
+      "status": "source_checked",
+      "change_from_draft": "New note for Gate 0 candidate."
+    },
+    {
+      "fold_no": 333,
+      "note": "This turtle is named for the colour of its fat, rather than its shell.",
+      "source_title": "Green Turtle",
+      "source_url": "https://www.fisheries.noaa.gov/species/green-turtle?page=1",
+      "publisher": "NOAA Fisheries",
+      "source_type": "primary institutional",
+      "checked_on": "2026-12-02",
+      "status": "source_checked",
+      "change_from_draft": "New note for Gate 0 candidate."
+    },
+    {
+      "fold_no": 366,
+      "note": "Tracked Arctic terns have travelled more than 80,000 kilometres on an annual migration.",
+      "source_title": "Tracking of Arctic terns Sterna paradisaea reveals longest animal migration",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/20080662/",
+      "publisher": "PNAS / Greenland Institute of Natural Resources",
+      "source_type": "primary research",
+      "checked_on": "2026-12-02",
+      "status": "source_checked",
+      "change_from_draft": "Replace unverified daylight superlative with a measured result from the 11-bird tracking study."
+    }
+  ]
+}

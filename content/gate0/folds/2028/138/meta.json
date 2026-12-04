@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": 138,
+  "fold_id": "No. 138",
+  "edition": 2028,
+  "name": "Koi",
+  "family": "Animal",
+  "field_note": "The koi in ornamental ponds are domesticated carp, bred for colour.",
+  "field_note_source": "https://nationalzoo.si.edu/animals/japanese-koi",
+  "editorial_status": "source_checked",
+  "paper": [
+    "kozo",
+    "beni"
+  ],
+  "pose": "gliding",
+  "anchor": {
+    "clock": {
+      "x": 0.5,
+      "y": 0.36,
+      "scale": 0.88
+    },
+    "quiet": {
+      "x": 0.5,
+      "y": 0.42,
+      "scale": 0.88
+    }
+  },
+  "anchor_semantics": "x is horizontal centre; y is subject canvas top; scale is width/screen width. All normalized.",
+  "occlusion_mask_bbox": [
+    0.029861,
+    0.208333,
+    0.970139,
+    0.791667
+  ],
+  "canvas_normalization": "Aspect preserved; alpha crop fitted within 94% of square 1440px canvas.",
+  "provenance": {
+    "kind": "original_procedural_geometry",
+    "source": "tools/content/render_gate0.py",
+    "rights_status": "requires_owner_review",
+    "description": "Original mesh coordinates authored for Orihon. Multi-facet paper sculpture, not a verified single-sheet crease pattern. No image generation model or third-party model used."
+  },
+  "designer": "Orihon procedural study / code-authored geometry; art direction review pending",
+  "art_status": "candidate",
+  "release_approved": false,
+  "approval": {
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "variants": {
+    "dark": {
+      "sha256": "57c4e6e3d4c8d8fbcdd460f3c06206c0bef6c67b475ef0f8d31500e58f52098b",
+      "bytes": 67102,
+      "size": [
+        1440,
+        1440
+      ]
+    }
+  }
+}

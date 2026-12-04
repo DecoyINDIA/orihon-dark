@@ -1,0 +1,1490 @@
+{
+  "schema_version": 1,
+  "locale": "id",
+  "publishable": false,
+  "notice": "Machine-authored drafts are not native-reviewed and must not be packaged as release translations.",
+  "entries": [
+    {
+      "key": "ui_12_hour_9ce198",
+      "source": "12 hour",
+      "translation": "Format 12 jam",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_24_hour_84f069",
+      "source": "24 hour",
+      "translation": "Format 24 jam",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_a_daily_reminder_4e96e9",
+      "source": "A daily reminder",
+      "translation": "Pengingat harian",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_a_missed_page_c6bb6c",
+      "source": "A missed page",
+      "translation": "Halaman yang terlewat",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_a_new_page_is_waiting_in_an_d2e714",
+      "source": "A new page is waiting in an update.",
+      "translation": "Halaman baru menanti dalam pembaruan.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_a_page_for_your_phone_aafef6",
+      "source": "A page for your phone.",
+      "translation": "Satu halaman untuk ponsel Anda.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_a_page_to_come_984dad",
+      "source": "A page to come",
+      "translation": "Halaman yang akan datang",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_a_year_folded_686d24",
+      "source": "A year, folded.",
+      "translation": "Setahun, dalam lipatan.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_a_year_is_taking_shape_82a2b8",
+      "source": "A year is taking shape.",
+      "translation": "Setahun mulai terbentuk.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_about_4efca0",
+      "source": "About",
+      "translation": "Tentang",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_about_orihon_and_artwork_credits_6816d1",
+      "source": "About Orihon and artwork credits",
+      "translation": "Tentang Orihon dan kredit karya",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_allow_orihon_notifications_in_your_phone_s_535881",
+      "source": "Allow Orihon notifications in your phone’s settings to receive a reminder.",
+      "translation": "Izinkan notifikasi Orihon di pengaturan ponsel untuk menerima pengingat.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_almanac_63556c",
+      "source": "Almanac",
+      "translation": "Almanak",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_auto_028624",
+      "source": "Auto",
+      "translation": "Otomatis",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_auto_moves_the_clock_up_reduces_its_b49b12",
+      "source": "Auto moves the clock up, reduces its size, then brings it forward if any numeral is too hidden.",
+      "translation": "Mode Otomatis menggeser jam ke atas, mengecilkannya, lalu menampilkannya di depan jika ada angka yang terlalu tertutup.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_automatic_d461a4",
+      "source": "Automatic",
+      "translation": "Otomatis",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_awaiting_29_february_c6ac33",
+      "source": "Awaiting 29 February",
+      "translation": "Menanti 29 Februari",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_battery_saving_may_delay_reminders_turning_notification_d8e16f",
+      "source": "Battery saving may delay reminders. Turning notifications off keeps the wallpaper working.",
+      "translation": "Penghemat baterai dapat menunda pengingat. Wallpaper tetap berfungsi saat notifikasi dimatikan.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_behind_the_paper_aa02a5",
+      "source": "Behind the paper",
+      "translation": "Di balik kertas",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_centre_45c193",
+      "source": "Centre",
+      "translation": "Tengah",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_clock_93ff92",
+      "source": "Clock",
+      "translation": "Jam",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_close_7d9eb7",
+      "source": "Close",
+      "translation": "Tutup",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_compact_994526",
+      "source": "Compact",
+      "translation": "Ringkas",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_composition_studies_0dea44",
+      "source": "Composition studies",
+      "translation": "Studi komposisi",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_composition_study_not_final_artwork_c9a42a",
+      "source": "COMPOSITION STUDY · NOT FINAL ARTWORK",
+      "translation": "STUDI KOMPOSISI · BUKAN KARYA AKHIR",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_continue_31fbef",
+      "source": "Continue",
+      "translation": "Lanjutkan",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_couldn_t_open_wallpaper_settings_on_this_173df4",
+      "source": "Couldn't open wallpaper settings on this phone.",
+      "translation": "Pengaturan wallpaper tidak dapat dibuka di ponsel ini.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_couldn_t_prepare_this_page_to_share_36093d",
+      "source": "Couldn't prepare this page to share. Please try again.",
+      "translation": "Halaman ini belum dapat disiapkan untuk dibagikan. Silakan coba lagi.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_couldn_t_save_this_page_cd6e6d",
+      "source": "Couldn't save this page",
+      "translation": "Halaman ini tidak dapat disimpan",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_couldn_t_set_the_wallpaper_your_phone_f84fc9",
+      "source": "Couldn't set the wallpaper. Your phone may need permission in Settings → Wallpaper.",
+      "translation": "Wallpaper tidak dapat dipasang. Ponsel Anda mungkin memerlukan izin di Pengaturan → Wallpaper.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_crane_cf5445",
+      "source": "Crane",
+      "translation": "Burung jenjang",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_date_and_numerals_03a350",
+      "source": "Date and numerals",
+      "translation": "Tanggal dan angka",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_date_only_3280b0",
+      "source": "Date only",
+      "translation": "Tanggal saja",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_depth_f1dbc3",
+      "source": "Depth",
+      "translation": "Kedalaman",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_edition_dates_follow_your_phone_s_timezone_240b2c",
+      "source": "Edition dates follow your phone’s timezone.",
+      "translation": null,
+      "status": "missing",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_every_downloaded_fold_has_had_its_turn_b1107a",
+      "source": "Every downloaded fold has had its turn. Your last fold stays.",
+      "translation": "Semua origami yang diunduh sudah mendapat giliran. Origami terakhir tetap tampil.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_explore_orihon_first_cd4daf",
+      "source": "Explore Orihon first",
+      "translation": "Jelajahi Orihon dahulu",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_face_304afc",
+      "source": "Face",
+      "translation": "Jenis huruf",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_finishing_touches_93a32b",
+      "source": "Finishing touches",
+      "translation": "Sentuhan akhir",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_fold_label_d3e3e2",
+      "source": "Fold label",
+      "translation": "Label origami",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_help_and_support_3e3825",
+      "source": "Help and support",
+      "translation": "Bantuan dan dukungan",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_hemisphere_b787dd",
+      "source": "Hemisphere",
+      "translation": "Belahan bumi",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_hide_ac20a5",
+      "source": "Hide",
+      "translation": "Sembunyikan",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_home_screen_labels_stay_clear_of_your_1ee05a",
+      "source": "Home-screen labels stay clear of your dock. Lock-screen paper leaves the system clock room to breathe.",
+      "translation": "Label layar utama tidak menutupi deretan ikon di bawah. Kertas di layar kunci menyisakan ruang untuk jam sistem.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_home_screen_live_depth_clock_e460a9",
+      "source": "Home screen · live depth clock",
+      "translation": "Layar utama · jam berjalan dengan efek kedalaman",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_in_front_8a5b9b",
+      "source": "In front",
+      "translation": "Di depan",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_ink_bone_7d17e6",
+      "source": "Ink / bone",
+      "translation": "Tinta / putih tulang",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_inline_99ed40",
+      "source": "Inline",
+      "translation": "Satu baris",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_layout_a51190",
+      "source": "Layout",
+      "translation": "Tata letak",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_left_58eb90",
+      "source": "Left",
+      "translation": "Kiri",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_lock_screen_paper_only_66b56c",
+      "source": "Lock screen · paper only",
+      "translation": "Layar kunci · kertas saja",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_long_d1d87c",
+      "source": "Long",
+      "translation": "Panjang",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_lotus_a1fa80",
+      "source": "Lotus",
+      "translation": "Seroja",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_make_room_for_paper_56123f",
+      "source": "Make room for paper.",
+      "translation": "Beri ruang untuk kertas.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_morpho_18d4f4",
+      "source": "Morpho",
+      "translation": "Morpho",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_new_pages_are_needed_your_last_downloaded_9f541a",
+      "source": "New pages are needed. Your last downloaded fold stays on your wallpaper.",
+      "translation": "Halaman baru diperlukan. Origami terakhir yang diunduh tetap menjadi wallpaper.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_none_dc937b",
+      "source": "None",
+      "translation": "Tidak ada",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_north_43f853",
+      "source": "North",
+      "translation": "Utara",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_northern_hemisphere_f42f97",
+      "source": "Northern hemisphere",
+      "translation": "Belahan bumi utara",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_numeral_colour_0b4120",
+      "source": "Numeral colour",
+      "translation": "Warna angka",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_one_fold_one_day_685bae",
+      "source": "One fold, one day.",
+      "translation": "Satu origami, satu hari.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_one_reminder_a_day_at_the_time_04c364",
+      "source": "One reminder a day, at the time you choose.",
+      "translation": "Satu pengingat setiap hari, pada waktu pilihan Anda.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_open_your_year_book_029e25",
+      "source": "Open your Year Book",
+      "translation": "Buka Buku Tahunan Anda",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_orihon_has_no_account_advertising_sdk_analytics_0ff6d4",
+      "source": "Orihon works offline and has no app account. Your settings, opened pages and Shuffle history stay on this phone. Sharing sends the card and text you choose to the app you select. Android app backup is disabled. Uninstalling removes Orihon’s local data.",
+      "translation": null,
+      "status": "missing",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_orihon_is_a_page_a_day_almanac_5f9fa9",
+      "source": "Orihon is a page-a-day almanac of folded paper. 366 creatures and flowers, one for each date. Made to be lived with, not scrolled.",
+      "translation": "Orihon adalah almanak harian dari lipatan kertas. 366 hewan dan bunga, satu untuk setiap tanggal. Dibuat untuk menemani hari, bukan untuk terus digulir.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_orihon_is_your_live_wallpaper_5ed06f",
+      "source": "Orihon is your live wallpaper.",
+      "translation": "Orihon kini menjadi wallpaper hidup Anda.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_otherwise_numerals_follow_your_language_037e02",
+      "source": "Otherwise numerals follow your language.",
+      "translation": "Jika tidak, angka mengikuti bahasa Anda.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_page_order_9a3fae",
+      "source": "Page order",
+      "translation": "Urutan halaman",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_paper_only_on_both_screens_0fcc4d",
+      "source": "Paper only on both screens",
+      "translation": "Kertas saja di kedua layar",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_preparing_your_page_4339de",
+      "source": "Preparing your page…",
+      "translation": "Menyiapkan halaman Anda…",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_privacy_and_local_data_492ba6",
+      "source": "Privacy and local data",
+      "translation": "Privasi dan data lokal",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_read_the_field_note_source_44ab4f",
+      "source": "Read the field-note source",
+      "translation": "Baca sumber catatan",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_reminders_are_off_you_can_enable_them_b9cdc9",
+      "source": "Reminders are off. You can enable them in your phone’s notification settings.",
+      "translation": "Pengingat dimatikan. Anda dapat mengaktifkannya di pengaturan notifikasi ponsel.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_reset_clock_settings_0aff11",
+      "source": "Reset clock settings",
+      "translation": "Atur ulang pengaturan jam",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_right_883361",
+      "source": "Right",
+      "translation": "Kanan",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_set_as_wallpaper_299fde",
+      "source": "Set as wallpaper",
+      "translation": "Jadikan wallpaper",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_set_this_fold_as_wallpaper_0023b1",
+      "source": "Set this fold as wallpaper",
+      "translation": "Jadikan origami ini sebagai wallpaper",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_set_today_s_fold_1490be",
+      "source": "Set today's fold",
+      "translation": "Pasang origami hari ini",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_settings_74a883",
+      "source": "Settings",
+      "translation": "Pengaturan",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_share_a_page_5a5319",
+      "source": "Share a page",
+      "translation": "Bagikan halaman",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_share_the_year_d3ff77",
+      "source": "Share the year",
+      "translation": "Bagikan tahun Anda",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_share_this_fold_cbce7c",
+      "source": "Share this fold",
+      "translation": "Bagikan origami ini",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_share_this_week_035dd6",
+      "source": "Share this week",
+      "translation": "Bagikan minggu ini",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_short_f5d61e",
+      "source": "Short",
+      "translation": "Pendek",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_show_0df6f1",
+      "source": "Show",
+      "translation": "Tampilkan",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_show_the_date_92b307",
+      "source": "Show the date",
+      "translation": "Tampilkan tanggal",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_shuffle_317cb3",
+      "source": "Shuffle",
+      "translation": "Acak",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_shuffle_keeps_a_record_on_this_phone_a93a20",
+      "source": "Shuffle keeps a record on this phone so a fold won't repeat in the same year. A new year begins a fresh order.",
+      "translation": "Mode Acak menyimpan riwayat di ponsel ini agar origami tidak berulang pada tahun yang sama. Tahun baru memulai urutan baru.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_size_and_position_69abeb",
+      "source": "Size and position",
+      "translation": "Ukuran dan posisi",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_so_the_flowers_bloom_in_your_season_b6d9f0",
+      "source": "So the flowers bloom in your season.",
+      "translation": "Agar bunga mekar sesuai musim Anda.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_south_0dd2da",
+      "source": "South",
+      "translation": "Selatan",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_southern_hemisphere_123ced",
+      "source": "Southern hemisphere",
+      "translation": "Belahan bumi selatan",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_stacked_c2fed7",
+      "source": "Stacked",
+      "translation": "Bertumpuk",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_suggested_from_your_timezone_orihon_never_requests_2cca95",
+      "source": "Suggested from your timezone. Orihon never requests your location.",
+      "translation": "Disarankan berdasarkan zona waktu Anda. Orihon tidak pernah meminta lokasi Anda.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_system_time_d34649",
+      "source": "System time",
+      "translation": "Waktu sistem",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_the_artwork_credit_is_being_prepared_d8fc6b",
+      "source": "The artwork credit is being prepared.",
+      "translation": "Kredit karya sedang disiapkan.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_the_date_changed_your_last_fold_stays_a14619",
+      "source": "The date changed. Your last fold stays until the calendar catches up.",
+      "translation": "Tanggal telah berubah. Origami terakhir tetap tampil sampai kalender menyusul.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_the_field_note_for_this_page_is_0a4987",
+      "source": "The field note for this page is being prepared.",
+      "translation": "Catatan untuk halaman ini sedang disiapkan.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_the_first_pages_b74d1b",
+      "source": "The first pages.",
+      "translation": "Halaman-halaman pertama.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_the_pages_you_lived_with_tomorrow_stays_a0aa63",
+      "source": "The pages you lived with. Tomorrow stays folded.",
+      "translation": "Halaman yang menemani hari Anda. Esok tetap terlipat.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_the_same_fold_on_the_same_day_8091d4",
+      "source": "The same fold, on the same day, for your half of the world.",
+      "translation": "Origami yang sama, pada hari yang sama, untuk belahan dunia Anda.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_the_time_behind_paper_582ada",
+      "source": "The time, behind paper.",
+      "translation": "Waktu, di balik kertas.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_this_edition_has_ended_your_last_fold_93a63d",
+      "source": "This Edition has ended. Your last fold stays.",
+      "translation": "Edisi ini telah berakhir. Origami terakhir tetap tampil.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_this_page_is_waiting_for_its_field_16a7eb",
+      "source": "This page is waiting for its field note.",
+      "translation": "Halaman ini masih menanti catatannya.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_this_preview_contains_three_composition_studies_final_d51202",
+      "source": "This preview contains three composition studies. Final artwork is still in preparation.",
+      "translation": "Pratinjau ini berisi tiga studi komposisi. Karya akhir masih disiapkan.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_three_supplied_layout_studies_art_approval_and_4f1ab1",
+      "source": "Three supplied layout studies. Art approval and the full daily collection are still in progress.",
+      "translation": "Tiga studi tata letak yang disediakan. Persetujuan karya dan koleksi harian lengkap masih dalam proses.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_today_2b065c",
+      "source": "Today",
+      "translation": "Hari ini",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_today_s_page_2d41c9",
+      "source": "Today's page",
+      "translation": "Halaman hari ini",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_today_s_paper_is_set_ca463b",
+      "source": "Today's paper is set.",
+      "translation": "Kertas hari ini telah dipasang.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_typography_fraunces_by_undercase_type_instrument_sans_8f12fc",
+      "source": "Typography: Fraunces by Undercase Type; Instrument Sans by Instrument. Both bundled under the SIL Open Font License.",
+      "translation": "Tipografi: Fraunces oleh Undercase Type; Instrument Sans oleh Instrument. Keduanya disertakan dengan lisensi SIL Open Font License.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_unopened_971826",
+      "source": "Unopened",
+      "translation": "Belum dibuka",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_use_latin_numerals_480ab3",
+      "source": "Use Latin numerals",
+      "translation": "Gunakan angka 0–9",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_use_today_s_real_date_312223",
+      "source": "Use today's real date",
+      "translation": "Gunakan tanggal hari ini yang sebenarnya",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_vermilion_88f4d8",
+      "source": "Vermilion",
+      "translation": "Merah vermilion",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_wallpaper_settings_closed_you_can_set_the_48783e",
+      "source": "Wallpaper settings closed. You can set the page again anytime.",
+      "translation": "Pengaturan wallpaper ditutup. Anda dapat memasang halaman ini lagi kapan saja.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_where_the_clock_lives_8723bf",
+      "source": "Where the clock lives.",
+      "translation": "Tempat untuk jam.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_which_half_of_the_world_are_you_4b7bb6",
+      "source": "Which half of the world are you in?",
+      "translation": "Di belahan bumi manakah Anda berada?",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_year_book_806c08",
+      "source": "Year Book",
+      "translation": "Buku Tahunan",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_your_almanac_fcd8c3",
+      "source": "Your almanac",
+      "translation": "Almanak Anda",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_your_last_downloaded_fold_stays_on_your_4ce968",
+      "source": "Your last downloaded fold stays on your phone until the next pages arrive.",
+      "translation": "Origami terakhir yang diunduh tetap di ponsel Anda hingga halaman berikutnya tiba.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_your_new_page_is_ready_on_the_d56246",
+      "source": "Your new page is ready on the home screen.",
+      "translation": "Halaman baru Anda sudah siap di layar utama.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_your_pages_stay_here_9a53dd",
+      "source": "Your pages stay here.",
+      "translation": "Halaman Anda tetap di sini.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_your_phone_s_wallpaper_picker_controls_where_41669d",
+      "source": "Your phone’s wallpaper picker controls where a live wallpaper is applied. Orihon hides its clock while your phone is locked.",
+      "translation": "Pemilih wallpaper ponsel menentukan tempat wallpaper hidup dipasang. Orihon menyembunyikan jamnya saat ponsel terkunci.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_your_year_book_f3f4c6",
+      "source": "Your Year Book.",
+      "translation": "Buku Tahunan Anda.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_size_percent",
+      "source": "Size · %1$d%%",
+      "translation": "Ukuran · %1$d%%",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_vertical_percent",
+      "source": "Vertical position · %1$d%%",
+      "translation": "Posisi vertikal · %1$d%%",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_occlusion_percent",
+      "source": "Maximum covered per numeral · %1$d%%",
+      "translation": "Bagian tertutup maksimal per angka · %1$d%%",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_onboarding_progress",
+      "source": "%1$d of %2$d",
+      "translation": "%1$d dari %2$d",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_reminder_time",
+      "source": "Reminder time · %1$s",
+      "translation": "Waktu pengingat · %1$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_fold_identity",
+      "source": "%1$s · %2$s",
+      "translation": "%1$s · %2$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_edition",
+      "source": "Edition %1$d",
+      "translation": "Edisi %1$d",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_edition_begins",
+      "source": "Edition %1$d begins on 1 January.",
+      "translation": "Edisi %1$d dimulai pada 1 Januari.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_family_bird",
+      "source": "Bird",
+      "translation": "Burung",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_family_animal",
+      "source": "Animal",
+      "translation": "Hewan",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_family_insect",
+      "source": "Insect",
+      "translation": "Serangga",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_family_flower",
+      "source": "Flower",
+      "translation": "Bunga",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_edition_book_opened__one",
+      "source": "Edition %1$d · %2$d page opened",
+      "translation": "Edisi %1$d · %2$d halaman dibuka",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_edition_book_opened__other",
+      "source": "Edition %1$d · %2$d pages opened",
+      "translation": "Edisi %1$d · %2$d halaman dibuka",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_prelude_title",
+      "source": "December Prelude 2027",
+      "translation": "Pendahuluan Desember 2027",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_period_book_opened__one",
+      "source": "%1$s · %2$d page opened",
+      "translation": "%1$s · %2$d halaman dibuka",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_period_book_opened__other",
+      "source": "%1$s · %2$d pages opened",
+      "translation": "%1$s · %2$d halaman dibuka",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_welcome_intro",
+      "source": "Set folded paper as your wallpaper, with a live clock behind it on your home screen. Your wallpaper works offline.",
+      "translation": null,
+      "status": "missing",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_get_started",
+      "source": "Get started",
+      "translation": null,
+      "status": "missing",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_skip_setup",
+      "source": "Skip setup",
+      "translation": null,
+      "status": "missing",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "wallpaper_description",
+      "source": "One folded-paper page, with a clock behind the paper.",
+      "translation": "Satu halaman kertas lipat, dengan jam di baliknya.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "notification_channel_name",
+      "source": "Today’s fold",
+      "translation": "Origami hari ini",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "notification_channel_description",
+      "source": "One optional reminder at your chosen time.",
+      "translation": "Satu pengingat opsional pada waktu pilihan Anda.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "notification_title",
+      "source": "Today’s page is ready.",
+      "translation": "Halaman hari ini sudah siap.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "notification_body",
+      "source": "Open Orihon to see it.",
+      "translation": null,
+      "status": "missing",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "wallpaper_unsupported",
+      "source": "This device does not support changing its wallpaper.",
+      "translation": "Perangkat ini tidak mendukung perubahan wallpaper.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "wallpaper_restricted",
+      "source": "Wallpaper changes are restricted by this phone’s administrator.",
+      "translation": "Perubahan wallpaper dibatasi oleh administrator ponsel ini.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "wallpaper_capability_home_depth",
+      "source": "The clock can sit behind the paper on your home screen. For the lock screen, use paper only.",
+      "translation": "Jam dapat tampil di balik kertas pada layar utama. Untuk layar kunci, gunakan kertas saja.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "wallpaper_fold_number",
+      "source": "No. %1$s",
+      "translation": "No. %1$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_fold_heading",
+      "source": "%1$s  ·  %2$s",
+      "translation": "%1$s  ·  %2$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_fold_identity",
+      "source": "%1$s · %2$s",
+      "translation": "%1$s · %2$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_prelude_footer",
+      "source": "Prelude %1$d · a December gift",
+      "translation": "Pendahuluan %1$d · hadiah Desember",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_year_footer",
+      "source": "A year, folded.",
+      "translation": "Setahun, dalam lipatan.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_reference_fold_footer",
+      "source": "Composition study · preview artwork",
+      "translation": "Studi komposisi · pratinjau karya",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_reference_fold_caption",
+      "source": "Orihon composition study: %1$s (%2$s), %3$s. Preview artwork; not an approved Edition.",
+      "translation": "Studi komposisi Orihon: %1$s (%2$s), %3$s. Karya pratinjau; bukan Edisi yang telah disetujui.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_today_introduction",
+      "source": "Today's fold",
+      "translation": "Origami hari ini",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_archive_introduction",
+      "source": "A page from my Year Book",
+      "translation": "Satu halaman dari Buku Tahunan saya",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_fold_caption",
+      "source": "%1$s: %2$s (%3$s). Orihon, a year folded. %4$s",
+      "translation": "%1$s: %2$s (%3$s). Orihon, setahun dalam lipatan. %4$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_source_caption",
+      "source": "%1$s\nField note source: %2$s",
+      "translation": "%1$s\nSumber catatan: %2$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_week_heading",
+      "source": "Week %1$d · %2$s",
+      "translation": "Minggu %1$d · %2$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_awaiting_update",
+      "source": "Awaiting an update",
+      "translation": "Menanti pembaruan",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_another_edition",
+      "source": "Another Edition",
+      "translation": "Edisi lain",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_page_not_opened",
+      "source": "Page not opened",
+      "translation": "Halaman belum dibuka",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_awaiting_leap_day",
+      "source": "Awaiting 29 February",
+      "translation": "Menanti 29 Februari",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_reference_week_footer",
+      "source": "Composition study · unavailable pages stay blank",
+      "translation": "Studi komposisi · halaman yang tidak tersedia tetap kosong",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_week_footer",
+      "source": "Seven days, folded.",
+      "translation": "Tujuh hari, dalam lipatan.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_reference_week_caption",
+      "source": "Orihon composition study, %1$s. Preview artwork; not an approved Edition.",
+      "translation": "Studi komposisi Orihon, %1$s. Karya pratinjau; bukan Edisi yang telah disetujui.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_week_caption",
+      "source": "My week in Orihon: %1$s. A year, folded. %2$s",
+      "translation": "Minggu saya bersama Orihon: %1$s. Setahun, dalam lipatan. %2$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_prelude_title",
+      "source": "Prelude %1$d",
+      "translation": "Pendahuluan %1$d",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_year_title",
+      "source": "%1$d, folded.",
+      "translation": "%1$d, dalam lipatan.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_year_count",
+      "source": "%1$d pages. You opened %2$d.",
+      "translation": "%1$d halaman. Anda membuka %2$d.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_year_legend",
+      "source": "Each filled page is a day you opened.",
+      "translation": "Setiap halaman yang diwarnai menandai halaman harian yang telah Anda buka.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_reference_year_footer",
+      "source": "Composition study · counts use local history",
+      "translation": "Studi komposisi · hitungan dari riwayat lokal",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_prelude_year_footer",
+      "source": "31 days, folded.",
+      "translation": "31 hari, dalam lipatan.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_reference_year_caption",
+      "source": "Orihon Year Book composition study. %1$d has %2$d pages; local history records %3$d opened.",
+      "translation": "Studi komposisi Buku Tahunan Orihon. Tahun %1$d memiliki %2$d halaman; riwayat lokal mencatat %3$d telah dibuka.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_prelude_year_caption",
+      "source": "Prelude %1$d. %2$d pages. I opened %3$d. Orihon. %4$s",
+      "translation": "Pendahuluan %1$d. %2$d halaman. Saya membuka %3$d. Orihon. %4$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_year_caption",
+      "source": "%1$d, folded. %2$d pages. I opened %3$d. Orihon. %4$s",
+      "translation": "%1$d, dalam lipatan. %2$d halaman. Saya membuka %3$d. Orihon. %4$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_subject",
+      "source": "Orihon · A year, folded.",
+      "translation": "Orihon · Setahun, dalam lipatan.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_clip_label",
+      "source": "Orihon share card",
+      "translation": "Kartu berbagi Orihon",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_date_range_same_year",
+      "source": "%1$s – %2$s %3$d",
+      "translation": "%1$s – %2$s %3$d",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_date_range_other_years",
+      "source": "%1$s – %2$s",
+      "translation": "%1$s – %2$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    }
+  ],
+  "catalogue_translation_status": "missing",
+  "native_reviewer": null
+}

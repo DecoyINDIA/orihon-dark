@@ -1,0 +1,1490 @@
+{
+  "schema_version": 1,
+  "locale": "fr",
+  "publishable": false,
+  "notice": "Machine-authored drafts are not native-reviewed and must not be packaged as release translations.",
+  "entries": [
+    {
+      "key": "ui_12_hour_9ce198",
+      "source": "12 hour",
+      "translation": "Format 12 heures",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_24_hour_84f069",
+      "source": "24 hour",
+      "translation": "Format 24 heures",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_a_daily_reminder_4e96e9",
+      "source": "A daily reminder",
+      "translation": "Un rappel quotidien",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_a_missed_page_c6bb6c",
+      "source": "A missed page",
+      "translation": "Une page manquée",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_a_new_page_is_waiting_in_an_d2e714",
+      "source": "A new page is waiting in an update.",
+      "translation": "Une nouvelle page vous attend dans une mise à jour.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_a_page_for_your_phone_aafef6",
+      "source": "A page for your phone.",
+      "translation": "Une page pour votre téléphone.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_a_page_to_come_984dad",
+      "source": "A page to come",
+      "translation": "Une page à venir",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_a_year_folded_686d24",
+      "source": "A year, folded.",
+      "translation": "Une année, pliée.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_a_year_is_taking_shape_82a2b8",
+      "source": "A year is taking shape.",
+      "translation": "Une année prend forme.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_about_4efca0",
+      "source": "About",
+      "translation": "À propos",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_about_orihon_and_artwork_credits_6816d1",
+      "source": "About Orihon and artwork credits",
+      "translation": "À propos d’Orihon et crédits artistiques",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_allow_orihon_notifications_in_your_phone_s_535881",
+      "source": "Allow Orihon notifications in your phone’s settings to receive a reminder.",
+      "translation": "Autorisez les notifications d’Orihon dans les réglages de votre téléphone pour recevoir un rappel.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_almanac_63556c",
+      "source": "Almanac",
+      "translation": "Almanach",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_auto_028624",
+      "source": "Auto",
+      "translation": "Auto",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_auto_moves_the_clock_up_reduces_its_b49b12",
+      "source": "Auto moves the clock up, reduces its size, then brings it forward if any numeral is too hidden.",
+      "translation": "Le mode Auto remonte l’horloge, réduit sa taille, puis la place au premier plan si un chiffre est trop masqué.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_automatic_d461a4",
+      "source": "Automatic",
+      "translation": "Automatique",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_awaiting_29_february_c6ac33",
+      "source": "Awaiting 29 February",
+      "translation": "En attendant le 29 février",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_battery_saving_may_delay_reminders_turning_notification_d8e16f",
+      "source": "Battery saving may delay reminders. Turning notifications off keeps the wallpaper working.",
+      "translation": "L’économie d’énergie peut retarder les rappels. Le fond d’écran continue de fonctionner sans notifications.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_behind_the_paper_aa02a5",
+      "source": "Behind the paper",
+      "translation": "Derrière le papier",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_centre_45c193",
+      "source": "Centre",
+      "translation": "Centre",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_clock_93ff92",
+      "source": "Clock",
+      "translation": "Horloge",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_close_7d9eb7",
+      "source": "Close",
+      "translation": "Fermer",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_compact_994526",
+      "source": "Compact",
+      "translation": "Compact",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_composition_studies_0dea44",
+      "source": "Composition studies",
+      "translation": "Études de composition",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_composition_study_not_final_artwork_c9a42a",
+      "source": "COMPOSITION STUDY · NOT FINAL ARTWORK",
+      "translation": "ÉTUDE DE COMPOSITION · VISUEL NON DÉFINITIF",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_continue_31fbef",
+      "source": "Continue",
+      "translation": "Continuer",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_couldn_t_open_wallpaper_settings_on_this_173df4",
+      "source": "Couldn't open wallpaper settings on this phone.",
+      "translation": "Impossible d’ouvrir les réglages du fond d’écran sur ce téléphone.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_couldn_t_prepare_this_page_to_share_36093d",
+      "source": "Couldn't prepare this page to share. Please try again.",
+      "translation": "Impossible de préparer cette page à partager. Veuillez réessayer.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_couldn_t_save_this_page_cd6e6d",
+      "source": "Couldn't save this page",
+      "translation": "Impossible d’enregistrer cette page",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_couldn_t_set_the_wallpaper_your_phone_f84fc9",
+      "source": "Couldn't set the wallpaper. Your phone may need permission in Settings → Wallpaper.",
+      "translation": "Impossible de définir le fond d’écran. Une autorisation peut être nécessaire dans Réglages → Fond d’écran.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_crane_cf5445",
+      "source": "Crane",
+      "translation": "Grue",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_date_and_numerals_03a350",
+      "source": "Date and numerals",
+      "translation": "Date et chiffres",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_date_only_3280b0",
+      "source": "Date only",
+      "translation": "Date uniquement",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_depth_f1dbc3",
+      "source": "Depth",
+      "translation": "Profondeur",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_edition_dates_follow_your_phone_s_timezone_240b2c",
+      "source": "Edition dates follow your phone’s timezone.",
+      "translation": null,
+      "status": "missing",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_every_downloaded_fold_has_had_its_turn_b1107a",
+      "source": "Every downloaded fold has had its turn. Your last fold stays.",
+      "translation": "Chaque pliage téléchargé a eu son tour. Votre dernier pliage reste en place.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_explore_orihon_first_cd4daf",
+      "source": "Explore Orihon first",
+      "translation": "Découvrir d’abord Orihon",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_face_304afc",
+      "source": "Face",
+      "translation": "Police",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_finishing_touches_93a32b",
+      "source": "Finishing touches",
+      "translation": "Dernières touches",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_fold_label_d3e3e2",
+      "source": "Fold label",
+      "translation": "Légende du pliage",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_help_and_support_3e3825",
+      "source": "Help and support",
+      "translation": "Aide et assistance",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_hemisphere_b787dd",
+      "source": "Hemisphere",
+      "translation": "Hémisphère",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_hide_ac20a5",
+      "source": "Hide",
+      "translation": "Masquer",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_home_screen_labels_stay_clear_of_your_1ee05a",
+      "source": "Home-screen labels stay clear of your dock. Lock-screen paper leaves the system clock room to breathe.",
+      "translation": "Sur l’écran d’accueil, les légendes laissent votre dock libre. Sur l’écran verrouillé, le papier laisse de la place à l’horloge du système.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_home_screen_live_depth_clock_e460a9",
+      "source": "Home screen · live depth clock",
+      "translation": "Écran d’accueil · horloge en direct avec effet de profondeur",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_in_front_8a5b9b",
+      "source": "In front",
+      "translation": "Au premier plan",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_ink_bone_7d17e6",
+      "source": "Ink / bone",
+      "translation": "Encre / ivoire",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_inline_99ed40",
+      "source": "Inline",
+      "translation": "Sur une ligne",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_layout_a51190",
+      "source": "Layout",
+      "translation": "Disposition",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_left_58eb90",
+      "source": "Left",
+      "translation": "Gauche",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_lock_screen_paper_only_66b56c",
+      "source": "Lock screen · paper only",
+      "translation": "Écran verrouillé · papier seul",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_long_d1d87c",
+      "source": "Long",
+      "translation": "Long",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_lotus_a1fa80",
+      "source": "Lotus",
+      "translation": "Lotus",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_make_room_for_paper_56123f",
+      "source": "Make room for paper.",
+      "translation": "Faites place au papier.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_morpho_18d4f4",
+      "source": "Morpho",
+      "translation": "Morpho",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_new_pages_are_needed_your_last_downloaded_9f541a",
+      "source": "New pages are needed. Your last downloaded fold stays on your wallpaper.",
+      "translation": "De nouvelles pages sont nécessaires. Votre dernier pliage téléchargé reste en fond d’écran.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_none_dc937b",
+      "source": "None",
+      "translation": "Aucun",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_north_43f853",
+      "source": "North",
+      "translation": "Nord",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_northern_hemisphere_f42f97",
+      "source": "Northern hemisphere",
+      "translation": "Hémisphère nord",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_numeral_colour_0b4120",
+      "source": "Numeral colour",
+      "translation": "Couleur des chiffres",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_one_fold_one_day_685bae",
+      "source": "One fold, one day.",
+      "translation": "Un pliage, un jour.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_one_reminder_a_day_at_the_time_04c364",
+      "source": "One reminder a day, at the time you choose.",
+      "translation": "Un rappel par jour, à l’heure de votre choix.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_open_your_year_book_029e25",
+      "source": "Open your Year Book",
+      "translation": "Ouvrir votre Livre de l’année",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_orihon_has_no_account_advertising_sdk_analytics_0ff6d4",
+      "source": "Orihon works offline and has no app account. Your settings, opened pages and Shuffle history stay on this phone. Sharing sends the card and text you choose to the app you select. Android app backup is disabled. Uninstalling removes Orihon’s local data.",
+      "translation": null,
+      "status": "missing",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_orihon_is_a_page_a_day_almanac_5f9fa9",
+      "source": "Orihon is a page-a-day almanac of folded paper. 366 creatures and flowers, one for each date. Made to be lived with, not scrolled.",
+      "translation": "Orihon est un almanach de papier plié, une page par jour. 366 animaux et fleurs, un pour chaque date. À vivre au quotidien, sans faire défiler les pages.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_orihon_is_your_live_wallpaper_5ed06f",
+      "source": "Orihon is your live wallpaper.",
+      "translation": "Orihon est votre fond d’écran animé.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_otherwise_numerals_follow_your_language_037e02",
+      "source": "Otherwise numerals follow your language.",
+      "translation": "Sinon, les chiffres suivent votre langue.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_page_order_9a3fae",
+      "source": "Page order",
+      "translation": "Ordre des pages",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_paper_only_on_both_screens_0fcc4d",
+      "source": "Paper only on both screens",
+      "translation": "Papier seul sur les deux écrans",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_preparing_your_page_4339de",
+      "source": "Preparing your page…",
+      "translation": "Préparation de votre page…",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_privacy_and_local_data_492ba6",
+      "source": "Privacy and local data",
+      "translation": "Confidentialité et données locales",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_read_the_field_note_source_44ab4f",
+      "source": "Read the field-note source",
+      "translation": "Lire la source de la note",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_reminders_are_off_you_can_enable_them_b9cdc9",
+      "source": "Reminders are off. You can enable them in your phone’s notification settings.",
+      "translation": "Les rappels sont désactivés. Vous pouvez les activer dans les réglages de notification de votre téléphone.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_reset_clock_settings_0aff11",
+      "source": "Reset clock settings",
+      "translation": "Réinitialiser les réglages de l’horloge",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_right_883361",
+      "source": "Right",
+      "translation": "Droite",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_set_as_wallpaper_299fde",
+      "source": "Set as wallpaper",
+      "translation": "Définir comme fond d’écran",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_set_this_fold_as_wallpaper_0023b1",
+      "source": "Set this fold as wallpaper",
+      "translation": "Définir ce pliage comme fond d’écran",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_set_today_s_fold_1490be",
+      "source": "Set today's fold",
+      "translation": "Afficher le pliage du jour",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_settings_74a883",
+      "source": "Settings",
+      "translation": "Réglages",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_share_a_page_5a5319",
+      "source": "Share a page",
+      "translation": "Partager une page",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_share_the_year_d3ff77",
+      "source": "Share the year",
+      "translation": "Partager l’année",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_share_this_fold_cbce7c",
+      "source": "Share this fold",
+      "translation": "Partager ce pliage",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_share_this_week_035dd6",
+      "source": "Share this week",
+      "translation": "Partager cette semaine",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_short_f5d61e",
+      "source": "Short",
+      "translation": "Court",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_show_0df6f1",
+      "source": "Show",
+      "translation": "Afficher",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_show_the_date_92b307",
+      "source": "Show the date",
+      "translation": "Afficher la date",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_shuffle_317cb3",
+      "source": "Shuffle",
+      "translation": "Aléatoire",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_shuffle_keeps_a_record_on_this_phone_a93a20",
+      "source": "Shuffle keeps a record on this phone so a fold won't repeat in the same year. A new year begins a fresh order.",
+      "translation": "Le mode aléatoire garde un historique sur ce téléphone pour qu’un pliage ne se répète pas dans la même année. Une nouvelle année commence avec un nouvel ordre.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_size_and_position_69abeb",
+      "source": "Size and position",
+      "translation": "Taille et position",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_so_the_flowers_bloom_in_your_season_b6d9f0",
+      "source": "So the flowers bloom in your season.",
+      "translation": "Pour que les fleurs suivent vos saisons.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_south_0dd2da",
+      "source": "South",
+      "translation": "Sud",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_southern_hemisphere_123ced",
+      "source": "Southern hemisphere",
+      "translation": "Hémisphère sud",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_stacked_c2fed7",
+      "source": "Stacked",
+      "translation": "Sur deux lignes",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_suggested_from_your_timezone_orihon_never_requests_2cca95",
+      "source": "Suggested from your timezone. Orihon never requests your location.",
+      "translation": "Suggestion fondée sur votre fuseau horaire. Orihon ne demande jamais votre position.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_system_time_d34649",
+      "source": "System time",
+      "translation": "Heure du système",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_the_artwork_credit_is_being_prepared_d8fc6b",
+      "source": "The artwork credit is being prepared.",
+      "translation": "Les crédits de ce visuel sont en préparation.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_the_date_changed_your_last_fold_stays_a14619",
+      "source": "The date changed. Your last fold stays until the calendar catches up.",
+      "translation": "La date a changé. Votre dernier pliage reste en place jusqu’à ce que le calendrier ait rattrapé son retard.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_the_field_note_for_this_page_is_0a4987",
+      "source": "The field note for this page is being prepared.",
+      "translation": "La note de cette page est en préparation.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_the_first_pages_b74d1b",
+      "source": "The first pages.",
+      "translation": "Les premières pages.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_the_pages_you_lived_with_tomorrow_stays_a0aa63",
+      "source": "The pages you lived with. Tomorrow stays folded.",
+      "translation": "Les pages qui vous ont accompagné. Demain reste plié.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_the_same_fold_on_the_same_day_8091d4",
+      "source": "The same fold, on the same day, for your half of the world.",
+      "translation": "Le même pliage, le même jour, pour votre moitié du monde.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_the_time_behind_paper_582ada",
+      "source": "The time, behind paper.",
+      "translation": "L’heure, derrière le papier.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_this_edition_has_ended_your_last_fold_93a63d",
+      "source": "This Edition has ended. Your last fold stays.",
+      "translation": "Cette Édition est terminée. Votre dernier pliage reste en place.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_this_page_is_waiting_for_its_field_16a7eb",
+      "source": "This page is waiting for its field note.",
+      "translation": "Cette page attend sa note.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_this_preview_contains_three_composition_studies_final_d51202",
+      "source": "This preview contains three composition studies. Final artwork is still in preparation.",
+      "translation": "Cet aperçu contient trois études de composition. Les visuels définitifs sont encore en préparation.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_three_supplied_layout_studies_art_approval_and_4f1ab1",
+      "source": "Three supplied layout studies. Art approval and the full daily collection are still in progress.",
+      "translation": "Trois études de mise en page fournies. La validation des visuels et la collection quotidienne complète sont encore en cours.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_today_2b065c",
+      "source": "Today",
+      "translation": "Aujourd’hui",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_today_s_page_2d41c9",
+      "source": "Today's page",
+      "translation": "La page du jour",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_today_s_paper_is_set_ca463b",
+      "source": "Today's paper is set.",
+      "translation": "Le papier du jour est défini comme fond d’écran.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_typography_fraunces_by_undercase_type_instrument_sans_8f12fc",
+      "source": "Typography: Fraunces by Undercase Type; Instrument Sans by Instrument. Both bundled under the SIL Open Font License.",
+      "translation": "Typographie : Fraunces par Undercase Type ; Instrument Sans par Instrument. Les deux polices sont intégrées sous la licence SIL Open Font License.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_unopened_971826",
+      "source": "Unopened",
+      "translation": "Non ouverte",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_use_latin_numerals_480ab3",
+      "source": "Use Latin numerals",
+      "translation": "Utiliser les chiffres 0–9",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_use_today_s_real_date_312223",
+      "source": "Use today's real date",
+      "translation": "Utiliser la date réelle d’aujourd’hui",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_vermilion_88f4d8",
+      "source": "Vermilion",
+      "translation": "Vermillon",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_wallpaper_settings_closed_you_can_set_the_48783e",
+      "source": "Wallpaper settings closed. You can set the page again anytime.",
+      "translation": "Les réglages du fond d’écran sont fermés. Vous pouvez réappliquer la page à tout moment.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_where_the_clock_lives_8723bf",
+      "source": "Where the clock lives.",
+      "translation": "La place de l’horloge.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_which_half_of_the_world_are_you_4b7bb6",
+      "source": "Which half of the world are you in?",
+      "translation": "Dans quel hémisphère êtes-vous ?",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_year_book_806c08",
+      "source": "Year Book",
+      "translation": "Livre de l’année",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_your_almanac_fcd8c3",
+      "source": "Your almanac",
+      "translation": "Votre almanach",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_your_last_downloaded_fold_stays_on_your_4ce968",
+      "source": "Your last downloaded fold stays on your phone until the next pages arrive.",
+      "translation": "Votre dernier pliage téléchargé reste sur votre téléphone jusqu’à l’arrivée des prochaines pages.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_your_new_page_is_ready_on_the_d56246",
+      "source": "Your new page is ready on the home screen.",
+      "translation": "Votre nouvelle page est prête sur l’écran d’accueil.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_your_pages_stay_here_9a53dd",
+      "source": "Your pages stay here.",
+      "translation": "Vos pages restent ici.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_your_phone_s_wallpaper_picker_controls_where_41669d",
+      "source": "Your phone’s wallpaper picker controls where a live wallpaper is applied. Orihon hides its clock while your phone is locked.",
+      "translation": "Le sélecteur de fond d’écran de votre téléphone détermine où appliquer un fond d’écran animé. Orihon masque son horloge lorsque votre téléphone est verrouillé.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_your_year_book_f3f4c6",
+      "source": "Your Year Book.",
+      "translation": "Votre Livre de l’année.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_size_percent",
+      "source": "Size · %1$d%%",
+      "translation": "Taille · %1$d %%",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_vertical_percent",
+      "source": "Vertical position · %1$d%%",
+      "translation": "Position verticale · %1$d %%",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_occlusion_percent",
+      "source": "Maximum covered per numeral · %1$d%%",
+      "translation": "Part maximale masquée par chiffre · %1$d %%",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_onboarding_progress",
+      "source": "%1$d of %2$d",
+      "translation": "%1$d sur %2$d",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_reminder_time",
+      "source": "Reminder time · %1$s",
+      "translation": "Heure du rappel · %1$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_fold_identity",
+      "source": "%1$s · %2$s",
+      "translation": "%1$s · %2$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_edition",
+      "source": "Edition %1$d",
+      "translation": "Édition %1$d",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_edition_begins",
+      "source": "Edition %1$d begins on 1 January.",
+      "translation": "L’Édition %1$d commence le 1er janvier.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_family_bird",
+      "source": "Bird",
+      "translation": "Oiseau",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_family_animal",
+      "source": "Animal",
+      "translation": "Animal",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_family_insect",
+      "source": "Insect",
+      "translation": "Insecte",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_family_flower",
+      "source": "Flower",
+      "translation": "Fleur",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_edition_book_opened__one",
+      "source": "Edition %1$d · %2$d page opened",
+      "translation": "Édition %1$d · %2$d page ouverte",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_edition_book_opened__other",
+      "source": "Edition %1$d · %2$d pages opened",
+      "translation": "Édition %1$d · %2$d pages ouvertes",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_prelude_title",
+      "source": "December Prelude 2027",
+      "translation": "Prélude de décembre 2027",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_period_book_opened__one",
+      "source": "%1$s · %2$d page opened",
+      "translation": "%1$s · %2$d page ouverte",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_period_book_opened__other",
+      "source": "%1$s · %2$d pages opened",
+      "translation": "%1$s · %2$d pages ouvertes",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_welcome_intro",
+      "source": "Set folded paper as your wallpaper, with a live clock behind it on your home screen. Your wallpaper works offline.",
+      "translation": null,
+      "status": "missing",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_get_started",
+      "source": "Get started",
+      "translation": null,
+      "status": "missing",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "ui_skip_setup",
+      "source": "Skip setup",
+      "translation": null,
+      "status": "missing",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "wallpaper_description",
+      "source": "One folded-paper page, with a clock behind the paper.",
+      "translation": "Une page de papier plié, avec une horloge derrière.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "notification_channel_name",
+      "source": "Today’s fold",
+      "translation": "Le pliage du jour",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "notification_channel_description",
+      "source": "One optional reminder at your chosen time.",
+      "translation": "Un rappel facultatif à l’heure de votre choix.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "notification_title",
+      "source": "Today’s page is ready.",
+      "translation": "La page du jour est prête.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "notification_body",
+      "source": "Open Orihon to see it.",
+      "translation": null,
+      "status": "missing",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "wallpaper_unsupported",
+      "source": "This device does not support changing its wallpaper.",
+      "translation": "Cet appareil ne permet pas de changer de fond d’écran.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "wallpaper_restricted",
+      "source": "Wallpaper changes are restricted by this phone’s administrator.",
+      "translation": "L’administrateur de ce téléphone limite les changements de fond d’écran.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "wallpaper_capability_home_depth",
+      "source": "The clock can sit behind the paper on your home screen. For the lock screen, use paper only.",
+      "translation": "L’horloge peut se placer derrière le papier sur l’écran d’accueil. Sur l’écran verrouillé, utilisez le papier seul.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "wallpaper_fold_number",
+      "source": "No. %1$s",
+      "translation": "No. %1$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_fold_heading",
+      "source": "%1$s  ·  %2$s",
+      "translation": "%1$s  ·  %2$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_fold_identity",
+      "source": "%1$s · %2$s",
+      "translation": "%1$s · %2$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_prelude_footer",
+      "source": "Prelude %1$d · a December gift",
+      "translation": "Prélude %1$d · un cadeau de décembre",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_year_footer",
+      "source": "A year, folded.",
+      "translation": "Une année, pliée.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_reference_fold_footer",
+      "source": "Composition study · preview artwork",
+      "translation": "Étude de composition · aperçu du visuel",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_reference_fold_caption",
+      "source": "Orihon composition study: %1$s (%2$s), %3$s. Preview artwork; not an approved Edition.",
+      "translation": "Étude de composition Orihon : %1$s (%2$s), %3$s. Visuel d’aperçu ; pas une Édition validée.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_today_introduction",
+      "source": "Today's fold",
+      "translation": "Le pliage du jour",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_archive_introduction",
+      "source": "A page from my Year Book",
+      "translation": "Une page de mon Livre de l’année",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_fold_caption",
+      "source": "%1$s: %2$s (%3$s). Orihon, a year folded. %4$s",
+      "translation": "%1$s : %2$s (%3$s). Orihon, une année pliée. %4$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_source_caption",
+      "source": "%1$s\nField note source: %2$s",
+      "translation": "%1$s\nSource de la note : %2$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_week_heading",
+      "source": "Week %1$d · %2$s",
+      "translation": "Semaine %1$d · %2$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_awaiting_update",
+      "source": "Awaiting an update",
+      "translation": "En attente d’une mise à jour",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_another_edition",
+      "source": "Another Edition",
+      "translation": "Une autre Édition",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_page_not_opened",
+      "source": "Page not opened",
+      "translation": "Page non ouverte",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_awaiting_leap_day",
+      "source": "Awaiting 29 February",
+      "translation": "En attendant le 29 février",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_reference_week_footer",
+      "source": "Composition study · unavailable pages stay blank",
+      "translation": "Étude de composition · les pages indisponibles restent vides",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_week_footer",
+      "source": "Seven days, folded.",
+      "translation": "Sept jours, pliés.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_reference_week_caption",
+      "source": "Orihon composition study, %1$s. Preview artwork; not an approved Edition.",
+      "translation": "Étude de composition Orihon, %1$s. Visuels d’aperçu ; pas une Édition validée.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_week_caption",
+      "source": "My week in Orihon: %1$s. A year, folded. %2$s",
+      "translation": "Ma semaine avec Orihon : %1$s. Une année, pliée. %2$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_prelude_title",
+      "source": "Prelude %1$d",
+      "translation": "Prélude %1$d",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_year_title",
+      "source": "%1$d, folded.",
+      "translation": "%1$d, pliée.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_year_count",
+      "source": "%1$d pages. You opened %2$d.",
+      "translation": "%1$d pages. Vous en avez ouvert %2$d.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_year_legend",
+      "source": "Each filled page is a day you opened.",
+      "translation": "Chaque case remplie correspond à une page quotidienne ouverte.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_reference_year_footer",
+      "source": "Composition study · counts use local history",
+      "translation": "Étude de composition · compte fondé sur l’historique local",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_prelude_year_footer",
+      "source": "31 days, folded.",
+      "translation": "31 jours, pliés.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_reference_year_caption",
+      "source": "Orihon Year Book composition study. %1$d has %2$d pages; local history records %3$d opened.",
+      "translation": "Livre de l’année Orihon, étude de composition. %1$d compte %2$d pages ; l’historique local en indique %3$d ouvertes.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_prelude_year_caption",
+      "source": "Prelude %1$d. %2$d pages. I opened %3$d. Orihon. %4$s",
+      "translation": "Prélude %1$d. %2$d pages. J’en ai ouvert %3$d. Orihon. %4$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_year_caption",
+      "source": "%1$d, folded. %2$d pages. I opened %3$d. Orihon. %4$s",
+      "translation": "%1$d, pliée. %2$d pages. J’en ai ouvert %3$d. Orihon. %4$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_subject",
+      "source": "Orihon · A year, folded.",
+      "translation": "Orihon · Une année, pliée.",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_clip_label",
+      "source": "Orihon share card",
+      "translation": "Carte Orihon à partager",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_date_range_same_year",
+      "source": "%1$s – %2$s %3$d",
+      "translation": "%1$s – %2$s %3$d",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    },
+    {
+      "key": "sharing_date_range_other_years",
+      "source": "%1$s – %2$s",
+      "translation": "%1$s – %2$s",
+      "status": "draft",
+      "native_reviewer": null,
+      "reviewed_on": null
+    }
+  ],
+  "catalogue_translation_status": "missing",
+  "native_reviewer": null
+}

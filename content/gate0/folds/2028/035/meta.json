@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": 35,
+  "fold_id": "No. 035",
+  "edition": 2028,
+  "name": "Blue Morpho",
+  "family": "Insect",
+  "field_note": "Its blue comes from microscopic wing scales that scatter light, rather than blue pigment.",
+  "field_note_source": "https://www.si.edu/collections/snapshot/beautiful-blue-morpho",
+  "editorial_status": "source_checked",
+  "paper": [
+    "ai",
+    "kuro"
+  ],
+  "pose": "wings open",
+  "anchor": {
+    "clock": {
+      "x": 0.5,
+      "y": 0.36,
+      "scale": 0.88
+    },
+    "quiet": {
+      "x": 0.5,
+      "y": 0.42,
+      "scale": 0.88
+    }
+  },
+  "anchor_semantics": "x is horizontal centre; y is subject canvas top; scale is width/screen width. All normalized.",
+  "occlusion_mask_bbox": [
+    0.029861,
+    0.168056,
+    0.970139,
+    0.831944
+  ],
+  "canvas_normalization": "Aspect preserved; alpha crop fitted within 94% of square 1440px canvas.",
+  "provenance": {
+    "kind": "original_procedural_geometry",
+    "source": "tools/content/render_gate0.py",
+    "rights_status": "requires_owner_review",
+    "description": "Original mesh coordinates authored for Orihon. Multi-facet paper sculpture, not a verified single-sheet crease pattern. No image generation model or third-party model used."
+  },
+  "designer": "Orihon procedural study / code-authored geometry; art direction review pending",
+  "art_status": "candidate",
+  "release_approved": false,
+  "approval": {
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "variants": {
+    "dark": {
+      "sha256": "1462e180c0d75220a6a2bfdcf38002de3c0c369f1da3a66be0b827056e3c65c8",
+      "bytes": 57086,
+      "size": [
+        1440,
+        1440
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "valid": true,
+  "release_ready": false,
+  "english_source_sha256": "3bc65a501f764765aa4ce01a4171f07a5aa39472d02c4c8ff5b515c52f497397",
+  "english_catalogue_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "locales": {
+    "hi": {
+      "draft": 238,
+      "missing": 0,
+      "reviewed": 0
+    },
+    "es": {
+      "draft": 238,
+      "missing": 0,
+      "reviewed": 0
+    },
+    "pt-BR": {
+      "draft": 238,
+      "missing": 0,
+      "reviewed": 0
+    },
+    "de": {
+      "draft": 238,
+      "missing": 0,
+      "reviewed": 0
+    },
+    "fr": {
+      "draft": 238,
+      "missing": 0,
+      "reviewed": 0
+    },
+    "ja": {
+      "draft": 238,
+      "missing": 0,
+      "reviewed": 0
+    },
+    "id": {
+      "draft": 238,
+      "missing": 0,
+      "reviewed": 0
+    }
+  },
+  "errors": [],
+  "additional_errors": 0
+}

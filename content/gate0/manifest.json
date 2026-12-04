@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "edition": 2028,
+  "candidate_count": 10,
+  "candidates": [
+    1,
+    35,
+    60,
+    101,
+    132,
+    138,
+    189,
+    226,
+    309,
+    333
+  ],
+  "approved": [],
+  "gate0_passed": false,
+  "review_required": [
+    "recognizability and anatomy",
+    "paper material and creases",
+    "one consistent light rig",
+    "foldability/origami claim",
+    "rights and attribution",
+    "1440-minute depth legibility",
+    "size budget"
+  ],
+  "method": "Blender 4.3 / Cycles CPU / locked orthographic camera / single area key / transparent export",
+  "notice": "Candidate renders support human review. This manifest never awards production approval."
+}

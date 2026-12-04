@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": 189,
+  "fold_id": "No. 189",
+  "edition": 2028,
+  "name": "Sacred Lotus",
+  "family": "Flower",
+  "field_note": "A lotus seed from a Chinese lakebed germinated after about 1,300 years.",
+  "field_note_source": "https://bsapubs.onlinelibrary.wiley.com/doi/abs/10.1002/j.1537-2197.1995.tb12673.x",
+  "editorial_status": "source_checked",
+  "paper": [
+    "sakura",
+    "jade"
+  ],
+  "pose": "single bloom",
+  "anchor": {
+    "clock": {
+      "x": 0.5,
+      "y": 0.36,
+      "scale": 0.88
+    },
+    "quiet": {
+      "x": 0.5,
+      "y": 0.42,
+      "scale": 0.88
+    }
+  },
+  "anchor_semantics": "x is horizontal centre; y is subject canvas top; scale is width/screen width. All normalized.",
+  "occlusion_mask_bbox": [
+    0.029861,
+    0.165972,
+    0.970139,
+    0.834028
+  ],
+  "canvas_normalization": "Aspect preserved; alpha crop fitted within 94% of square 1440px canvas.",
+  "provenance": {
+    "kind": "original_procedural_geometry",
+    "source": "tools/content/render_gate0.py",
+    "rights_status": "requires_owner_review",
+    "description": "Original mesh coordinates authored for Orihon. Multi-facet paper sculpture, not a verified single-sheet crease pattern. No image generation model or third-party model used."
+  },
+  "designer": "Orihon procedural study / code-authored geometry; art direction review pending",
+  "art_status": "candidate",
+  "release_approved": false,
+  "approval": {
+    "reviewer": null,
+    "reviewed_on": null
+  },
+  "variants": {
+    "dark": {
+      "sha256": "d41a8f432e7ecb4502df09e48334ce28a31bd5a99a168882514fa8166cf0e85a",
+      "bytes": 90012,
+      "size": [
+        1440,
+        1440
+      ]
+    }
+  }
+}

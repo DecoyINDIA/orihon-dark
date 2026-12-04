@@ -1,0 +1,56 @@
+{
+  "valid": false,
+  "release_ready": false,
+  "english_source_sha256": "3bc65a501f764765aa4ce01a4171f07a5aa39472d02c4c8ff5b515c52f497397",
+  "english_catalogue_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "locales": {
+    "hi": {
+      "draft": 238,
+      "missing": 0,
+      "reviewed": 0
+    },
+    "es": {
+      "draft": 238,
+      "missing": 0,
+      "reviewed": 0
+    },
+    "pt-BR": {
+      "draft": 238,
+      "missing": 0,
+      "reviewed": 0
+    },
+    "de": {
+      "draft": 238,
+      "missing": 0,
+      "reviewed": 0
+    },
+    "fr": {
+      "draft": 238,
+      "missing": 0,
+      "reviewed": 0
+    },
+    "ja": {
+      "draft": 238,
+      "missing": 0,
+      "reviewed": 0
+    },
+    "id": {
+      "draft": 238,
+      "missing": 0,
+      "reviewed": 0
+    }
+  },
+  "errors": [
+    "hi/ui_12_hour_9ce198: native review incomplete",
+    "hi/ui_24_hour_84f069: native review incomplete",
+    "hi/ui_a_daily_reminder_4e96e9: native review incomplete",
+    "hi/ui_a_missed_page_c6bb6c: native review incomplete",
+    "hi/ui_a_new_page_is_waiting_in_an_d2e714: native review incomplete",
+    "hi/ui_a_page_for_your_phone_aafef6: native review incomplete",
+    "hi/ui_a_page_to_come_984dad: native review incomplete",
+    "hi/ui_a_year_folded_686d24: native review incomplete",
+    "hi/ui_a_year_is_taking_shape_82a2b8: native review incomplete",
+    "hi/ui_about_4efca0: native review incomplete"
+  ],
+  "additional_errors": 1673
+}

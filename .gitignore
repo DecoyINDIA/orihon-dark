@@ -1,0 +1,24 @@
+# Local tools and build output
+.gradle/
+.kotlin/
+**/build/
+local.properties
+.toolchain/
+.idea/
+*.iml
+*.jks
+*.keystore
+.env
+.env.*
+__pycache__/
+*.pyc
+.DS_Store
+captures/
+
+# Original raster compositions are reproducible from the preserved SVGs.
+design/reference/assets/*.png
+!design/reference/assets/icon_512.png
+!design/reference/assets/play_feature_graphic_1024x500.png
+
+# Blender intermediate scenes and full-resolution source renders are reproducible.
+content/gate0/renders/

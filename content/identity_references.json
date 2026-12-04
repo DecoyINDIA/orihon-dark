@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "canonical_catalogue": "catalogue/orihon_almanac_2028.json",
+  "notice": "Copy identity checks only. This ledger does not approve art, field notes, translations, or publication. Listing season examples explicitly describe the Northern sequence required by the supplied English copy deck.",
+  "references": [
+    {
+      "id": "reference_crane_label",
+      "kind": "android_string",
+      "file": "app/src/main/res/values/strings_ui.xml",
+      "resource": "ui_crane_cf5445",
+      "text": "Crane",
+      "fold_no": 1,
+      "name": "Red-crowned Crane",
+      "north_date": "01 Jan",
+      "south_date": "01 Jan"
+    },
+    {
+      "id": "reference_morpho_label",
+      "kind": "android_string",
+      "file": "app/src/main/res/values/strings_ui.xml",
+      "resource": "ui_morpho_18d4f4",
+      "text": "Morpho",
+      "fold_no": 35,
+      "name": "Blue Morpho",
+      "north_date": "04 Feb",
+      "south_date": "05 Aug"
+    },
+    {
+      "id": "reference_lotus_label",
+      "kind": "android_string",
+      "file": "app/src/main/res/values/strings_ui.xml",
+      "resource": "ui_lotus_a1fa80",
+      "text": "Lotus",
+      "fold_no": 189,
+      "name": "Sacred Lotus",
+      "north_date": "07 Jul",
+      "south_date": "07 Jan"
+    },
+    {
+      "id": "listing_new_year_crane",
+      "kind": "copy_fragment",
+      "file": "docs/STORE_LISTING.md",
+      "text": "a crane on New Year's Day",
+      "fold_no": 1,
+      "name": "Red-crowned Crane",
+      "date_basis": "north",
+      "north_date": "01 Jan"
+    },
+    {
+      "id": "listing_november_fox",
+      "kind": "copy_fragment",
+      "file": "docs/STORE_LISTING.md",
+      "text": "a fox in November",
+      "fold_no": 309,
+      "name": "Red Fox",
+      "date_basis": "north",
+      "north_date": "04 Nov"
+    },
+    {
+      "id": "listing_july_lotus",
+      "kind": "copy_fragment",
+      "file": "docs/STORE_LISTING.md",
+      "text": "a lotus in July",
+      "fold_no": 189,
+      "name": "Sacred Lotus",
+      "date_basis": "north",
+      "north_date": "07 Jul"
+    }
+  ],
+  "counts": [
+    {
+      "id": "listing_edition_count",
+      "kind": "copy_fragment",
+      "file": "docs/STORE_LISTING.md",
+      "text": "An Edition brings together 366 creatures and flowers.",
+      "count": 366
+    },
+    {
+      "id": "about_edition_count",
+      "kind": "android_string",
+      "file": "app/src/main/res/values/strings_ui.xml",
+      "resource": "ui_orihon_is_a_page_a_day_almanac_5f9fa9",
+      "text": "Orihon is a page-a-day almanac of folded paper. 366 creatures and flowers, one for each date. Made to be lived with, not scrolled.",
+      "count": 366
+    }
+  ],
+  "reference_picker": {
+    "file": "app/src/main/java/com/orihon/app/ui/SettingsScreen.kt",
+    "labels": ["reference_crane_label", "reference_morpho_label", "reference_lotus_label"]
+  },
+  "literal_number_scan": [
+    "app/src/main/res/values*/strings*.xml",
+    "docs/STORE_LISTING.md"
+  ]
+}
