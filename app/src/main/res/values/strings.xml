@@ -5,4 +5,6 @@
   <string name="notification_channel_description">One optional reminder at your chosen time.</string>
   <string name="notification_title">Today’s page is ready.</string>
   <string name="notification_body">Open Orihon Yoru to see it.</string>
+  <string name="clock_face_night_sans" translatable="false">Night Sans</string>
+  <string name="clock_face_night_condensed" translatable="false">Night Condensed</string>
 </resources>

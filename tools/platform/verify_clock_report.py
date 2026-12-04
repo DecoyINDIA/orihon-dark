@@ -36,7 +36,8 @@ def verify():
         meta = json.loads((CONTENT / folder / "meta.json").read_text(encoding="utf-8"))
         if "backdrop" in meta or any((CONTENT / folder / name).exists() for name in plate_assets):
             assets.update(f"{folder}/{name}" for name in plate_assets)
-    sources = {"app/src/main/java/com/orihon/app/platform/WallpaperRenderer.kt",
+    sources = {"app/src/main/java/com/orihon/app/data/OrihonRepository.kt",
+               "app/src/main/java/com/orihon/app/platform/WallpaperRenderer.kt",
                "app/src/main/java/com/orihon/app/platform/SubjectArt.kt",
                "app/src/main/java/com/orihon/app/platform/WallpaperScene.kt",
                "app/src/main/res/drawable-nodpi/paper_grain.png",

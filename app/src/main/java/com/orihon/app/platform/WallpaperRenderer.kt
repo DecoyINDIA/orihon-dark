@@ -62,6 +62,8 @@ class WallpaperRenderer(
         ClockFace.FRAUNCES_SOFT to context.resources.getFont(R.font.fraunces_soft),
         ClockFace.INSTRUMENT_MEDIUM to context.resources.getFont(R.font.instrument_medium),
         ClockFace.FRAUNCES_ITALIC to context.resources.getFont(R.font.fraunces_light_italic),
+        ClockFace.NIGHT_SANS to Typeface.create("sans-serif-light", Typeface.NORMAL),
+        ClockFace.NIGHT_CONDENSED to Typeface.create("sans-serif-condensed-light", Typeface.NORMAL),
     )
     private var layerKey: LayerKey? = null
     private var backgroundKey: BackgroundKey? = null

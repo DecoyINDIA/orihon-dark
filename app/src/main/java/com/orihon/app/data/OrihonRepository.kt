@@ -41,7 +41,7 @@ data class AppSettings(
     val hemisphere: Hemisphere,
     val rotation: RotationMode = RotationMode.ALMANAC,
     val edition: Int = 2028,
-    val clock: ClockSettings = ClockSettings(),
+    val clock: ClockSettings = ClockSettings(face = ClockFace.NIGHT_SANS, verticalFraction = .22f),
     val onboarded: Boolean = false,
     val referenceNumber: Int? = null,
 )
@@ -553,9 +553,9 @@ class OrihonRepository(private val context: Context, installedFoldIds: Set<Int>?
             defaults.copy(hemisphere = o.enum("hemisphere", defaults.hemisphere),
                 rotation = o.enum("rotation", defaults.rotation), onboarded = o.optBoolean("onboarded"),
                 referenceNumber = if (BuildConfig.REFERENCE_CONTENT) o.optInt("reference", 0).takeIf { it in editionAvailableIds } else null,
-                clock = ClockSettings(layout = c.enum("layout", defaults.clock.layout), face = c.enum("face", ClockFace.FRAUNCES_LIGHT),
+                clock = ClockSettings(layout = c.enum("layout", defaults.clock.layout), face = c.enum("face", defaults.clock.face),
                     depth = c.enum("depth", ClockDepth.AUTO), alignment = c.enum("alignment", ClockAlignment.CENTRE),
-                    sizeScale = c.optDouble("size", 1.0).toFloat(), verticalFraction = c.optDouble("vertical", .18).toFloat(),
+                    sizeScale = c.optDouble("size", 1.0).toFloat(), verticalFraction = c.optDouble("vertical", defaults.clock.verticalFraction.toDouble()).toFloat(),
                     occlusionBudget = c.optDouble("budget", .25).toFloat(), showDate = c.optBoolean("showDate", true),
                     dateFormat = c.enum("dateFormat", ClockDateFormat.LONG), hourFormat = c.enum("hourFormat", HourFormat.SYSTEM),
                     latinDigits = c.optBoolean("latinDigits"), label = c.enum("label", FoldLabel.AUTO), colour = c.enum("colour", ClockColour.AUTO)).normalized())

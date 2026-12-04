@@ -2,7 +2,7 @@
   "schema_version": 1,
   "mode": "proposal_only",
   "source_sha256": {
-    "app/src/main/java/com/orihon/app/ui/ClockScreen.kt": "6d1d11666a1cca0aaf3009664496cdfb2e09629b9f587f995b5844b4c08389af",
+    "app/src/main/java/com/orihon/app/ui/ClockScreen.kt": "900d0bb4c9f16f77a98f6f3af6eea6c317d0014ea232bfad9cfbb20afa499afe",
     "app/src/main/java/com/orihon/app/ui/Components.kt": "4afd55a29d2c94bf097317def56a0b30ff035bc8445e113e2a200fa35f51a92c",
     "app/src/main/java/com/orihon/app/ui/Onboarding.kt": "0ebcc79ff403b39e7352c7467deec49da5e8b09cb91031b3007cb904ede20bd0",
     "app/src/main/java/com/orihon/app/ui/OrihonApp.kt": "1cf780c8b638042bd01547f0f4ed915594e0ccc246bc0a072bfb31b94f34975e",
@@ -1131,6 +1131,18 @@
       "name": "notification_body",
       "translatable": true,
       "text": "Open Orihon Yoru to see it."
+    },
+    {
+      "type": "string",
+      "name": "clock_face_night_sans",
+      "translatable": false,
+      "text": "Night Sans"
+    },
+    {
+      "type": "string",
+      "name": "clock_face_night_condensed",
+      "translatable": false,
+      "text": "Night Condensed"
     },
     {
       "type": "string",

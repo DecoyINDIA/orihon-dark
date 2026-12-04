@@ -9,7 +9,7 @@ import kotlin.math.min
 
 /** Values are persisted by enum name so adding a new face never shifts saved settings. */
 enum class ClockLayout { STACKED, INLINE, DATE_ONLY, NONE }
-enum class ClockFace { FRAUNCES_LIGHT, FRAUNCES_SOFT, INSTRUMENT_MEDIUM, FRAUNCES_ITALIC }
+enum class ClockFace { FRAUNCES_LIGHT, FRAUNCES_SOFT, INSTRUMENT_MEDIUM, FRAUNCES_ITALIC, NIGHT_SANS, NIGHT_CONDENSED }
 enum class ClockDepth { AUTO, BEHIND, IN_FRONT }
 enum class ClockAlignment { LEFT, CENTRE, RIGHT }
 enum class ClockDateFormat { LONG, SHORT, COMPACT, ISO }

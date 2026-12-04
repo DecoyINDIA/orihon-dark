@@ -1,6 +1,9 @@
 package com.orihon.app.platform
 
 import com.orihon.app.BuildConfig
+import com.orihon.app.data.AppSettings
+import com.orihon.core.ClockFace
+import com.orihon.core.Hemisphere
 import android.app.Application
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
@@ -122,6 +125,7 @@ class WallpaperRendererTest {
         } finally { frame.recycle() }
         assertTrue("Every packaged fold needs its paper variant and all minute values", frames == folders.size * 1440)
         val sources = listOf(
+            "app/src/main/java/com/orihon/app/data/OrihonRepository.kt",
             "app/src/main/java/com/orihon/app/platform/WallpaperRenderer.kt",
             "app/src/main/java/com/orihon/app/platform/SubjectArt.kt",
             "app/src/main/java/com/orihon/app/platform/WallpaperScene.kt",
@@ -151,6 +155,12 @@ class WallpaperRendererTest {
             frame.recycle()
             assertTrue(requireNotNull(renderer.lastDepthSolution).fitsViewport)
         }
+    }
+
+    @Test fun newInstallUsesNightSansAtTwentyTwoPercent() {
+        val clock = AppSettings(Hemisphere.NORTH).clock
+        assertEquals(ClockFace.NIGHT_SANS, clock.face)
+        assertEquals(.22f, clock.verticalFraction, 0f)
     }
 
     @Test fun defaultInlineClockFitsAtFullSizeFor0911And2359() {
@@ -234,6 +244,7 @@ class WallpaperRendererTest {
         }
         return WallpaperScene(path, id,
             meta.getString("name"), meta.optString("field_note"), variant == "dark",
+            clock = AppSettings(Hemisphere.NORTH).clock,
             clockAnchor = anchor("clock"), quietAnchor = anchor("quiet"), backdropAssetPath = backdrop)
     }
 }

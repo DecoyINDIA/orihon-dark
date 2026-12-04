@@ -42,7 +42,8 @@ fun ClockScreen(repository: OrihonRepository, now: ZonedDateTime) {
                 )
             }
             SettingSection(uiResources.getString(R.string.ui_face_304afc)) {
-                ChoiceRow(listOf("Fraunces Light", "Fraunces Soft", "Instrument Sans", "Fraunces Italic"), clock.face.ordinal,
+                ChoiceRow(listOf("Fraunces Light", "Fraunces Soft", "Instrument Sans", "Fraunces Italic",
+                        uiResources.getString(R.string.clock_face_night_sans), uiResources.getString(R.string.clock_face_night_condensed)), clock.face.ordinal,
                     { change(clock.copy(face = ClockFace.entries[it])) })
             }
             SettingSection(uiResources.getString(R.string.ui_size_and_position_69abeb)) {
