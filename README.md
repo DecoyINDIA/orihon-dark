@@ -2,7 +2,7 @@
 
 **A year, folded.**
 
-A native Android page-a-day origami almanac, with a live clock behind the paper.
+Orihon Yoru is the standalone dark-paper Android almanac, with a live clock behind the paper. The app uses Sumi and Bone.
 Kotlin · Jetpack Compose · offline core · no account · no advertising.
 
 ## Current build
@@ -13,15 +13,13 @@ wallpaper flows; local history; deterministic Shuffle;
 optional reminders; and offline fold, week and year share cards.
 
 The debug APK contains three labelled references: Crane, Morpho and Lotus.
-The separate art review includes ten Blender candidates, 365 paired study
-cutouts and 31 unapproved Prelude exports. Fold 060 still needs both source
-studies. Eleven English field notes have recorded primary sources. Each of
-seven additional language ledgers has 185 drafts, six missing translations
+This repository holds 365 dark originals, three reference compositions and ten Blender candidates. Fold 060 still needs its dark original. The Edition and Prelude production packs are awaiting approval. Eleven English field notes have recorded primary sources. Each of
+seven additional language ledgers has 179 drafts, six missing translations
 and zero native approvals. The preview packages English only.
 
 - [Verification and evidence](docs/VERIFICATION.md)
 - [Preview screen renders](docs/SCREENSHOTS.md)
-- [Paired candidate contact sheet](content/cutout-review/paired-sample.jpg) and [fold-by-fold triage](docs/evidence/cutout-triage.md)
+- [Pre-split candidate contact sheet](content/cutout-review/paired-sample.jpg) and [fold-by-fold triage](docs/evidence/cutout-triage.md)
 - [Implementation decisions](docs/IMPLEMENTATION.md)
 - [Production release gates](docs/RELEASE_GATES.md)
 - [Canonical product handoff](CODEX_HANDOFF.md) and [original review](REVIEW_LOG.md)
@@ -59,8 +57,7 @@ candidate exports still need separate approval. The real-date
 view shows the corresponding upcoming-content or update state while pages are
 unavailable.
 
-The home-screen live wallpaper defaults to a one-line Inline clock and
-pauses when hidden. Static wallpaper is paper only. Lock-screen controls and
+The home-screen live wallpaper defaults to a one-line Inline clock with Night Sans at 22% of the screen height and pauses when hidden. Static wallpaper is paper only. Lock-screen controls and
 support vary by phone; real OEM acceptance remains open.
 
 ## Calendar and the paid download
@@ -75,6 +72,8 @@ Shuffle persists an order per Edition and calendar year and excludes previously
 lived subjects. An explicit archive revisit or return to the shared Almanac can
 intentionally revisit a subject. See the
 [paid-download checklist and regional prices](docs/PLAY_PAID_DOWNLOAD.md).
+
+[Split verification](SPLIT_PLAN.md) records clean-clone checks for both apps.
 
 ## Repository map
 
@@ -98,8 +97,7 @@ calendars; sourced and reviewed field notes; native language review; real Play
 purchase/refund tests; physical-device wallpaper, accessibility, performance and
 battery evidence; and the publisher's naming, commercial and store decisions.
 
-The independent host sweep passed 1,051,200 clock checks across all 365
-available Edition pairs. The content validator flagged 43 folds, and visual
+The archived pre-split host sweep passed 1,051,200 clock checks across the original paired Edition candidates. The content validator flagged 43 folds, and visual
 triage recorded findings on 247 folds. Packaging requires approval and a
 fresh sweep of the actual production assets. [Release gates](docs/RELEASE_GATES.md)
 

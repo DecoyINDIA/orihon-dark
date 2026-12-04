@@ -1,23 +1,6 @@
-# Orihon on Google Play
+# Orihon Yoru on Google Play
 
-**First launch priority.** Start with English for India. This is the conservative launch package for the first approved production build. The listing files are prepared for handoff. The [release gates](../../docs/RELEASE_GATES.md) still govern submission.
-
-The art pipeline has generated 365 Edition pairs and 31 Prelude exports for
-review. The signed build, art approvals, and physical-phone captures are still
-pending. [Current evidence](evidence.md#current-engineering-evidence)
-
-| Play field | File | Character count |
-| --- | --- | --- |
-| App name | [title.txt](en-IN/title.txt) | 26 / 30 |
-| Short description | [short-description.txt](en-IN/short-description.txt) | 54 / 80 |
-| Full description | [full-description.txt](en-IN/full-description.txt) | 276 / 4,000 |
-| App icon | [icon.png](en-IN/icon.png) | 512 × 512, 32-bit sRGB PNG |
-| Feature graphic | [feature-graphic.png](en-IN/feature-graphic.png) | 1,024 × 500, 24-bit sRGB PNG |
-| Phone screenshots | [Shot list and exact captions](screenshots.md) | Production captures pending |
-
-Copy counts include spaces, punctuation and paragraph breaks, excluding the final newline. The tagline is **A year, folded.** The lowercase wordmark is used in the graphic. Suggested feature graphic alt text is “Orihon wordmark with the line ‘A year, folded.’ beside a cream concertina of paper.”
-
-Choose **App → Personalization**. In **Manage tags**, look for **Wallpaper** first. Add **Live wallpaper** if offered and the supported home live-wallpaper flow is confirmed in the signed build. Use the exact available labels and leave unused slots empty. The public guidance confirms the category fit and a five-tag limit. Console availability for the proposed tags has yet to be checked. [Google Play categories and tags](https://support.google.com/googleplay/android-developer/answer/9859673)
+Use the [Yoru listing draft](../../store/listing.md) for current copy and capture requirements. The text files under en-IN mirror the title, short description and full description. The inherited preview images and graphics document the earlier paired build. Store graphics and physical-phone screenshots still require approval and capture.
 
 ## Use this package
 

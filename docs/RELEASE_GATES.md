@@ -1,4 +1,6 @@
-# Production release gates
+# Orihon Yoru production release gates
+
+Validate the dark subject and plate for each approved fold and Prelude page. The paired totals below are archived engineering evidence from before the split.
 
 **Production release is not approved.** The native Android preview is implemented;
 shipping the complete almanac requires the evidence below. The canonical basis is
@@ -12,7 +14,7 @@ artifact hashes and their limits are recorded in [Verification](VERIFICATION.md)
 | Launch content | Canonical 366-subject Edition; explicit shared 31-day Prelude schedule; production validator and install-time pack | Approved Prelude artwork plus the next 90 days for both hemispheres. The January 2028 window requires **178** distinct Edition subjects, not just Northern 001–090 |
 | Editorial | Eleven source-checked English notes; source ledger and identity checks | Complete and review every shipped note under 120 Unicode code points. The full Edition still has **355** missing notes |
 | Clock | Inline passed all 8,640 reference and 1,051,200 Edition candidate checks. Stacked reference depth and Inline fit at 09:11 and 23:59 are tested separately | Repeat with every actual production Edition and Prelude mask and retain a current asset/font/source-hashed production report; finish configuration and device checks |
-| Localization | Each of seven app-copy ledgers has **185 drafts and six entries awaiting translation**. Reviewed-only catalogue loader, 397-row source templates per language and actual-package release checks | Complete and review English and seven required translations, including the shipped catalogue. Package the reviewed resources and test their screens and RTL behavior |
+| Localization | Each of seven app-copy ledgers has **179 drafts and six entries awaiting translation**. Reviewed-only catalogue loader, 397-row source templates per language and actual-package release checks | Complete and review English and seven required translations, including the shipped catalogue. Package the reviewed resources and test their screens and RTL behavior |
 | Android devices | Automated Android runtime tests; Compose/Layoutlib screen inspection; real Canvas output | Pixel, Samsung, OnePlus/OPPO, vivo and Xiaomi acceptance for home/lock destinations, reboot, time/zone changes, accessibility and manufacturer restrictions |
 | Battery and performance | Visible-only minute rendering, no continuous hidden loop; no physical measurement claimed | Identified mid-range device: repeated 24-hour static-wallpaper comparison, startup and frame measurements against the brief |
 | Paid Play download | [Publisher checklist and regional pricing](PLAY_PAID_DOWNLOAD.md). The app opens all installed features offline and has no in-app checkout | Future paid listing and merchant setup. Check regional buyer price and tax previews, Play payment before install, same-account reinstall, updates and refund handling on a chargeable release |
@@ -61,7 +63,7 @@ records the individual payloads and source hashes.
 1. `verifyReleaseContent`: every shipped asset plus the required forward window,
    canonical identity, notes/sources, variant checksums, rights and recorded approval.
 2. `verifyReleaseClock`: a production-scope render report covering every packaged
-   subject, both themes and all 1,440 minute values, with current source/font hashes.
+   subject, dark paper and all 1,440 minute values, with current source/font hashes.
    A reference-scope report cannot unlock production.
 3. `verifyReleaseLocales`: native review records, exact reviewed packaged text,
    locale configuration, English source-review hashes, and reviewed catalogue

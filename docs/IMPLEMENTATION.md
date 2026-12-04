@@ -1,11 +1,20 @@
 # Implementation ledger
 
-Repository: https://github.com/DecoyINDIA/orihon · branch: `main`.
+Repository: https://github.com/DecoyINDIA/orihon-dark · branch: `main`.
 Each completed task is validated, committed, and pushed separately. All work is
 traceable to [the canonical handoff](../CODEX_HANDOFF.md). Unverified external
 requirements remain open.
 
-## Paired cutout and Inline clock update
+## Standalone dark app
+
+The Android package is `com.orihon.dark`. The Compose palette uses Sumi and Bone.
+`BuildConfig.PAPER_VARIANT` selects the wallpaper, thumbnail and share artwork.
+The obsolete theme field is ignored on load and omitted from subsequent saves.
+The Inline clock defaults to Night Sans at 22% of the screen height. Content commands
+default to `--variant dark`. [Split checks](../SPLIT_PLAN.md) record the current
+verification. The stock debug APK packages only the three dark references.
+
+## Pre-split paired cutout and Inline clock update
 
 | Scope | Current status |
 |---|---|

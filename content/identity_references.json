@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "canonical_catalogue": "catalogue/orihon_almanac_2028.json",
-  "notice": "Copy identity checks only. This ledger does not approve art, field notes, translations, or publication. Listing season examples explicitly describe the Northern sequence required by the supplied English copy deck.",
+  "notice": "Checks runtime identity labels and the listing statement about the missing leap-day fold.",
   "references": [
     {
       "id": "reference_crane_label",
@@ -37,44 +37,17 @@
       "south_date": "07 Jan"
     },
     {
-      "id": "listing_new_year_crane",
+      "id": "listing_missing_leap_fold",
       "kind": "copy_fragment",
-      "file": "docs/STORE_LISTING.md",
-      "text": "a crane on New Year's Day",
-      "fold_no": 1,
-      "name": "Red-crowned Crane",
-      "date_basis": "north",
-      "north_date": "01 Jan"
-    },
-    {
-      "id": "listing_november_fox",
-      "kind": "copy_fragment",
-      "file": "docs/STORE_LISTING.md",
-      "text": "a fox in November",
-      "fold_no": 309,
-      "name": "Red Fox",
-      "date_basis": "north",
-      "north_date": "04 Nov"
-    },
-    {
-      "id": "listing_july_lotus",
-      "kind": "copy_fragment",
-      "file": "docs/STORE_LISTING.md",
-      "text": "a lotus in July",
-      "fold_no": 189,
-      "name": "Sacred Lotus",
-      "date_basis": "north",
-      "north_date": "07 Jul"
+      "file": "store/listing.md",
+      "text": "The leap-day source for fold 060 is still missing.",
+      "fold_no": 60,
+      "name": "Red-eyed Tree Frog",
+      "north_date": "29 Feb",
+      "south_date": "29 Feb"
     }
   ],
   "counts": [
-    {
-      "id": "listing_edition_count",
-      "kind": "copy_fragment",
-      "file": "docs/STORE_LISTING.md",
-      "text": "An Edition brings together 366 creatures and flowers.",
-      "count": 366
-    },
     {
       "id": "about_edition_count",
       "kind": "android_string",
@@ -86,10 +59,14 @@
   ],
   "reference_picker": {
     "file": "app/src/main/java/com/orihon/app/ui/SettingsScreen.kt",
-    "labels": ["reference_crane_label", "reference_morpho_label", "reference_lotus_label"]
+    "labels": [
+      "reference_crane_label",
+      "reference_morpho_label",
+      "reference_lotus_label"
+    ]
   },
   "literal_number_scan": [
     "app/src/main/res/values*/strings*.xml",
-    "docs/STORE_LISTING.md"
+    "store/listing.md"
   ]
 }

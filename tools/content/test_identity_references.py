@@ -38,8 +38,8 @@ class IdentityReferenceTests(unittest.TestCase):
         self.assertTrue(any("picker resource order" in error for error in errors))
 
     def test_listing_date_drift_is_rejected(self):
-        self.change("docs/STORE_LISTING.md", "a fox in November", "a fox in June")
-        self.assertTrue(any("listing_november_fox" in error for error in validate_references(self.root)))
+        self.change("store/listing.md", "source for fold 060", "source for fold 061")
+        self.assertTrue(any("listing_missing_leap_fold" in error for error in validate_references(self.root)))
 
     def test_changed_canonical_identity_cannot_silently_reuse_the_old_claim(self):
         self.change("catalogue/orihon_almanac_2028.json", '"Sacred Lotus"', '"American Lotus"')

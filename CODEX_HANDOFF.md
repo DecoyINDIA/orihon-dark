@@ -6,6 +6,12 @@ Version 1.4 · 2 Dec 2026 (paid-download decision; original reviews in REVIEW_LO
 
 ---
 
+## Standalone app amendment
+
+This checkout defines Orihon Yoru, the dark-paper build. The split plan controls
+app identity, paper artwork and verification. Older paired-art examples are
+pre-split records. Production art still requires documented approval.
+
 ## 0. One-paragraph brief
 
 Orihon is a page-a-day origami almanac for Android. Each Edition contains 366 folded-paper creatures and flowers, one for each date, and everyone in the same hemisphere gets the same fold on the same day. The fold becomes the phone's wallpaper. Behind the paper sits a live clock: the paper overlaps the numerals and casts a shadow across them. There are no ads, no subscription and no account, and the app works fully offline. Line: **"A year, folded."**
@@ -31,8 +37,8 @@ The analog reference is the Workman *Origami Page-A-Day* calendar. That calendar
 ## 2. Brand identity
 
 ### 2.1 Name **[MUST, pending B3/B4]**
-- **Orihon** (OR-ee-hon). An orihon is a concertina-folded book: ori = fold, hon = book. A year of pages folded together.
-- Always set the name in lowercase in the wordmark (`orihon`). Use sentence case in running text (Orihon).
+- **Orihon Yoru**. An orihon is a concertina-folded book: ori = fold, hon = book. A year of pages folded together.
+- Always set the name in lowercase in the wordmark (`orihon`). Use sentence case in running text (Orihon Yoru).
 - Fallback, if the trademark or recall test fails: **Paper Almanac**. The system below is name-agnostic.
 
 ### 2.2 Voice **[MUST]**
@@ -78,7 +84,7 @@ Catalogue assignments are defaults from a documented rule set (`source/build_cat
 - User-selectable clock faces: Fraunces Light, Fraunces Soft (SOFT axis 100), Instrument Sans Medium, Fraunces Italic. Fewer, better.
 
 ### 2.5 Marks **[MUST]**
-- **App icon**: a sheet of kami set as a diamond (origami's starting position) on sumi, its bottom corner folded up to show the coloured beni side. It reads as "paper, folded once": the first page turned. Files: `assets/icon_512.png` and `.svg`. Build the adaptive icon from the SVG (foreground = folded square, background = sumi). Provide a monochrome layer for themed icons.
+- **App icon**: a single folded form with a lit edge on sumi. The Android launcher supplies adaptive and monochrome layers.
 - **Wordmark**: `assets/wordmark_light|dark.svg`.
 - **Signature detail**: a 36×3 shu rule under the fold label. It is the brand's "page marker".
 
@@ -105,7 +111,7 @@ Catalogue assignments are defaults from a documented rule set (`source/build_cat
   - **clock anchor**: the subject overlaps the Inline clock or lower Stacked line within the occlusion budget (§5.3).
   - **quiet anchor**: the subject is shifted down so the top 30% of the screen is empty. Used for "Lock: paper only" (§5.2), so the system clock sits over clean paper.
   - The runtime picks the anchor; no re-render is needed.
-- **Every fold ships in light AND dark variants.** The Blender route shares geometry and lowers dark facet values by 14%. The cutout route uses each variant's own study, mask and paper plate.
+- **Each fold in this app ships in dark paper.** The cutout route uses its own study, mask and paper plate.
 
 ### 4.2 Production **[REC]**, with an IP rule **[MUST]**
 - Pipeline: 3D folded-paper modelling (e.g. Blender) with a locked scene file (light, camera, paper shader, shadow catcher), exported as a layered asset: `subject.png` (alpha) + `shadow.png` (alpha) + `meta.json`.
@@ -118,9 +124,7 @@ Catalogue assignments are defaults from a documented rule set (`source/build_cat
 ### 4.3 Asset spec per fold **[MUST]**
 ```
 folds/<edition>/<NNN>/
-  subject_light.webp   1440px tall, alpha
-  subject_dark.webp
-  backdrop_light.webp  study cutout route only, lossless RGB plate
+  subject_dark.webp   1440px tall, alpha
   backdrop_dark.webp   study cutout route only, lossless RGB plate
   meta.json            shared anchors, variant mask bounds and plate records for study cutouts
 ```
@@ -167,7 +171,7 @@ folds/<edition>/<NNN>/
 
 ### 5.1 Architecture **[REC]**
 - Build as a `WallpaperService` live wallpaper.
-- Render the background + subject + shadow **once per day** (and on theme or config change) into a cached bitmap layer.
+- Render the background + subject + shadow **once per day** (and on layout or config change) into a cached bitmap layer.
 - Redraw only the clock layer **once per minute**, aligned to `ACTION_TIME_TICK` or equivalent, plus on visibility change. No continuous animation loop.
 - Optional parallax: tilt-based offset of the subject vs clock, max 12px, off by default, disabled in battery saver.
 - Battery budget [MUST]: no measurable battery attribution beyond a static wallpaper in a 24h test on a mid-range device (§14). Publish the battery behaviour in the listing.
@@ -183,14 +187,14 @@ folds/<edition>/<NNN>/
 - Never render the app clock on a lock screen where the system clock will also be visible, unless the user explicitly overrides in Advanced.
 
 ### 5.3 Controls
-The live depth clock includes the default face, Auto layout and light and dark variants. These controls are available after installation:
+The depth clock uses dark paper and defaults to Night Sans at 22% of the screen height. These controls are available after installation:
 
 | Control | Range | Default |
 |---|---|---|
 | Layout | Stacked (HH over MM) / Inline (HH:MM) / Date only / None | **Inline** (amended 3 Dec 2026; was Stacked) |
-| Face | 4 faces (§2.4) | Fraunces Light |
+| Face | 6 faces, including Night Sans and Night Condensed | Night Sans |
 | Size | 60–140% | 100% |
-| Vertical position | Top band 8–45% of height, snapping to the safe zone | 18% |
+| Vertical position | Top band 8–45% of height, snapping to the safe zone | 22% |
 | Horizontal | Left / Centre / Right | Centre |
 | Depth | Behind subject / In front / Auto | Auto: behind, with occlusion budget |
 | Occlusion budget | 0–35% of any glyph's area hidden | 25% |
@@ -210,7 +214,7 @@ The live depth clock includes the default face, Auto layout and light and dark v
 1. **Today**: full-bleed fold with clock preview. Name, No., date, field note. Actions: Set as wallpaper · Share card · Year Book.
 2. **Year Book**: grid of folds lived so far (this Edition). Past days that were missed are shown as "creased" placeholders (available art can be opened). Future dates are blank pages with dates only.
 3. **Clock**: live preview on a device frame, with the §5.3 controls.
-4. **Settings**: Almanac / Shuffle, hemisphere, light/dark/auto (follow system / sunset by timezone), notification (one daily "Today's fold" at a chosen time, off by default), about/credits (designer credits per fold).
+4. **Settings**: Almanac / Shuffle, hemisphere, notification (one daily "Today's fold" at a chosen time, off by default), about/credits (designer credits per fold).
 
 ### 6.2 Welcome and optional setup **[MUST]**
 
@@ -282,7 +286,7 @@ No keyword-volume tool was available. Keywords below are chosen by intent and ne
   > Behind the paper sits a live clock. The fold overlaps the numbers and casts a soft shadow across them.
   >
   > Buy once on Google Play. Your wallpaper works offline. No ads, subscription or Orihon account.
-- Then sections: The almanac · The depth clock · Light and dark · Year Book · Battery ("Redraws once a minute, never animates in the background") · Privacy (no data collected; matches the Data safety form).
+- Then sections: The almanac · The depth clock · Dark paper · Year Book · Battery ("Redraws once a minute, never animates in the background") · Privacy (no data collected; matches the Data safety form).
 - **Keyword themes** (natural use only, no stuffing): origami wallpaper, daily wallpaper, auto wallpaper changer, depth clock, live clock wallpaper, minimal wallpaper, paper art, animal wallpaper, flower wallpaper.
 - **Category**: Personalization. **Content rating**: Everyone. **Data safety**: no data collected or shared (keep it true: no analytics SDK that collects identifiers; see §12).
 - **Graphics** (in `assets/`):
@@ -356,7 +360,7 @@ No keyword-volume tool was available. Keywords below are chosen by intent and ne
 ---
 
 ## 14. Acceptance criteria (release gate) **[MUST]**
-1. **Content (rolling)**: the launch build holds the Prelude plus ≥90 future days, × 2 variants, with meta, a fact-checked field note and provenance for every fold in the window. Each monthly update keeps the buffer at ≥90 days.
+1. **Content (rolling)**: the launch build holds the Prelude plus ≥90 future days in dark paper, with meta, a fact-checked field note and provenance for every fold in the window. Each monthly update keeps the buffer at ≥90 days.
    - Leap Fold logic passes for 2027, 2028, 2029, 2100 (not a leap year) and 2400.
    - **CI check**: every fold number, date and name in assets, strings and listing text resolves against the CSV.
 2. Almanac: for every date in 2027–2030 in both hemispheres, the fold matches `north_date` / `south_date`, and the anchors are pinned. Shuffle never repeats within an Edition.
