@@ -37,11 +37,13 @@ data class FoldContent(
         if (BuildConfig.PAPER_VARIANT in backdropVariants) "$assetDirectory/backdrop_${BuildConfig.PAPER_VARIANT}.webp" else null
 }
 
+private val DefaultClock = ClockSettings(face = ClockFace.NIGHT_SANS, verticalFraction = .22f)
+
 data class AppSettings(
     val hemisphere: Hemisphere,
     val rotation: RotationMode = RotationMode.ALMANAC,
     val edition: Int = 2028,
-    val clock: ClockSettings = ClockSettings(face = ClockFace.NIGHT_SANS, verticalFraction = .22f),
+    val clock: ClockSettings = DefaultClock,
     val onboarded: Boolean = false,
     val referenceNumber: Int? = null,
 )
@@ -348,6 +350,7 @@ class OrihonRepository(private val context: Context, installedFoldIds: Set<Int>?
     fun completeOnboarding() = update { copy(onboarded = true) }
     fun hemisphere(value: Hemisphere) = update { copy(hemisphere = value) }
     fun rotation(value: RotationMode) = update { copy(rotation = value) }
+    fun resetClock() = clock(DefaultClock)
     fun clock(value: ClockSettings) = update { copy(clock = value.normalized()) }
     fun reference(number: Int?) {
         if (BuildConfig.REFERENCE_CONTENT && (number == null || number in editionAvailableIds)) update { copy(referenceNumber = number) }

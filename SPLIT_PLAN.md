@@ -120,3 +120,14 @@ The artwork, reviewed locales, publisher signing, Play submission, and physical
 device acceptance remain open under each repository's release gates. The saved
 pre-split paired evidence is historical. The verification above covers the
 debug reference artwork shipped in these APKs.
+
+### Yoru clock reset follow-up
+
+D8 makes the reset action use the same defaults as a new Yoru install. On the
+API 36 emulator, selecting Night Condensed saved that face and resetting
+restored Night Sans at 22%. The verification clone rebuilt the updated app from
+clean Gradle outputs with the build cache disabled. All Gradle and Python checks
+passed. The replacement Yoru APK installed and launched alongside Orihon.
+
+Updated Yoru debug APK SHA-256:
+`7a4538860c360e377b26464950dea993829e5b857963e889530da074539d66cf`.

@@ -42,8 +42,8 @@ fun ClockScreen(repository: OrihonRepository, now: ZonedDateTime) {
                 )
             }
             SettingSection(uiResources.getString(R.string.ui_face_304afc)) {
-                ChoiceRow(listOf("Fraunces Light", "Fraunces Soft", "Instrument Sans", "Fraunces Italic",
-                        uiResources.getString(R.string.clock_face_night_sans), uiResources.getString(R.string.clock_face_night_condensed)), clock.face.ordinal,
+                ChoiceRow(listOf(uiResources.getString(R.string.clock_face_night_sans), uiResources.getString(R.string.clock_face_night_condensed),
+                        "Fraunces Light", "Fraunces Soft", "Instrument Sans", "Fraunces Italic"), clock.face.ordinal,
                     { change(clock.copy(face = ClockFace.entries[it])) })
             }
             SettingSection(uiResources.getString(R.string.ui_size_and_position_69abeb)) {
@@ -79,7 +79,7 @@ fun ClockScreen(repository: OrihonRepository, now: ZonedDateTime) {
                     { change(clock.copy(colour = ClockColour.entries[it])) })
                 Text(uiResources.getString(R.string.ui_home_screen_labels_stay_clear_of_your_1ee05a), style = MaterialTheme.typography.bodySmall)
             }
-            OutlinedButton(onClick = { change(ClockSettings()) }, modifier = Modifier.fillMaxWidth()) { Text(uiResources.getString(R.string.ui_reset_clock_settings_0aff11)) }
+            OutlinedButton(onClick = repository::resetClock, modifier = Modifier.fillMaxWidth()) { Text(uiResources.getString(R.string.ui_reset_clock_settings_0aff11)) }
         }
     }
 }
