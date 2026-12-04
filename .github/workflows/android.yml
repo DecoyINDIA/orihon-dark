@@ -1,4 +1,4 @@
-name: Android verification
+name: Orihon Yoru Android verification
 
 on:
   push:
@@ -35,7 +35,7 @@ jobs:
       - name: Validate content, catalogue and release-gate behavior
         run: |
           python -m pip install -r tools/content/requirements.txt
-          python tools/content/validate_content.py
+          python tools/content/validate_content.py --variant dark
           python -m unittest discover -s tools/content -p 'test_*.py'
       - name: Validate translation ledgers and resource tooling
         run: |
@@ -43,11 +43,18 @@ jobs:
           python -m unittest discover -s tools/i18n -p 'test_*.py'
       - name: Calendar rules, Android checks and preview APK
         run: ./gradlew :core:test :app:testDebugUnitTest :app:lintDebug :app:assembleDebug --stacktrace
+      - name: Verify Yoru package and artwork
+        run: |
+          apk=app/build/outputs/apk/debug/app-debug.apk
+          "$ANDROID_HOME/build-tools/36.0.0/aapt" dump badging "$apk" | grep -F "package: name='com.orihon.dark.debug'"
+          unzip -Z1 "$apk" > apk-entries.txt
+          grep -Fx 'assets/folds/2028/001/subject_dark.webp' apk-entries.txt
+          if grep -E '_light\.webp$' apk-entries.txt; then exit 1; fi
       - name: Upload verification reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: verification-${{ github.sha }}
+          name: orihon-yoru-verification-${{ github.sha }}
           path: |
             core/build/reports/
             app/build/reports/
@@ -56,7 +63,7 @@ jobs:
       - name: Upload installable preview
         uses: actions/upload-artifact@v4
         with:
-          name: orihon-preview-${{ github.sha }}
+          name: orihon-yoru-preview-${{ github.sha }}
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
           retention-days: 30
