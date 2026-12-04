@@ -1,6 +1,6 @@
 # Orihon split plan
 
-Next subtask: D5. The initial D0–D2 checkpoint imports only dark artwork and locks the app and tooling to dark.
+Split complete. See the final verification below.
 
 Baseline: `pre-split` at `7a0b62ee29c8a02d18aeab9317eb5aa13440d3bf`.
 
@@ -64,3 +64,59 @@ FINAL CHECKS (record in both SPLIT_PLAN.md files)
 - Different applicationIds, names, icons, default clocks, store text.
 - Both debug APKs build and install side by side.
 - List anything not done and why. Never claim a result you did not run.
+
+## Final verification · 4 December 2026
+
+### Clean clone builds
+
+Fresh local clones of the pushed app revisions used JDK 17 and Android SDK 37.1.
+Gradle ran with its build cache disabled. Core tests, Android unit tests, debug
+lint, and APK assembly passed. In each repo the Python content and locale
+validators passed, along with 31 content tests and 8 locale tests. The content
+suite also passed in an isolated Python 3.12 environment after NumPy was added to
+the test requirements to fix the hosted runner failure.
+
+| App | Verified app revision | Core tests | App JVM tests | Reference clock frames |
+| --- | --- | ---: | ---: | ---: |
+| Orihon | `f8c82a50cc01` | 57 | 18 | 4,320 |
+| Orihon Yoru | `d53ae5a9610a` | 57 | 19 | 4,320 |
+
+### Asset isolation
+
+| Checkout | Originals | Files named for the opposite variant | Artwork files matching pre-split blobs |
+| --- | ---: | ---: | ---: |
+| orihon | 365 light | 0 | 393 |
+| orihon-dark | 365 dark | 0 | 393 |
+
+The opposite originals directories are absent. Each debug APK contains three
+reference subjects named for its own variant and zero WebPs named for the other.
+Fold 060 remains missing from both original-study libraries.
+
+### App identity
+
+| App | Production ID | Debug ID | New-install clock |
+| --- | --- | --- | --- |
+| Orihon | `com.orihon.app` | `com.orihon.app.debug` | Fraunces Light at 18% |
+| Orihon Yoru | `com.orihon.dark` | `com.orihon.dark.debug` | Night Sans at 22% |
+
+APK badging reported different package IDs and labels. The original launcher
+foreground and monochrome layers match `pre-split`. Yoru's adaptive and
+monochrome layers use the new lit fold. The full store descriptions differ.
+
+### Side-by-side installation
+
+Both clean-clone debug APKs installed in the same fresh Android 16 / API 36
+emulator. Both launcher activities started successfully and the package manager
+listed both app IDs together.
+
+| App | APK SHA-256 |
+| --- | --- |
+| Orihon | `3bee3164c758c476052d2161e4a974c8dc8902c7f35c93af267e3fb3f73df67f` |
+| Orihon Yoru | `5b18d7bea7ae84bac0a5b4b9d349e944e2bec3a721f431edd57014a927d8baa7` |
+
+### Open release work
+
+The artwork, reviewed locales, publisher signing, Play submission, and physical
+device acceptance remain open under each repository's release gates. The saved
+pre-split paired evidence is historical. The verification above covers the
+debug reference artwork shipped in these APKs.
